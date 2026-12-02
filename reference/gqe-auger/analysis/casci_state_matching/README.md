@@ -6,9 +6,9 @@ same-model core-filled CASCI states, and performs a maximum-total-squared-
 overlap Hungarian assignment independently within each spin and `C2v` irrep.
 Tabulated GQE energies and intensities remain the unprojected workflow values.
 For the strongly mixed `2a1^-1 1b2^-1` singlet channel, determinant-resolved
-analysis identifies GQE `B2` root 8 (`W2h=0.299401`, total 2h weight
-`0.299603`) and CASCI singlet `B2` root 22 (`W2h=0.560966`, total 2h weight
-`0.574118`); their squared overlap is `0.232772`.
+analysis identifies GQE `B2` root 9 (`W2h=0.507760`, total 2h weight
+`0.507931`) and CASCI singlet `B2` root 22 (`W2h=0.560966`, total 2h weight
+`0.574118`); their squared overlap is `0.391005`.
 
 The checked-in CSV/NPZ/JSON files are the accepted outputs used to construct
 the CASCI columns and overlap diagnostics of the manuscript channel table.

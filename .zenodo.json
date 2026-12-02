@@ -1,7 +1,7 @@
 {
   "title": "qsceom-spectroscopy",
   "upload_type": "software",
-  "description": "A q-sc-EOM spectroscopy library with Auger, XAS, XPS, and RAES workflows and the downstream reproduction data for the associated GQE Auger study. The original project code is Apache-2.0 and redistributed OpenMolcas data are LGPL-2.1-only. Intermediate transcriptions of external comparison data are excluded and the manuscript cites the authoritative publications directly. GQE training is maintained in the separate gqe_cudaq repository.",
+  "description": "A q-sc-EOM spectroscopy library with Auger, XAS, XPS, and RAES workflows and the downstream reproduction data for the associated GQE Auger study. The original project code is Apache-2.0 and redistributed OpenMolcas data are LGPL-2.1-only. Intermediate transcriptions of external comparison data are excluded and the manuscript cites the authoritative publications directly. GQE training is maintained in the separate gqe-cudaq-auger repository.",
   "license": "other-open",
   "creators": [
     {"name": "Keithley, Kimberlee"},

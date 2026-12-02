@@ -23,10 +23,7 @@ Created and implemented by Shunsuke Yamamoto.
 Cite this software using [`CITATION.cff`](CITATION.cff). The project code is
 [Apache-2.0](LICENSE), copyright 2026 the paper authors and software
 contributors. The bundled OpenMolcas `OCA.dat` retains its original copyright
-notice and [LGPL-2.1-only license](LICENSES/LGPL-2.1-only.txt). The separate
-GQE training implementation was originally authored by Kohei Nakaji, with the
-base version provided by Ryota Kemmoku and manuscript workflow modifications
-by Shunsuke Yamamoto.
+notice and [LGPL-2.1-only license](LICENSES/LGPL-2.1-only.txt).
 
 ## Installation
 

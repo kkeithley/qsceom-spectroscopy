@@ -1,6 +1,6 @@
 {
   "input_sha256": {
-    "examples/h2o-auger-gqe/input/artifacts/last.ckpt": "297de6037ca94b06c5ddfa471b82411ce7a6415bf5c79c8762c2ad475003c85c",
+    "examples/h2o-auger-gqe/input/artifacts/last.ckpt": "89721de55e7fa4ba9f97d93a0dab2844999fd7e797ddb695ef4ee0a629b9cca3",
     "examples/h2o-auger-vqe/input/artifacts/vqe_parameters.json": "645091d6e7aa337a3a3b4cb0437d01eedd1553d11f976799745427fa0dc70193",
     "examples/h2o-auger-vqe/input/config.yaml": "bbe898bfac6e9251bf4728cc1f19794727f0b559bafd018214b2ac41ca87b0eb",
     "reference/gqe-auger/resource_analysis/vqe_compilation_sequence.json": "117ea5ae7551a58490a8a7ae69feb341bee54275070c1b8edc22682b941e3d16"

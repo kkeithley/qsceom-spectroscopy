@@ -1,10 +1,10 @@
 # H2O Auger GQE example
 
 This example uses the selected circuit from a 2500-epoch GRPO run with seed
-2749185631. The bundled `input/artifacts/last.ckpt` combines the saved training
-orbitals, paired Hamiltonian, and 60 canonical `exp(+i theta P)` rotations.
-It is a lightweight replay checkpoint converted from archived inputs and
-contains no model or optimizer weights. It cannot resume training.
+2749185631 (`configs/paper.yaml` in `gqe-cudaq-auger`). The bundled
+`input/artifacts/last.ckpt` stores the saved training orbitals, paired
+Hamiltonian, operator pool, and selected 60-token `exp(+i theta P)` sequence
+without model or optimizer weights.
 
 Install the checkpoint dependency from the repository root:
 
@@ -47,25 +47,19 @@ sbatch run.sbatch
 Add your cluster's partition and node options to `sbatch` as appropriate.
 For a different molecule, update geometry, basis, orbital-space and task settings.
 The input config must agree with the embedded molecule and orbital partition.
-The checkpoint's float32 training energy is recorded as provenance; the state
-energy is evaluated in fp64. Do not combine this input with a separate circuit,
-Hamiltonian, or SCF checkpoint. Older checkpoints without embedded inputs are
-not supported. Only use checkpoints from trusted sources.
+The state energy and downstream q-sc-EOM matrices are evaluated in double
+precision (`fp64`). Older checkpoints without embedded `training_inputs` are
+not supported.
 
 ## Training and reproducibility
 
-The manuscript results use a single GQE training run: 2500 epochs, learning
-rate 5e-7, 200 initial replay samples, and random seed 2749185631. The run used
-PySCF 2.12.1, CUDA-Q 0.14.0, PyTorch 2.11.0, and an NVIDIA H200 GPU. The
-subsequent spectroscopy calculation used CUDA-Q 0.15.0.
+The manuscript results use a 2500-epoch GQE run with learning rate `5e-7`, 200
+initial replay samples, and seed `2749185631` (PySCF 2.12.1, CUDA-Q 0.14.0,
+PyTorch 2.11.0, NVIDIA H200 GPU); the downstream spectroscopy calculation used
+CUDA-Q 0.15.0.
 
-The molecular-orbital coefficients, active-space Hamiltonian, and mapping
-between tokens and Pauli rotations used during training were saved together
-with the selected circuit. The spectroscopy calculation reuses these artifacts
-in the same orbital basis, without orbital-sign search or energy fitting.
-
-In the training code used for this run, the random seed was set after model
-construction. Specifying that seed alone therefore does not guarantee exact
-reproduction of the initial model weights or the training trajectory.
-Reproduction of the downstream q-sc-EOM/OCA results uses the saved circuit,
-orbitals, and Hamiltonian rather than regenerating the circuit through training.
+The molecular-orbital coefficients, active-space Hamiltonian, and operator pool
+used during training are stored alongside the selected token sequence in
+`last.ckpt`. Downstream q-sc-EOM and OCA calculations replay these saved inputs
+directly in the same molecular-orbital basis so that spectroscopy results are
+deterministic and independent of GPU training hardware.

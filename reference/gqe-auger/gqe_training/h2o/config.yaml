@@ -1,3 +1,4 @@
+# H2O ground-state GQE training configuration (configs/paper.yaml in gqe-cudaq-auger).
 energy_estimator:
   mpi: false
   params:
@@ -14,8 +15,6 @@ energy_estimator:
   - 0.1
   - -0.1
   spec: cudaq
-  target: nvidia
-  option: fp64
 exp_tag: h2o-paper-seed2749185631-orbital-save-20260929
 model:
   _target_: gqe_cudaq.models.gpt2.GPT2Model
@@ -40,7 +39,7 @@ molecule:
   nele_cas: 8
   norb_cas: 6
 ngates: 60
-output: outputs/h2o-paper-seed2749185631
+output: ${hydra:runtime.cwd}/outputs/${exp_tag}
 project:
   name: gqe-cudaq
 reference_keys:
@@ -72,14 +71,11 @@ trainer:
     initial: 0.5
     target_var: 1e-05
   warmup_size: 200
-  accelerator: gpu
-  precision: 16-mixed
 vocab_size: 0
 wandb:
   dir: ${output}
   name: h2o-paper-seed2749185631-orbital-save-20260929
   project: gqe-cudaq
-save_training_orbitals: true
 hydra:
   run:
     dir: ${output}

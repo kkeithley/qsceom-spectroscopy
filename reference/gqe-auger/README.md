@@ -10,14 +10,13 @@ the ordinary library examples:
 - `analysis/`: fixed-sector sensitivity and CASCI state matching;
 - `resource_analysis/`: circuit and measurement-resource estimates;
 
-The inputs for Figure 4 and Tables 1 and 3 cover only the methods distributed
-here, not the full manuscript comparisons.
+The inputs for Figures 3 and 4 and Tables 2 and 3 cover only the methods
+distributed here, not external literature or experimental comparisons.
 
 Runnable configs, GQE replay checkpoints, saved VQE parameters, and expected
-workflow outputs are under `examples/`. `archived_inputs/` holds the legacy
-separate-file GQE inputs for provenance only; those files are not used by the
-current CLI. GQE training and trainer
-checkpoints are maintained separately in [`gqe-cudaq-auger`](https://github.com/shunsuke-yamamoto-mhrt/gqe-cudaq-auger) and are not reproduced here.
+workflow outputs are under `examples/`. GQE training and trainer checkpoints
+are maintained separately in [`gqe-cudaq-auger`](https://github.com/kkeithley/gqe-cudaq-auger)
+and are not reproduced here.
 
 The Moddeman experimental digitization and intermediate literature
 transcriptions are not redistributed; cite the original publications.

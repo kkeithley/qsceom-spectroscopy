@@ -1,4 +1,4 @@
-# Paper SI (LiH XAS) settings. Backend and Lightning precision follow the upstream code.
+# LiH Supporting Information (XAS) GQE training configuration (configs/paper_lih.yaml in gqe-cudaq-auger).
 energy_estimator:
   mpi: false
   params:

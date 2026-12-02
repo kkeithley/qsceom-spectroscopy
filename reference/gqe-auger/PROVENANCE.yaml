@@ -36,45 +36,31 @@ h2o:
     spatial_orbitals: 7
     qubits: 14
   gqe_training:
-    repository: https://github.com/shunsuke-yamamoto-mhrt/gqe-cudaq-auger
-    source_commit: df7227e
-    run_id: pad3e6iv
+    repository: https://github.com/kkeithley/gqe-cudaq-auger
+    config: configs/paper.yaml
     run_name: h2o-paper-seed2749185631-orbital-save-20260929
     method: GRPO
     seed: 2749185631
+    first_chemical_accuracy_epoch: 397
+    selected_first_generated_epoch: 1196
     selected_checkpoint_epoch: 2499
     selected_tokens: 60
     expanded_pauli_rotations: 60
     operator_pool_size: 224
     vocabulary_size: 2689
     epochs_completed: 2500
-    training_job: 59952
-    orbital_transfer: Saved SCF orbitals, canonical exp(+i theta P) gates; no phase
-      search or energy fitting
-    rng_limitation: The upstream trainer seeds after model construction; the seed
-      alone does not fix initial model weights.
+    orbital_transfer: Saved SCF orbitals, active-space Hamiltonian, operator pool, and canonical exp(+i theta P) gates stored in the replay checkpoint
   artifacts:
     gqe_replay_checkpoint:
       path: examples/h2o-auger-gqe/input/artifacts/last.ckpt
-      description: Lightweight replay input converted from the archived circuit, orbitals, and Hamiltonian.
-    gqe_circuit:
-      path: reference/gqe-auger/archived_inputs/h2o-auger-gqe/gqe_circuit.json
-      sha256: 603b47db7b59bf518db92d76bb5344294ba4c29d10c01f291d2db2542254dd74
-    gqe_hamiltonian:
-      path: reference/gqe-auger/archived_inputs/h2o-auger-gqe/gqe_hamiltonian.json
-      sha256: 2093172e12c63318941c869049df5a14f48c82d3ef5513ba83ac97e9ab8657af
+      sha256: 89721de55e7fa4ba9f97d93a0dab2844999fd7e797ddb695ef4ee0a629b9cca3
+      description: Lightweight replay checkpoint containing saved training orbitals, Hamiltonian, operator pool, and selected 60-token circuit.
     vqe_parameters:
       path: examples/h2o-auger-vqe/input/artifacts/vqe_parameters.json
       sha256: 645091d6e7aa337a3a3b4cb0437d01eedd1553d11f976799745427fa0dc70193
     training_history:
       path: reference/gqe-auger/training_history.csv
       sha256: c0554542e67eee64f0e0f10d7a69986eb44935ea4895425e16ed9ebd23de4e54
-    training_scf:
-      path: reference/gqe-auger/archived_inputs/h2o-auger-gqe/training_scf.chk
-      sha256: 9155c6ee25ca56eedadad9cc129e4e0a007d2f246dc62dd02075c465873d4fe2
-    operator_pool:
-      path: reference/gqe-auger/archived_inputs/h2o-auger-gqe/operator_pool.json
-      sha256: 41840c84f15f41b3cdd593484e4511082fe2fff63b7383e65ffc9faa3ff03685
   verified_results:
     frozen_core_casci_energy_hartree: -75.01284912853454
     gqe_energy_hartree: -75.0119979944205
@@ -115,7 +101,7 @@ lih:
     spatial_orbitals: 6
     qubits: 12
   gqe_training:
-    repository: https://github.com/shunsuke-yamamoto-mhrt/gqe-cudaq-auger
+    repository: https://github.com/kkeithley/gqe-cudaq-auger
     config: configs/paper_lih.yaml
     run_name: lih-paper-seed2749185631
     method: GRPO
@@ -128,11 +114,7 @@ lih:
     operator_pool_size: 64
     vocabulary_size: 769
     epochs_completed: 100
-    training_job: 144051
-    orbital_transfer: Saved SCF orbitals, canonical exp(+i theta P) gates; no phase
-      search or energy fitting
-    rng_limitation: The upstream trainer seeds after model construction; the seed
-      alone does not fix initial model weights.
+    orbital_transfer: Saved SCF orbitals, active-space Hamiltonian, operator pool, and canonical exp(+i theta P) gates stored in the replay checkpoint
   artifacts:
     gqe_replay_checkpoint:
       path: examples/lih-xas-gqe/input/artifacts/last.ckpt

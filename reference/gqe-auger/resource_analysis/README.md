@@ -16,11 +16,11 @@ costs, connectivity, and hardware compilation.
 
 `vqe_compilation_sequence.json` preserves the 204 ordered Pauli rotations
 obtained by exact Clifford-frame conjugation of the production UCCSD
-decomposition used for the manuscript. Its statevector is checked numerically
-against the production CUDA-Q VQE state before use; hashes are not compared.
-Reordering commuting factors gives an equivalent state but can change compiler
-costs; the library's UCCSD constructor (`qiskit_transpilation.py`) emits this
-same CUDA-Q Clifford-frame Pauli order directly.
+decomposition used for the manuscript. Its statevector is verified numerically
+against the production CUDA-Q VQE state before transpilation. Reordering
+commuting factors gives an equivalent state but can change compiler costs; the
+library's UCCSD constructor (`qiskit_transpilation.py`) emits this same CUDA-Q
+Clifford-frame Pauli order directly.
 
 The saved VQE parameters used by the downstream spectrum agree with the VQE
 energy printed in Table 2; the verified values are summarized in
@@ -43,15 +43,14 @@ Qiskit construction is isolated in
 measurement analysis is isolated in `measurement_resources.py`.
 
 The verified 12-qubit circuits are transpiled with Qiskit 2.2.3/rustworkx
-0.18.1, optimization level 3, SABRE layout/routing, and seed 2749185631 to
-an unconstrained fully connected target and a bidirectional linear coupling map with the
-common basis-gate set `rz sx x cx`.
-The fully connected target isolates basis translation and compiler
-optimization from connectivity-induced routing; the linear target adds a
-restrictive routing constraint. No optimization over transpiler seeds is
-performed. Gate totals and depths are unweighted, count `rz` as a gate, and do
-not use durations, calibration data, or error rates. The resulting four
-target--method rows are written to `transpiled_gate_counts.csv`.
+0.18.1, optimization level 3, SABRE layout/routing, and fixed seed 2749185631
+to an unconstrained fully connected target and a bidirectional linear coupling
+map with the common basis-gate set `rz sx x cx`. The fully connected target
+isolates basis translation and compiler optimization from connectivity-induced
+routing; the linear target adds a restrictive routing constraint. Gate totals
+and depths are unweighted, count `rz` as a gate, and do not use durations,
+calibration data, or error rates. The resulting four target--method rows are
+written to `transpiled_gate_counts.csv`.
 
 For measurements, `measurement_resources.py` regenerates the full 14-qubit STO-3G Hamiltonian
 and the symmetry-resolved spin-adapted Auger operators, removes identity terms,

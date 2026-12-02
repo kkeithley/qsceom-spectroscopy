@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "accepted_circuit_sha256": "603b47db7b59bf518db92d76bb5344294ba4c29d10c01f291d2db2542254dd74",
+  "checkpoint_sha256": "89721de55e7fa4ba9f97d93a0dab2844999fd7e797ddb695ef4ee0a629b9cca3",
   "matching_method": "maximum-total-overlap Hungarian assignment within spin and irrep",
   "q_sc_eom_states_projected_to_exact_n8_ms0": true,
   "gqe_selected_ip_joint_sector_probability": 0.998989446531127,
@@ -18,6 +18,5 @@
   "fci_projected_state_max_abs_offdiagonal_overlap": 3.0493553283954284e-14,
   "fci_reference_ground_total_energy_hartree": -75.01292704355944,
   "gqe_spectrum_transition_count": 112,
-  "fci_spectrum_transition_count": 165,
-  "table2_postprocessing": "Fixed CASCI comparison channels; matches reselected from all_state_matches.csv."
+  "fci_spectrum_transition_count": 165
 }

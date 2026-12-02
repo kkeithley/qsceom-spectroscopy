@@ -688,12 +688,19 @@ def main() -> int:
         selected_root=selected_root,
         hwhm_hartree=config.task.spectrum.gaussian_hwhm_hartree,
     )
+    project_root = Path(__file__).resolve().parents[4]
+    def _display_path(target: Path) -> str:
+        try:
+            return str(target.relative_to(project_root))
+        except ValueError:
+            return target.name
+
     summary = {
         "schema_version": 1,
         "diagnostic_projection_only": True,
         "projected_roots_were_not_rediagonalized": True,
-        "config_path": str(config_path),
-        "checkpoint_path": str(checkpoint_path),
+        "config_path": _display_path(config_path),
+        "checkpoint_path": _display_path(checkpoint_path),
         "checkpoint_sha256": checkpoint_sha256,
         "reference_energy_hartree": float(reference.state.reference_energy_hartree),
         "target_sectors": {

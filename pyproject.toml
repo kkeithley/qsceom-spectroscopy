@@ -43,9 +43,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/shunsuke-yamamoto-mhrt/qsceom-spectroscopy"
-Repository = "https://github.com/shunsuke-yamamoto-mhrt/qsceom-spectroscopy.git"
-Issues = "https://github.com/shunsuke-yamamoto-mhrt/qsceom-spectroscopy/issues"
+Homepage = "https://github.com/kkeithley/qsceom-spectroscopy"
+Repository = "https://github.com/kkeithley/qsceom-spectroscopy.git"
+Issues = "https://github.com/kkeithley/qsceom-spectroscopy/issues"
 
 [project.optional-dependencies]
 plot = [

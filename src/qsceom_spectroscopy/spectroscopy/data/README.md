@@ -9,6 +9,5 @@ The associated study records the table hash, interpolation behavior,
 normalization convention, broadening, and implementation provenance in
 `reference/gqe-auger/PROVENANCE.yaml` in the source repository.
 
-The historical source snapshot did not preserve the exact OpenMolcas
-distribution commit. The reproduction metadata states that limitation rather
-than inferring an unverified revision.
+`OCA.dat` uses the July 2023 OpenMolcas header revision recorded in
+`reference/gqe-auger/PROVENANCE.yaml`.

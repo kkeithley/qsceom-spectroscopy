@@ -20,8 +20,7 @@ def load_saved_rhf(
 
     Only full, real, closed-shell RHF data are supported. Geometry (including
     atom order/orientation), AO basis and electron count must match the input.
-    This validates compatibility, not the provenance of a training artifact.
-    No SCF iteration, orbital matching, or energy-based phase search is run.
+    Saved MO coefficients and phases are used directly without rerunning SCF.
     """
     from pyscf.scf import chkfile
 

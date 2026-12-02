@@ -222,7 +222,7 @@ class GQEReferenceProvider:
             reference_rdm1_spatial=None,
             solver_state_payload=None,
         )
-        orbital_checkpoint = {"path": str(Path(checkpoint_path).resolve()), "source": "gqe_checkpoint"}
+        orbital_checkpoint = {"path": Path(checkpoint_path).name, "source": "gqe_checkpoint"}
         checkpoint_energy = self.checkpoint.get("best_energy")
         return PreparedQuantumReference(
             state=state,

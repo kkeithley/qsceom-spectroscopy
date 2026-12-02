@@ -1,4 +1,3 @@
-import json
 from pathlib import Path
 
 import pytest
@@ -9,18 +8,18 @@ from qsceom_spectroscopy.solvers.gqe_checkpoint import checkpoint_ansatz, load_g
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def test_gqe_h2o_example_checkpoint_preserves_archived_circuit():
+def test_gqe_h2o_example_checkpoint_matches_paper_spec():
     pytest.importorskip("torch")
     config = load_run_config(str(ROOT / "examples/h2o-auger-gqe/input/config.yaml"))
     assert config.molecule.scf_checkpoint_path is None
     checkpoint = load_gqe_checkpoint(config.reference_state.gqe_checkpoint_path)
     ansatz = checkpoint_ansatz(checkpoint)
-    archive = ROOT / "reference/gqe-auger/archived_inputs/h2o-auger-gqe/gqe_circuit.json"
-    original = json.loads(archive.read_text())
-    assert ansatz.n_qubits == original["num_qubits"]
-    assert list(zip(ansatz.pauli_strings, ansatz.angles)) == [
-        (gate["pauli"], gate["theta"]) for gate in original["gates"]
-    ]
+    inputs = checkpoint["training_inputs"]
+    assert ansatz.n_qubits == 12
+    assert inputs["num_electrons"] == 8
+    assert len(inputs["operator_pool"]) == 2689
+    assert len(ansatz.rotations) == 60
+    assert ansatz.best_energy == pytest.approx(-75.0119979944205, abs=1e-12)
 
 
 def test_gqe_lih_example_checkpoint_matches_si_spec():

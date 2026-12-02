@@ -4,8 +4,8 @@ title: "qsceom-spectroscopy"
 type: software
 version: 0.1.0
 license: Apache-2.0
-repository-code: "https://github.com/shunsuke-yamamoto-mhrt/qsceom-spectroscopy"
-url: "https://github.com/shunsuke-yamamoto-mhrt/qsceom-spectroscopy"
+repository-code: "https://github.com/kkeithley/qsceom-spectroscopy"
+url: "https://github.com/kkeithley/qsceom-spectroscopy"
 authors:
   - family-names: Keithley
     given-names: Kimberlee

@@ -3,8 +3,8 @@
   "diagnostic_projection_only": true,
   "projected_roots_were_not_rediagonalized": true,
   "config_path": "examples/h2o-auger-gqe/input/config.yaml",
-  "circuit_path": "examples/h2o-auger-gqe/input/artifacts/gqe_circuit.json",
-  "circuit_sha256": "603b47db7b59bf518db92d76bb5344294ba4c29d10c01f291d2db2542254dd74",
+  "checkpoint_path": "examples/h2o-auger-gqe/input/artifacts/last.ckpt",
+  "checkpoint_sha256": "89721de55e7fa4ba9f97d93a0dab2844999fd7e797ddb695ef4ee0a629b9cca3",
   "reference_energy_hartree": -75.01199799441981,
   "target_sectors": {
     "IP": {

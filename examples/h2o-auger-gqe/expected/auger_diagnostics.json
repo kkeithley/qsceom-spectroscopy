@@ -2,16 +2,18 @@
   "reference": {
     "matrix_backend": "statevector",
     "orbital_checkpoint": {
-      "path": "examples/h2o-auger-gqe/input/artifacts/training_scf.chk",
-      "sha256": "9155c6ee25ca56eedadad9cc129e4e0a007d2f246dc62dd02075c465873d4fe2"
+      "path": "last.ckpt",
+      "source": "gqe_checkpoint"
     },
-    "circuit_path": "gqe_circuit.json",
+    "checkpoint_path": "last.ckpt",
+    "checkpoint_best_energy_fp32_hartree": -75.01200103759766,
     "rotation_count": 60,
     "training_energy_hartree": -75.0119979944205,
     "computed_energy_hartree": -75.01199799441981,
     "energy_difference_hartree": 6.821210263296962e-13,
     "hamiltonian_verification": {
-      "path": "gqe_hamiltonian.json",
+      "path": "last.ckpt",
+      "source": "gqe_checkpoint",
       "term_count": 550,
       "max_coefficient_error": 8.881784197001252e-16,
       "constant_error": 0.0,
