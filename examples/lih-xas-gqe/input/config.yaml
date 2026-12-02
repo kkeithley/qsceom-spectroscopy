@@ -1,0 +1,46 @@
+workflow: xas
+solver: gqe
+
+molecule:
+  geometry:
+    - [Li, [0.0, 0.0, 0.0]]
+    - [H, [0.0, 0.0, 1.6]]
+  basis: sto-3g
+  charge: 0
+  multiplicity: 1
+
+orbital_space:
+  core_hole_spatial_orbital: 0
+  frozen_core_spatial_orbitals: [0]
+  restore_frozen_core_for_eom: true
+  use_symmetry: true
+  point_group: C2v
+
+reference_state:
+  target_ground_state_irrep: A1
+  optimization_method: COBYLA
+  max_iterations: 500
+  trial_count: 1
+  seed: 2749185631
+  cudaq_target: qpp-cpu
+  matrix_backend: statevector
+  statevector_max_qubits: 20
+  gqe_checkpoint_path: artifacts/last.ckpt
+  verify_energy_tolerance_hartree: 1.0e-8
+
+task:
+  eom:
+    state_count: 50
+    target_irreps: [A1, B1, B2]
+    include_singles: true
+    include_doubles: true
+
+  spectrum:
+    gaussian_hwhm_ev: 0.4
+    window_ev: [50.0, 90.0]
+    point_count: 8001
+
+export:
+  output_directory: ../output
+  plot: true
+  plot_window_ev: [55.0, 72.0]

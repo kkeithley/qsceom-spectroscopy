@@ -1,0 +1,11 @@
+{
+  "casci_energy_hartree": -75.01284912853454,
+  "gqe_energy_hartree": -75.0119979944205,
+  "gqe_error_mha": 0.8511341140433615,
+  "vqe_energy_hartree": -75.0127476158541,
+  "gqe_minus_vqe_mha": 0.7496214335986906,
+  "N8_probability": 0.9999665257378804,
+  "Ms0_probability": 0.9999506627715338,
+  "joint_probability": 0.9999424990544379,
+  "A1_probability": 1.0000000000000018
+}

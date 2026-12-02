@@ -1,0 +1,78 @@
+# Paper SI (LiH XAS) settings. Backend and Lightning precision follow the upstream code.
+energy_estimator:
+  mpi: false
+  params:
+  - 0.003125
+  - -0.003125
+  - 0.00625
+  - -0.00625
+  - 0.0125
+  - -0.0125
+  - 0.025
+  - -0.025
+  - 0.05
+  - -0.05
+  - 0.1
+  - -0.1
+  spec: cudaq
+exp_tag: lih-paper-seed2749185631
+model:
+  _target_: gqe_cudaq.models.gpt2.GPT2Model
+  repetition_penalty: 1.2
+  small: true
+molecule:
+  _target_: gqe_cudaq.molecule.Molecule
+  basis: sto-3g
+  geometry:
+  - - Li
+    - - 0.0
+      - 0.0
+      - 0.0
+  - - H
+    - - 0.0
+      - 0.0
+      - 1.6
+  nele_cas: 2
+  norb_cas: 5
+ngates: 20
+output: ${hydra:runtime.cwd}/outputs/${exp_tag}
+project:
+  name: gqe-cudaq
+reference_keys:
+- hf_energy
+- R-CASCI
+- R-CCSD
+trainer:
+  batch_size: 50
+  buffer_size: 1000
+  checkpoint_every_n_steps: 1
+  condition_length: 1
+  epochs: 100
+  load_checkpoint: true
+  loss:
+    clip_grpo_ratio: 0.2
+    energy_offset: 0
+    spec:
+      grpo: 1
+  num_samples: 50
+  optimizer:
+    cls: Adam
+    lr: 5e-07
+    weight_decay: 0
+  seed: 2749185631
+  step_per_epoch: 10
+  temperature_scheduler:
+    _target_: gqe_cudaq.scheduler.VarBasedScheduler
+    delta: 0.02
+    initial: 0.5
+    target_var: 1e-05
+  warmup_size: 200
+vocab_size: 0
+wandb:
+  dir: ${output}
+  name: lih-paper-seed2749185631
+  project: gqe-cudaq
+hydra:
+  run:
+    dir: ${output}
+  output_subdir: hydra

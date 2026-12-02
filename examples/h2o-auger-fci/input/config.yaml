@@ -1,0 +1,43 @@
+workflow: auger
+solver: fci
+
+molecule:
+  geometry:
+    - [H, [-0.758600, 0.000000, 0.587000]]
+    - [O, [0.000000, 0.000000, 0.000000]]
+    - [H, [0.758600, 0.000000, 0.587000]]
+  basis: sto-3g
+  charge: 0
+  multiplicity: 1
+
+orbital_space:
+  core_element: O
+  core_hole_spatial_orbital: 0
+  frozen_core_spatial_orbitals: []
+  restore_frozen_core_for_eom: true
+  use_symmetry: true
+  point_group: C2v
+  spectroscopic_orbital_labels: [1a1, 2a1, 1b2, 3a1, 1b1]
+
+task:
+  eom:
+    core_ionized_state_count: 1
+    double_ionized_state_count: 100
+    initial_irreps: [core_ionized]
+    final_irreps: [singlet, triplet]
+    selected_initial_state:
+      irrep: core_ionized
+      root: 0
+    include_2h1p: true
+    include_3h1p: true
+    target_ms_double_ionized: 0.0
+    double_ionized_s2_tolerance: 1.0e-4
+
+  spectrum:
+    gaussian_hwhm_ev: 1.0
+    binding_energy_axis: false
+    apply_multiplicity_scale: true
+
+export:
+  output_directory: ../output
+  plot: true

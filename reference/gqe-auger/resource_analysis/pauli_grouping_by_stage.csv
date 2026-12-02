@@ -1,0 +1,7 @@
+stage,irrep,prepared_state_instances,unique_nonidentity_pauli_strings,qwc_groups,pauli_string_state_pairs,qwc_measurement_settings
+ip_dip_hamiltonian,all,3244,1085,322,3519740,1044568
+transition_rdm_ip_diagonals,all,10,408,216,4080,2160
+transition_rdm_dip_and_cross,A1,630,144,80,90720,50400
+transition_rdm_dip_and_cross,A2,546,48,24,26208,13104
+transition_rdm_dip_and_cross,B1,588,72,48,42336,28224
+transition_rdm_dip_and_cross,B2,588,144,72,84672,42336

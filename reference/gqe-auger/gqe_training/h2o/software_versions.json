@@ -1,0 +1,13 @@
+{
+  "torch": "2.11.0",
+  "pyscf": "2.12.1",
+  "numpy": "2.4.4",
+  "transformers": "5.7.0",
+  "pytorch-lightning": "2.6.1",
+  "cudaq-solvers": "0.6.0",
+  "cuda-quantum-cu13": "0.14.0",
+  "hydra-core": "1.3.2",
+  "omegaconf": "2.3.0",
+  "mpi4py": "4.1.1",
+  "tequila-basic": "1.9.9"
+}

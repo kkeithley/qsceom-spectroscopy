@@ -1,0 +1,74 @@
+workflow: auger
+solver: gqe
+molecule:
+  geometry:
+  - - O
+    - - 0.0
+      - 0.0
+      - 0.0
+  - - H
+    - - -0.7586
+      - 0.0
+      - 0.587
+  - - H
+    - - 0.7586
+      - 0.0
+      - 0.587
+  basis: sto-3g
+  charge: 0
+  multiplicity: 1
+orbital_space:
+  core_element: O
+  core_hole_spatial_orbital: 0
+  frozen_core_spatial_orbitals:
+  - 0
+  restore_frozen_core_for_eom: true
+  use_symmetry: true
+  point_group: C2v
+  spectroscopic_orbital_labels:
+  - 1a1
+  - 2a1
+  - 1b2
+  - 3a1
+  - 1b1
+reference_state:
+  target_ground_state_irrep: A1
+  optimization_method: COBYLA
+  max_iterations: 500
+  trial_count: 1
+  seed: 2749185631
+  cudaq_target: qpp-cpu
+  matrix_backend: statevector
+  statevector_max_qubits: 20
+  gqe_checkpoint_path: artifacts/last.ckpt
+  verify_energy_tolerance_hartree: 1.0e-08
+task:
+  eom:
+    core_ionized_state_count: 20
+    double_ionized_state_count: 100
+    initial_irreps:
+    - A1
+    final_irreps:
+    - A1
+    - A2
+    - B1
+    - B2
+    selected_initial_state:
+      irrep: A1
+      root: 0
+    include_2h1p: true
+    include_3h1p: true
+    target_ms_double_ionized: 0.0
+    double_ionized_s2_tolerance: 0.0001
+    spin_purification: sector
+    hole_threshold: 0.5
+    sector_diagnostics: true
+
+  spectrum:
+    gaussian_hwhm_ev: 1.0
+    binding_energy_axis: false
+    apply_multiplicity_scale: true
+export:
+  output_directory: ../output
+  plot: true
+  bundle_output_path: ../output/auger_bundle.npz

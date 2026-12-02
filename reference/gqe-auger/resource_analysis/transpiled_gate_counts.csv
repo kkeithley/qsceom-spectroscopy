@@ -1,0 +1,5 @@
+method,target,basis_gates,optimization_level,seed_transpiler,layout_method,routing_method,logical_depth,logical_one_qubit,logical_two_qubit,logical_total,logical_cx,logical_h,logical_rx,logical_rz,logical_sx,logical_x,transpiled_depth,transpiled_one_qubit,transpiled_two_qubit,transpiled_total,transpiled_cx,transpiled_h,transpiled_rx,transpiled_rz,transpiled_sx,transpiled_x
+VQE,all_to_all_12,rz sx x cx,3,2749185631,sabre,sabre,1976,1124,1504,2628,1504,456,456,204,0,8,2519,2285,1682,3967,1682,0,0,1395,830,60
+GQE,all_to_all_12,rz sx x cx,3,2749185631,sabre,sabre,622,548,528,1076,528,204,276,60,0,8,645,675,481,1156,481,0,0,411,256,8
+VQE,bidirectional_linear_12,rz sx x cx,3,2749185631,sabre,sabre,1976,1124,1504,2628,1504,456,456,204,0,8,2872,2511,2200,4711,2200,0,0,1502,930,79
+GQE,bidirectional_linear_12,rz sx x cx,3,2749185631,sabre,sabre,622,548,528,1076,528,204,276,60,0,8,1243,839,1264,2103,1264,0,0,501,319,19

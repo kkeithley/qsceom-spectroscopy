@@ -1,0 +1,10 @@
+stage,irrep,n_ip,n_dip,n_csr,evaluations
+ip_matrix,A1,10,,,100
+dip_matrix,A1,,30,,900
+dip_matrix,A2,,26,,676
+dip_matrix,B1,,28,,784
+dip_matrix,B2,,28,,784
+transition_rdm,A1,10,30,14,17920
+transition_rdm,A2,10,26,4,4448
+transition_rdm,B1,10,28,6,7176
+transition_rdm,B2,10,28,12,14352

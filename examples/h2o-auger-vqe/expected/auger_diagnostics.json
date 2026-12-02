@@ -1,0 +1,140 @@
+{
+  "reference": {
+    "matrix_backend": "statevector",
+    "parameter_count": 30,
+    "n_singles": 6,
+    "n_doubles": 24,
+    "optimized_energy_hartree": -75.0127476158542,
+    "full_space_energy_hartree": -75.01274761585267,
+    "energy_difference_hartree": 1.5205614545266144e-12,
+    "trials": [
+      {
+        "trial": 0,
+        "energy_hartree": -75.0127476158542,
+        "success": true,
+        "function_evaluations": 1,
+        "reused": true
+      }
+    ],
+    "parameters_path": "uccsd_params.json"
+  },
+  "timings_seconds": {
+    "core_ip": 18.41211494244635,
+    "valence_dip": 93.83770165964961,
+    "sector_diagnostics": 1.053718569688499,
+    "auger_gamma": 1.1786934221163392
+  },
+  "dip_spin_contamination": {
+    "A1": {
+      "mean_abs_error": 1.7156016099363993e-07,
+      "max_abs_error": 6.794591689285312e-07,
+      "count_gt_0p1": 0.0
+    },
+    "A2": {
+      "mean_abs_error": 2.2921168012574858e-07,
+      "max_abs_error": 7.1143975510779e-07,
+      "count_gt_0p1": 0.0
+    },
+    "B1": {
+      "mean_abs_error": 2.294101717527838e-07,
+      "max_abs_error": 7.858009114514175e-07,
+      "count_gt_0p1": 0.0
+    },
+    "B2": {
+      "mean_abs_error": 1.8443064315232103e-07,
+      "max_abs_error": 7.362121134946165e-07,
+      "count_gt_0p1": 0.0
+    }
+  },
+  "sector_weights": {
+    "diagnostic_only": true,
+    "projection_applied": false,
+    "register_space": "full_interleaved_spin_orbital",
+    "blocks": [
+      {
+        "channel": "reference",
+        "irrep": "A1",
+        "target_particle_number": 10,
+        "target_two_ms": 0,
+        "target_ms": 0.0,
+        "state_count": 1,
+        "joint_probability": {
+          "minimum": 1.0,
+          "mean": 1.0,
+          "maximum": 1.0
+        },
+        "maximum_joint_leakage": 0.0
+      },
+      {
+        "channel": "core_ionized",
+        "irrep": "A1",
+        "target_particle_number": 9,
+        "target_two_ms": 1,
+        "target_ms": 0.5,
+        "state_count": 10,
+        "joint_probability": {
+          "minimum": 0.9999999999999996,
+          "mean": 0.9999999999999998,
+          "maximum": 1.0000000000000007
+        },
+        "maximum_joint_leakage": 4.440892098500626e-16
+      },
+      {
+        "channel": "double_ionized",
+        "irrep": "A1",
+        "target_particle_number": 8,
+        "target_two_ms": 0,
+        "target_ms": 0.0,
+        "state_count": 30,
+        "joint_probability": {
+          "minimum": 0.9999999999999997,
+          "mean": 1.0,
+          "maximum": 1.0000000000000007
+        },
+        "maximum_joint_leakage": 3.3306690738754696e-16
+      },
+      {
+        "channel": "double_ionized",
+        "irrep": "A2",
+        "target_particle_number": 8,
+        "target_two_ms": 0,
+        "target_ms": 0.0,
+        "state_count": 26,
+        "joint_probability": {
+          "minimum": 0.9999999999999996,
+          "mean": 1.0,
+          "maximum": 1.0000000000000007
+        },
+        "maximum_joint_leakage": 4.440892098500626e-16
+      },
+      {
+        "channel": "double_ionized",
+        "irrep": "B1",
+        "target_particle_number": 8,
+        "target_two_ms": 0,
+        "target_ms": 0.0,
+        "state_count": 28,
+        "joint_probability": {
+          "minimum": 0.9999999999999991,
+          "mean": 1.0,
+          "maximum": 1.0000000000000004
+        },
+        "maximum_joint_leakage": 8.881784197001252e-16
+      },
+      {
+        "channel": "double_ionized",
+        "irrep": "B2",
+        "target_particle_number": 8,
+        "target_two_ms": 0,
+        "target_ms": 0.0,
+        "state_count": 28,
+        "joint_probability": {
+          "minimum": 0.9999999999999996,
+          "mean": 1.0,
+          "maximum": 1.0000000000000004
+        },
+        "maximum_joint_leakage": 4.440892098500626e-16
+      }
+    ]
+  }
+}

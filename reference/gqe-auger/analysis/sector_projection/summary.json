@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "diagnostic_projection_only": true,
+  "projected_roots_were_not_rediagonalized": true,
+  "config_path": "examples/h2o-auger-gqe/input/config.yaml",
+  "circuit_path": "examples/h2o-auger-gqe/input/artifacts/gqe_circuit.json",
+  "circuit_sha256": "603b47db7b59bf518db92d76bb5344294ba4c29d10c01f291d2db2542254dd74",
+  "reference_energy_hartree": -75.01199799441981,
+  "target_sectors": {
+    "IP": {
+      "particle_number": 9,
+      "two_ms": 1
+    },
+    "DIP": {
+      "particle_number": 8,
+      "two_ms": 0
+    }
+  },
+  "ip_blocks": [
+    {
+      "irrep": "A1",
+      "state_count": 10,
+      "joint_probability": {
+        "minimum": 0.9875850627144512,
+        "mean": 0.9913397374739116,
+        "maximum": 0.9989894465311634
+      },
+      "diagnostic_projected_energy_shift_ev": {
+        "mean_signed": -0.6221087273915622,
+        "mean_absolute": 0.6221087273915622,
+        "maximum_absolute": 0.9527123870219403
+      },
+      "projected_root_overlap": {
+        "max_abs_off_diagonal": 0.004014107823922477,
+        "minimum_eigenvalue": 0.9939924622297246,
+        "maximum_eigenvalue": 1.00634954064257,
+        "rank_at_1e_minus_10": 10,
+        "condition_number_positive_subspace": 1.0124317626967976
+      }
+    }
+  ],
+  "dip_blocks": [
+    {
+      "irrep": "A1",
+      "state_count": 30,
+      "joint_probability": {
+        "minimum": 0.9796746670238576,
+        "mean": 0.9879557888336382,
+        "maximum": 0.9967198410271675
+      },
+      "diagnostic_projected_energy_shift_ev": {
+        "mean_signed": -0.11533944755586888,
+        "mean_absolute": 0.20506158352697168,
+        "maximum_absolute": 0.7267626665819137
+      },
+      "projected_root_overlap": {
+        "max_abs_off_diagonal": 0.007709112836422788,
+        "minimum_eigenvalue": 0.9763970200290144,
+        "maximum_eigenvalue": 1.0126731808368543,
+        "rank_at_1e_minus_10": 30,
+        "condition_number_positive_subspace": 1.0371530843127337
+      }
+    },
+    {
+      "irrep": "A2",
+      "state_count": 26,
+      "joint_probability": {
+        "minimum": 0.9828796665169068,
+        "mean": 0.988393533527324,
+        "maximum": 0.9926324463917836
+      },
+      "diagnostic_projected_energy_shift_ev": {
+        "mean_signed": -0.3293609824796021,
+        "mean_absolute": 0.3293609824796021,
+        "maximum_absolute": 0.8105234324188793
+      },
+      "projected_root_overlap": {
+        "max_abs_off_diagonal": 0.005461989606281265,
+        "minimum_eigenvalue": 0.9849282922674442,
+        "maximum_eigenvalue": 1.0098250917723013,
+        "rank_at_1e_minus_10": 26,
+        "condition_number_positive_subspace": 1.0252777787990446
+      }
+    },
+    {
+      "irrep": "B1",
+      "state_count": 28,
+      "joint_probability": {
+        "minimum": 0.9747365880338066,
+        "mean": 0.9888432208514429,
+        "maximum": 0.9948385798509678
+      },
+      "diagnostic_projected_energy_shift_ev": {
+        "mean_signed": -0.231709429866493,
+        "mean_absolute": 0.237141569457965,
+        "maximum_absolute": 0.6368100842428547
+      },
+      "projected_root_overlap": {
+        "max_abs_off_diagonal": 0.00828524643620081,
+        "minimum_eigenvalue": 0.9815424366244271,
+        "maximum_eigenvalue": 1.0126742591391227,
+        "rank_at_1e_minus_10": 28,
+        "condition_number_positive_subspace": 1.0317172455851826
+      }
+    },
+    {
+      "irrep": "B2",
+      "state_count": 28,
+      "joint_probability": {
+        "minimum": 0.9828398543794963,
+        "mean": 0.9881394397310332,
+        "maximum": 0.9925212246650154
+      },
+      "diagnostic_projected_energy_shift_ev": {
+        "mean_signed": -0.20536485695603263,
+        "mean_absolute": 0.21506002203799743,
+        "maximum_absolute": 0.7389848362262719
+      },
+      "projected_root_overlap": {
+        "max_abs_off_diagonal": 0.00465968276256161,
+        "minimum_eigenvalue": 0.9840106285751402,
+        "maximum_eigenvalue": 1.009337503998561,
+        "rank_at_1e_minus_10": 28,
+        "condition_number_positive_subspace": 1.0257384165251289
+      }
+    }
+  ],
+  "spectrum_comparison": {
+    "diagnostic_projection_only": true,
+    "projected_roots_were_not_rediagonalized": true,
+    "selected_initial_state": {
+      "irrep": "A1",
+      "root": 0,
+      "joint_probability": 0.9989894465311634
+    },
+    "intensity_weighted_sector_contamination": 0.009538717792616953,
+    "stick_energy_shift_ev": {
+      "mean_signed": 0.1282236931044843,
+      "mean_absolute": 0.2005205713658391,
+      "maximum_absolute": 0.7221252594325025,
+      "strongest_15_mean_absolute": 0.11276628501792511
+    },
+    "stick_intensity_ratio_projected_to_raw": {
+      "median_positive_raw": 1.0125061317643023,
+      "strongest_15_median": 1.0091279015193864,
+      "total_intensity_ratio": 1.008253412305003
+    },
+    "broadened_spectrum_full_window": {
+      "cosine_similarity": 0.99876101085699,
+      "normalized_rmse": 0.011513407614402655,
+      "relative_integrated_absolute_difference": 0.06322441640296074,
+      "raw_peak_ev": 505.4833395949081,
+      "diagnostic_projected_peak_ev": 505.46091628795756,
+      "peak_shift_ev": -0.022423306950543065
+    },
+    "broadened_spectrum_450_510_ev": {
+      "cosine_similarity": 0.9987642481733544,
+      "normalized_rmse": 0.014110810162580516,
+      "relative_integrated_absolute_difference": 0.06198463309781896,
+      "raw_peak_ev": 505.4833395949081,
+      "diagnostic_projected_peak_ev": 505.46091628795756,
+      "peak_shift_ev": -0.022423306950543065
+    }
+  }
+}

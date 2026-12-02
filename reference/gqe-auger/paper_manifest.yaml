@@ -1,0 +1,61 @@
+schema_version: 3
+path_base: repository_root
+manuscript_title: "Auger Spectroscopy via Generative Quantum Eigensolver: A Quantum Approach to Molecular Excitations"
+associated_preprint: arXiv:2603.12859
+figures:
+  fig1:
+    description: GQE-q-sc-EOM-OCA workflow diagram
+    source: manuscript source
+  fig2:
+    description: H2O best-so-far GQE energy history
+    inputs:
+    - reference/gqe-auger/training_history.csv
+  fig3:
+    description: H2O GQE, core-filled CASCI, and experimental Auger spectra
+    inputs:
+    - examples/h2o-auger-gqe/expected/auger_spectrum.csv
+    - examples/h2o-auger-fci/expected/auger_spectrum.csv
+    external_input:
+      citation: Moddeman et al., J. Chem. Phys. 55, 2317-2336 (1971)
+      redistribution: excluded
+  fig4:
+    description: Available inputs for the GQE, UCCSD-VQE and CVS-CI spectra
+    inputs:
+    - examples/h2o-auger-gqe/expected/auger_spectrum.csv
+    - examples/h2o-auger-vqe/expected/auger_spectrum.csv
+    - examples/h2o-auger-fci/expected/auger_spectrum.csv
+  fig5:
+    description: LiH best-so-far GQE energy history (Supporting Information)
+    inputs:
+    - reference/gqe-auger/lih_training_history.csv
+  fig6:
+    description: LiH GQE + q-sc-EOM XAS spectrum and transitions (Supporting Information)
+    inputs:
+    - examples/lih-xas-gqe/expected/xas_spectrum.csv
+    - examples/lih-xas-gqe/expected/xas_transitions.csv
+tables:
+  table2_resources:
+    description: Ground-state reference-circuit energies and transpiled gate counts
+    inputs:
+    - reference/gqe-auger/resource_analysis/reported_table1.csv
+    - reference/gqe-auger/resource_analysis/transpiled_gate_counts.csv
+  table3_channels:
+    description: H2O Auger channel energies and relative intensities
+    inputs:
+    - reference/gqe-auger/analysis/casci_state_matching/channel_map.csv
+    - examples/h2o-auger-gqe/expected/auger_channels.csv
+    - reference/gqe-auger/analysis/casci_state_matching/table2_fci_matches.csv
+    - reference/gqe-auger/analysis/casci_state_matching/table2_channels.csv
+  table6_table7_measurement_workload:
+    description: Irrep-resolved expectation-value evaluation counts (Supporting Information)
+    inputs:
+    - reference/gqe-auger/resource_analysis/measurement_workload.csv
+  table8_sector_weights:
+    description: Target (N, M_S)-sector weights for GQE and UCCSD-VQE (Supporting Information)
+    inputs:
+    - reference/gqe-auger/analysis/sector_projection/state_sector_diagnostics.csv
+    - examples/h2o-auger-gqe/expected/auger_sector_diagnostics.csv
+    - examples/h2o-auger-vqe/expected/auger_sector_diagnostics.csv
+additional_examples:
+- examples/h2o-auger-vqe
+- examples/lih-xas-gqe

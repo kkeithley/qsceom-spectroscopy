@@ -1,0 +1,2210 @@
+{
+  "num_qubits": 12,
+  "num_electrons": 8,
+  "terms": [
+    {
+      "pauli": "IIIIIIIIIIII",
+      "coeff": -70.0686190568061
+    },
+    {
+      "pauli": "XXYYIIIIIIII",
+      "coeff": -0.03607500509810574
+    },
+    {
+      "pauli": "XXYZZZZZZZZY",
+      "coeff": 0.010125875168512613
+    },
+    {
+      "pauli": "XXIXZZZZZZXI",
+      "coeff": 0.010125875168512613
+    },
+    {
+      "pauli": "XXIIYYIIIIII",
+      "coeff": -0.031038930267528436
+    },
+    {
+      "pauli": "XXIIYZZZZYII",
+      "coeff": 0.005264809497345183
+    },
+    {
+      "pauli": "XXIIIXZZXIII",
+      "coeff": 0.005264809497345183
+    },
+    {
+      "pauli": "XXIIIIYYIIII",
+      "coeff": -0.03612954358508275
+    },
+    {
+      "pauli": "XXIIIIIIYYII",
+      "coeff": -0.025453319825283396
+    },
+    {
+      "pauli": "XXIIIIIIIIYY",
+      "coeff": -0.015494175463244242
+    },
+    {
+      "pauli": "XYYXIIIIIIII",
+      "coeff": 0.03607500509810574
+    },
+    {
+      "pauli": "XYYZZZZZZZZX",
+      "coeff": -0.010125875168512613
+    },
+    {
+      "pauli": "XYIYZZZZZZXI",
+      "coeff": 0.010125875168512613
+    },
+    {
+      "pauli": "XYIIYXIIIIII",
+      "coeff": 0.031038930267528436
+    },
+    {
+      "pauli": "XYIIYZZZZXII",
+      "coeff": -0.005264809497345183
+    },
+    {
+      "pauli": "XYIIIYZZXIII",
+      "coeff": 0.005264809497345183
+    },
+    {
+      "pauli": "XYIIIIYXIIII",
+      "coeff": 0.03612954358508275
+    },
+    {
+      "pauli": "XYIIIIIIYXII",
+      "coeff": 0.025453319825283396
+    },
+    {
+      "pauli": "XYIIIIIIIIYX",
+      "coeff": 0.015494175463244242
+    },
+    {
+      "pauli": "XZXXZXIIIIII",
+      "coeff": 0.005023323642189681
+    },
+    {
+      "pauli": "XZXXZZZZZXII",
+      "coeff": 0.010034403316339417
+    },
+    {
+      "pauli": "XZXYZYIIIIII",
+      "coeff": 0.005023323642189681
+    },
+    {
+      "pauli": "XZXYZZZZZYII",
+      "coeff": 0.010034403316339417
+    },
+    {
+      "pauli": "XZXIXZZZZZXI",
+      "coeff": 0.010754324061564999
+    },
+    {
+      "pauli": "XZXIYZZZZZYI",
+      "coeff": 0.00020265128758237033
+    },
+    {
+      "pauli": "XZXIIXZZZZZX",
+      "coeff": 0.019263907887324128
+    },
+    {
+      "pauli": "XZXIIYZZZZZY",
+      "coeff": 0.019263907887324128
+    },
+    {
+      "pauli": "XZXIIIIIXZXI",
+      "coeff": 0.015808423929147074
+    },
+    {
+      "pauli": "XZXIIIIIYZYI",
+      "coeff": 0.005458551836894849
+    },
+    {
+      "pauli": "XZXIIIIIIXZX",
+      "coeff": 0.024629159265171372
+    },
+    {
+      "pauli": "XZXIIIIIIYZY",
+      "coeff": 0.024629159265171372
+    },
+    {
+      "pauli": "XZYIYZZZZZXI",
+      "coeff": 0.01055167277398263
+    },
+    {
+      "pauli": "XZYIIIIIYZXI",
+      "coeff": 0.010349872092252225
+    },
+    {
+      "pauli": "XZZXYZZZZZZY",
+      "coeff": -0.019061256599741762
+    },
+    {
+      "pauli": "XZZXIXZZZZXI",
+      "coeff": -0.008509583825759129
+    },
+    {
+      "pauli": "XZZXIIIIYZZY",
+      "coeff": -0.019170607428276525
+    },
+    {
+      "pauli": "XZZXIIIIIXXI",
+      "coeff": -0.008820735336024302
+    },
+    {
+      "pauli": "XZZYYZZZZZZX",
+      "coeff": 0.019061256599741762
+    },
+    {
+      "pauli": "XZZYIYZZZZXI",
+      "coeff": -0.008509583825759129
+    },
+    {
+      "pauli": "XZZYIIIIYZZX",
+      "coeff": 0.019170607428276525
+    },
+    {
+      "pauli": "XZZYIIIIIYXI",
+      "coeff": -0.008820735336024302
+    },
+    {
+      "pauli": "XZZZXIIIIIII",
+      "coeff": 0.06070359659750114
+    },
+    {
+      "pauli": "XZZZXXZZZXII",
+      "coeff": 0.007886883055418788
+    },
+    {
+      "pauli": "XZZZXYZZZYII",
+      "coeff": 0.007886883055418788
+    },
+    {
+      "pauli": "XZZZXZIIIIII",
+      "coeff": 0.0261039142240527
+    },
+    {
+      "pauli": "XZZZXIZIIIII",
+      "coeff": 0.0055127114700461504
+    },
+    {
+      "pauli": "XZZZXIIZIIII",
+      "coeff": 0.017231882393760826
+    },
+    {
+      "pauli": "XZZZXIIIZIII",
+      "coeff": 0.000625713944621777
+    },
+    {
+      "pauli": "XZZZXIIIIZII",
+      "coeff": -0.014626439370662252
+    },
+    {
+      "pauli": "XZZZXIIIIIZI",
+      "coeff": -0.000693765802069063
+    },
+    {
+      "pauli": "XZZZXIIIIIIZ",
+      "coeff": 0.0034784930828819656
+    },
+    {
+      "pauli": "XZZZZXYYIIII",
+      "coeff": 0.011719170923714677
+    },
+    {
+      "pauli": "XZZZZXIIYYII",
+      "coeff": -0.01525215331528403
+    },
+    {
+      "pauli": "XZZZZXIIIIYY",
+      "coeff": 0.00417225888495103
+    },
+    {
+      "pauli": "XZZZZYYXIIII",
+      "coeff": -0.011719170923714677
+    },
+    {
+      "pauli": "XZZZZYIIYXII",
+      "coeff": 0.01525215331528403
+    },
+    {
+      "pauli": "XZZZZYIIIIYX",
+      "coeff": -0.00417225888495103
+    },
+    {
+      "pauli": "XZZZZZXXZXII",
+      "coeff": -0.014762236542381582
+    },
+    {
+      "pauli": "XZZZZZXYZYII",
+      "coeff": -0.014762236542381582
+    },
+    {
+      "pauli": "XZZZZZZZXIII",
+      "coeff": 0.13880334136146985
+    },
+    {
+      "pauli": "XZZZZZZZXZII",
+      "coeff": 0.024178801483908875
+    },
+    {
+      "pauli": "XZZZZZZZXIZI",
+      "coeff": 0.019713492518954923
+    },
+    {
+      "pauli": "XZZZZZZZXIIZ",
+      "coeff": 0.017246571021625426
+    },
+    {
+      "pauli": "XZZZZZZZZXYY",
+      "coeff": -0.002466921497329492
+    },
+    {
+      "pauli": "XZZZZZZZZYYX",
+      "coeff": 0.002466921497329492
+    },
+    {
+      "pauli": "XZZZZZZIXIII",
+      "coeff": 0.03961000295331472
+    },
+    {
+      "pauli": "XZZZZZIZXIII",
+      "coeff": 0.024847766410933135
+    },
+    {
+      "pauli": "XZZZZIZZXIII",
+      "coeff": 0.021995973149652952
+    },
+    {
+      "pauli": "XZZZIZZZXIII",
+      "coeff": 0.029882856205071737
+    },
+    {
+      "pauli": "XZZIXIIIIIII",
+      "coeff": -0.0017202033591708942
+    },
+    {
+      "pauli": "XZZIZZZZXIII",
+      "coeff": 0.018935522958189815
+    },
+    {
+      "pauli": "XZIZXIIIIIII",
+      "coeff": 0.003303120283018787
+    },
+    {
+      "pauli": "XZIZZZZZXIII",
+      "coeff": 0.02896992627452924
+    },
+    {
+      "pauli": "XIZZXIIIIIII",
+      "coeff": -0.0009439321934978513
+    },
+    {
+      "pauli": "XIZZZZZZXIII",
+      "coeff": 0.035700105133563725
+    },
+    {
+      "pauli": "YXXYIIIIIIII",
+      "coeff": 0.03607500509810574
+    },
+    {
+      "pauli": "YXXZZZZZZZZY",
+      "coeff": -0.010125875168512613
+    },
+    {
+      "pauli": "YXIXZZZZZZYI",
+      "coeff": 0.010125875168512613
+    },
+    {
+      "pauli": "YXIIXYIIIIII",
+      "coeff": 0.031038930267528436
+    },
+    {
+      "pauli": "YXIIXZZZZYII",
+      "coeff": -0.005264809497345183
+    },
+    {
+      "pauli": "YXIIIXZZYIII",
+      "coeff": 0.005264809497345183
+    },
+    {
+      "pauli": "YXIIIIXYIIII",
+      "coeff": 0.03612954358508275
+    },
+    {
+      "pauli": "YXIIIIIIXYII",
+      "coeff": 0.025453319825283396
+    },
+    {
+      "pauli": "YXIIIIIIIIXY",
+      "coeff": 0.015494175463244242
+    },
+    {
+      "pauli": "YYXXIIIIIIII",
+      "coeff": -0.03607500509810574
+    },
+    {
+      "pauli": "YYXZZZZZZZZX",
+      "coeff": 0.010125875168512613
+    },
+    {
+      "pauli": "YYIYZZZZZZYI",
+      "coeff": 0.010125875168512613
+    },
+    {
+      "pauli": "YYIIXXIIIIII",
+      "coeff": -0.031038930267528436
+    },
+    {
+      "pauli": "YYIIXZZZZXII",
+      "coeff": 0.005264809497345183
+    },
+    {
+      "pauli": "YYIIIYZZYIII",
+      "coeff": 0.005264809497345183
+    },
+    {
+      "pauli": "YYIIIIXXIIII",
+      "coeff": -0.03612954358508275
+    },
+    {
+      "pauli": "YYIIIIIIXXII",
+      "coeff": -0.025453319825283396
+    },
+    {
+      "pauli": "YYIIIIIIIIXX",
+      "coeff": -0.015494175463244242
+    },
+    {
+      "pauli": "YZXIXZZZZZYI",
+      "coeff": 0.01055167277398263
+    },
+    {
+      "pauli": "YZXIIIIIXZYI",
+      "coeff": 0.010349872092252225
+    },
+    {
+      "pauli": "YZYXZXIIIIII",
+      "coeff": 0.005023323642189681
+    },
+    {
+      "pauli": "YZYXZZZZZXII",
+      "coeff": 0.010034403316339417
+    },
+    {
+      "pauli": "YZYYZYIIIIII",
+      "coeff": 0.005023323642189681
+    },
+    {
+      "pauli": "YZYYZZZZZYII",
+      "coeff": 0.010034403316339417
+    },
+    {
+      "pauli": "YZYIXZZZZZXI",
+      "coeff": 0.00020265128758237033
+    },
+    {
+      "pauli": "YZYIYZZZZZYI",
+      "coeff": 0.010754324061564999
+    },
+    {
+      "pauli": "YZYIIXZZZZZX",
+      "coeff": 0.019263907887324128
+    },
+    {
+      "pauli": "YZYIIYZZZZZY",
+      "coeff": 0.019263907887324128
+    },
+    {
+      "pauli": "YZYIIIIIXZXI",
+      "coeff": 0.005458551836894849
+    },
+    {
+      "pauli": "YZYIIIIIYZYI",
+      "coeff": 0.015808423929147074
+    },
+    {
+      "pauli": "YZYIIIIIIXZX",
+      "coeff": 0.024629159265171372
+    },
+    {
+      "pauli": "YZYIIIIIIYZY",
+      "coeff": 0.024629159265171372
+    },
+    {
+      "pauli": "YZZXXZZZZZZY",
+      "coeff": 0.019061256599741762
+    },
+    {
+      "pauli": "YZZXIXZZZZYI",
+      "coeff": -0.008509583825759129
+    },
+    {
+      "pauli": "YZZXIIIIXZZY",
+      "coeff": 0.019170607428276525
+    },
+    {
+      "pauli": "YZZXIIIIIXYI",
+      "coeff": -0.008820735336024302
+    },
+    {
+      "pauli": "YZZYXZZZZZZX",
+      "coeff": -0.019061256599741762
+    },
+    {
+      "pauli": "YZZYIYZZZZYI",
+      "coeff": -0.008509583825759129
+    },
+    {
+      "pauli": "YZZYIIIIXZZX",
+      "coeff": -0.019170607428276525
+    },
+    {
+      "pauli": "YZZYIIIIIYYI",
+      "coeff": -0.008820735336024302
+    },
+    {
+      "pauli": "YZZZYIIIIIII",
+      "coeff": 0.06070359659750114
+    },
+    {
+      "pauli": "YZZZYXZZZXII",
+      "coeff": 0.007886883055418788
+    },
+    {
+      "pauli": "YZZZYYZZZYII",
+      "coeff": 0.007886883055418788
+    },
+    {
+      "pauli": "YZZZYZIIIIII",
+      "coeff": 0.0261039142240527
+    },
+    {
+      "pauli": "YZZZYIZIIIII",
+      "coeff": 0.0055127114700461504
+    },
+    {
+      "pauli": "YZZZYIIZIIII",
+      "coeff": 0.017231882393760826
+    },
+    {
+      "pauli": "YZZZYIIIZIII",
+      "coeff": 0.000625713944621777
+    },
+    {
+      "pauli": "YZZZYIIIIZII",
+      "coeff": -0.014626439370662252
+    },
+    {
+      "pauli": "YZZZYIIIIIZI",
+      "coeff": -0.000693765802069063
+    },
+    {
+      "pauli": "YZZZYIIIIIIZ",
+      "coeff": 0.0034784930828819656
+    },
+    {
+      "pauli": "YZZZZXXYIIII",
+      "coeff": -0.011719170923714677
+    },
+    {
+      "pauli": "YZZZZXIIXYII",
+      "coeff": 0.01525215331528403
+    },
+    {
+      "pauli": "YZZZZXIIIIXY",
+      "coeff": -0.00417225888495103
+    },
+    {
+      "pauli": "YZZZZYXXIIII",
+      "coeff": 0.011719170923714677
+    },
+    {
+      "pauli": "YZZZZYIIXXII",
+      "coeff": -0.01525215331528403
+    },
+    {
+      "pauli": "YZZZZYIIIIXX",
+      "coeff": 0.00417225888495103
+    },
+    {
+      "pauli": "YZZZZZYXZXII",
+      "coeff": -0.014762236542381582
+    },
+    {
+      "pauli": "YZZZZZYYZYII",
+      "coeff": -0.014762236542381582
+    },
+    {
+      "pauli": "YZZZZZZZYIII",
+      "coeff": 0.13880334136146985
+    },
+    {
+      "pauli": "YZZZZZZZYZII",
+      "coeff": 0.024178801483908875
+    },
+    {
+      "pauli": "YZZZZZZZYIZI",
+      "coeff": 0.019713492518954923
+    },
+    {
+      "pauli": "YZZZZZZZYIIZ",
+      "coeff": 0.017246571021625426
+    },
+    {
+      "pauli": "YZZZZZZZZXXY",
+      "coeff": 0.002466921497329492
+    },
+    {
+      "pauli": "YZZZZZZZZYXX",
+      "coeff": -0.002466921497329492
+    },
+    {
+      "pauli": "YZZZZZZIYIII",
+      "coeff": 0.03961000295331472
+    },
+    {
+      "pauli": "YZZZZZIZYIII",
+      "coeff": 0.024847766410933135
+    },
+    {
+      "pauli": "YZZZZIZZYIII",
+      "coeff": 0.021995973149652952
+    },
+    {
+      "pauli": "YZZZIZZZYIII",
+      "coeff": 0.029882856205071737
+    },
+    {
+      "pauli": "YZZIYIIIIIII",
+      "coeff": -0.0017202033591708942
+    },
+    {
+      "pauli": "YZZIZZZZYIII",
+      "coeff": 0.018935522958189815
+    },
+    {
+      "pauli": "YZIZYIIIIIII",
+      "coeff": 0.003303120283018787
+    },
+    {
+      "pauli": "YZIZZZZZYIII",
+      "coeff": 0.02896992627452924
+    },
+    {
+      "pauli": "YIZZYIIIIIII",
+      "coeff": -0.0009439321934978513
+    },
+    {
+      "pauli": "YIZZZZZZYIII",
+      "coeff": 0.035700105133563725
+    },
+    {
+      "pauli": "ZIIIIIIIIIII",
+      "coeff": 1.168321886573287
+    },
+    {
+      "pauli": "ZXZZZXIIIIII",
+      "coeff": -0.0009439321934978513
+    },
+    {
+      "pauli": "ZXZZZZZZZXII",
+      "coeff": 0.035700105133563725
+    },
+    {
+      "pauli": "ZYZZZYIIIIII",
+      "coeff": -0.0009439321934978513
+    },
+    {
+      "pauli": "ZYZZZZZZZYII",
+      "coeff": 0.035700105133563725
+    },
+    {
+      "pauli": "ZZIIIIIIIIII",
+      "coeff": 0.1820048595377408
+    },
+    {
+      "pauli": "ZIXZZZZZZZXI",
+      "coeff": 0.024520848106466667
+    },
+    {
+      "pauli": "ZIYZZZZZZZYI",
+      "coeff": 0.024520848106466667
+    },
+    {
+      "pauli": "ZIZIIIIIIIII",
+      "coeff": 0.1251241802975252
+    },
+    {
+      "pauli": "ZIIXZZZZZZZX",
+      "coeff": 0.03464672327497928
+    },
+    {
+      "pauli": "ZIIYZZZZZZZY",
+      "coeff": 0.03464672327497928
+    },
+    {
+      "pauli": "ZIIZIIIIIIII",
+      "coeff": 0.16119918539563094
+    },
+    {
+      "pauli": "ZIIIXZZZXIII",
+      "coeff": 0.01866835535556358
+    },
+    {
+      "pauli": "ZIIIYZZZYIII",
+      "coeff": 0.01866835535556358
+    },
+    {
+      "pauli": "ZIIIZIIIIIII",
+      "coeff": 0.13785563954062358
+    },
+    {
+      "pauli": "ZIIIIXZZZXII",
+      "coeff": 0.023933164852908764
+    },
+    {
+      "pauli": "ZIIIIYZZZYII",
+      "coeff": 0.023933164852908764
+    },
+    {
+      "pauli": "ZIIIIZIIIIII",
+      "coeff": 0.16889456980815198
+    },
+    {
+      "pauli": "ZIIIIIZIIIII",
+      "coeff": 0.15073073440069965
+    },
+    {
+      "pauli": "ZIIIIIIZIIII",
+      "coeff": 0.18686027798578242
+    },
+    {
+      "pauli": "ZIIIIIIIZIII",
+      "coeff": 0.12801742948284459
+    },
+    {
+      "pauli": "ZIIIIIIIIZII",
+      "coeff": 0.15347074930812798
+    },
+    {
+      "pauli": "ZIIIIIIIIIZI",
+      "coeff": 0.1405251464246742
+    },
+    {
+      "pauli": "ZIIIIIIIIIIZ",
+      "coeff": 0.15601932188791842
+    },
+    {
+      "pauli": "IXXYYIIIIIII",
+      "coeff": -0.0050233236421896805
+    },
+    {
+      "pauli": "IXXYZZZZYIII",
+      "coeff": -0.010034403316339417
+    },
+    {
+      "pauli": "IXXIXZZZZZZX",
+      "coeff": -0.008509583825759129
+    },
+    {
+      "pauli": "IXXIIYZZZZYI",
+      "coeff": -0.019061256599741762
+    },
+    {
+      "pauli": "IXXIIIIIXZZX",
+      "coeff": -0.008820735336024302
+    },
+    {
+      "pauli": "IXXIIIIIIYYI",
+      "coeff": -0.019170607428276525
+    },
+    {
+      "pauli": "IXYYXIIIIIII",
+      "coeff": 0.0050233236421896805
+    },
+    {
+      "pauli": "IXYYZZZZXIII",
+      "coeff": 0.010034403316339417
+    },
+    {
+      "pauli": "IXYIYZZZZZZX",
+      "coeff": -0.008509583825759129
+    },
+    {
+      "pauli": "IXYIIYZZZZXI",
+      "coeff": 0.019061256599741762
+    },
+    {
+      "pauli": "IXYIIIIIYZZX",
+      "coeff": -0.008820735336024302
+    },
+    {
+      "pauli": "IXYIIIIIIYXI",
+      "coeff": 0.019170607428276525
+    },
+    {
+      "pauli": "IXZXXZZZZZXI",
+      "coeff": 0.019263907887324128
+    },
+    {
+      "pauli": "IXZXYZZZZZYI",
+      "coeff": 0.019263907887324128
+    },
+    {
+      "pauli": "IXZXIXZZZZZX",
+      "coeff": 0.010754324061564999
+    },
+    {
+      "pauli": "IXZXIYZZZZZY",
+      "coeff": 0.00020265128758237033
+    },
+    {
+      "pauli": "IXZXIIIIXZXI",
+      "coeff": 0.024629159265171372
+    },
+    {
+      "pauli": "IXZXIIIIYZYI",
+      "coeff": 0.024629159265171372
+    },
+    {
+      "pauli": "IXZXIIIIIXZX",
+      "coeff": 0.015808423929147074
+    },
+    {
+      "pauli": "IXZXIIIIIYZY",
+      "coeff": 0.005458551836894849
+    },
+    {
+      "pauli": "IXZYIYZZZZZX",
+      "coeff": 0.01055167277398263
+    },
+    {
+      "pauli": "IXZYIIIIIYZX",
+      "coeff": 0.010349872092252225
+    },
+    {
+      "pauli": "IXZZXYZZYIII",
+      "coeff": -0.007886883055418788
+    },
+    {
+      "pauli": "IXZZXIXXIIII",
+      "coeff": 0.011719170923714677
+    },
+    {
+      "pauli": "IXZZXIIIXXII",
+      "coeff": -0.01525215331528403
+    },
+    {
+      "pauli": "IXZZXIIIIIXX",
+      "coeff": 0.00417225888495103
+    },
+    {
+      "pauli": "IXZZYYZZXIII",
+      "coeff": 0.007886883055418788
+    },
+    {
+      "pauli": "IXZZYIYXIIII",
+      "coeff": 0.011719170923714677
+    },
+    {
+      "pauli": "IXZZYIIIYXII",
+      "coeff": -0.01525215331528403
+    },
+    {
+      "pauli": "IXZZYIIIIIYX",
+      "coeff": 0.00417225888495103
+    },
+    {
+      "pauli": "IXZZZXIIIIII",
+      "coeff": 0.060703596597501165
+    },
+    {
+      "pauli": "IXZZZXZIIIII",
+      "coeff": 0.017231882393760826
+    },
+    {
+      "pauli": "IXZZZXIZIIII",
+      "coeff": 0.0055127114700461504
+    },
+    {
+      "pauli": "IXZZZXIIZIII",
+      "coeff": -0.014626439370662252
+    },
+    {
+      "pauli": "IXZZZXIIIZII",
+      "coeff": 0.000625713944621777
+    },
+    {
+      "pauli": "IXZZZXIIIIZI",
+      "coeff": 0.0034784930828819656
+    },
+    {
+      "pauli": "IXZZZXIIIIIZ",
+      "coeff": -0.000693765802069063
+    },
+    {
+      "pauli": "IXZZZZXYYIII",
+      "coeff": 0.014762236542381582
+    },
+    {
+      "pauli": "IXZZZZYYXIII",
+      "coeff": -0.014762236542381582
+    },
+    {
+      "pauli": "IXZZZZZZXIXX",
+      "coeff": -0.002466921497329492
+    },
+    {
+      "pauli": "IXZZZZZZYIYX",
+      "coeff": -0.002466921497329492
+    },
+    {
+      "pauli": "IXZZZZZZZXII",
+      "coeff": 0.13880334136146974
+    },
+    {
+      "pauli": "IXZZZZZZZXZI",
+      "coeff": 0.017246571021625426
+    },
+    {
+      "pauli": "IXZZZZZZZXIZ",
+      "coeff": 0.019713492518954923
+    },
+    {
+      "pauli": "IXZZZZZZIXII",
+      "coeff": 0.024178801483908875
+    },
+    {
+      "pauli": "IXZZZZZIZXII",
+      "coeff": 0.024847766410933135
+    },
+    {
+      "pauli": "IXZZZZIZZXII",
+      "coeff": 0.03961000295331472
+    },
+    {
+      "pauli": "IXZZZIZZZXII",
+      "coeff": 0.029882856205071737
+    },
+    {
+      "pauli": "IXZZIXIIIIII",
+      "coeff": 0.0261039142240527
+    },
+    {
+      "pauli": "IXZZIZZZZXII",
+      "coeff": 0.021995973149652952
+    },
+    {
+      "pauli": "IXZIZXIIIIII",
+      "coeff": 0.003303120283018787
+    },
+    {
+      "pauli": "IXZIZZZZZXII",
+      "coeff": 0.02896992627452924
+    },
+    {
+      "pauli": "IXIZZXIIIIII",
+      "coeff": -0.0017202033591708942
+    },
+    {
+      "pauli": "IXIZZZZZZXII",
+      "coeff": 0.018935522958189815
+    },
+    {
+      "pauli": "IYXXYIIIIIII",
+      "coeff": 0.0050233236421896805
+    },
+    {
+      "pauli": "IYXXZZZZYIII",
+      "coeff": 0.010034403316339417
+    },
+    {
+      "pauli": "IYXIXZZZZZZY",
+      "coeff": -0.008509583825759129
+    },
+    {
+      "pauli": "IYXIIXZZZZYI",
+      "coeff": 0.019061256599741762
+    },
+    {
+      "pauli": "IYXIIIIIXZZY",
+      "coeff": -0.008820735336024302
+    },
+    {
+      "pauli": "IYXIIIIIIXYI",
+      "coeff": 0.019170607428276525
+    },
+    {
+      "pauli": "IYYXXIIIIIII",
+      "coeff": -0.0050233236421896805
+    },
+    {
+      "pauli": "IYYXZZZZXIII",
+      "coeff": -0.010034403316339417
+    },
+    {
+      "pauli": "IYYIYZZZZZZY",
+      "coeff": -0.008509583825759129
+    },
+    {
+      "pauli": "IYYIIXZZZZXI",
+      "coeff": -0.019061256599741762
+    },
+    {
+      "pauli": "IYYIIIIIYZZY",
+      "coeff": -0.008820735336024302
+    },
+    {
+      "pauli": "IYYIIIIIIXXI",
+      "coeff": -0.019170607428276525
+    },
+    {
+      "pauli": "IYZXIXZZZZZY",
+      "coeff": 0.01055167277398263
+    },
+    {
+      "pauli": "IYZXIIIIIXZY",
+      "coeff": 0.010349872092252225
+    },
+    {
+      "pauli": "IYZYXZZZZZXI",
+      "coeff": 0.019263907887324128
+    },
+    {
+      "pauli": "IYZYYZZZZZYI",
+      "coeff": 0.019263907887324128
+    },
+    {
+      "pauli": "IYZYIXZZZZZX",
+      "coeff": 0.00020265128758237033
+    },
+    {
+      "pauli": "IYZYIYZZZZZY",
+      "coeff": 0.010754324061564999
+    },
+    {
+      "pauli": "IYZYIIIIXZXI",
+      "coeff": 0.024629159265171372
+    },
+    {
+      "pauli": "IYZYIIIIYZYI",
+      "coeff": 0.024629159265171372
+    },
+    {
+      "pauli": "IYZYIIIIIXZX",
+      "coeff": 0.005458551836894849
+    },
+    {
+      "pauli": "IYZYIIIIIYZY",
+      "coeff": 0.015808423929147074
+    },
+    {
+      "pauli": "IYZZXXZZYIII",
+      "coeff": 0.007886883055418788
+    },
+    {
+      "pauli": "IYZZXIXYIIII",
+      "coeff": 0.011719170923714677
+    },
+    {
+      "pauli": "IYZZXIIIXYII",
+      "coeff": -0.01525215331528403
+    },
+    {
+      "pauli": "IYZZXIIIIIXY",
+      "coeff": 0.00417225888495103
+    },
+    {
+      "pauli": "IYZZYXZZXIII",
+      "coeff": -0.007886883055418788
+    },
+    {
+      "pauli": "IYZZYIYYIIII",
+      "coeff": 0.011719170923714677
+    },
+    {
+      "pauli": "IYZZYIIIYYII",
+      "coeff": -0.01525215331528403
+    },
+    {
+      "pauli": "IYZZYIIIIIYY",
+      "coeff": 0.00417225888495103
+    },
+    {
+      "pauli": "IYZZZYIIIIII",
+      "coeff": 0.060703596597501165
+    },
+    {
+      "pauli": "IYZZZYZIIIII",
+      "coeff": 0.017231882393760826
+    },
+    {
+      "pauli": "IYZZZYIZIIII",
+      "coeff": 0.0055127114700461504
+    },
+    {
+      "pauli": "IYZZZYIIZIII",
+      "coeff": -0.014626439370662252
+    },
+    {
+      "pauli": "IYZZZYIIIZII",
+      "coeff": 0.000625713944621777
+    },
+    {
+      "pauli": "IYZZZYIIIIZI",
+      "coeff": 0.0034784930828819656
+    },
+    {
+      "pauli": "IYZZZYIIIIIZ",
+      "coeff": -0.000693765802069063
+    },
+    {
+      "pauli": "IYZZZZXXYIII",
+      "coeff": -0.014762236542381582
+    },
+    {
+      "pauli": "IYZZZZYXXIII",
+      "coeff": 0.014762236542381582
+    },
+    {
+      "pauli": "IYZZZZZZXIXY",
+      "coeff": -0.002466921497329492
+    },
+    {
+      "pauli": "IYZZZZZZYIYY",
+      "coeff": -0.002466921497329492
+    },
+    {
+      "pauli": "IYZZZZZZZYII",
+      "coeff": 0.13880334136146974
+    },
+    {
+      "pauli": "IYZZZZZZZYZI",
+      "coeff": 0.017246571021625426
+    },
+    {
+      "pauli": "IYZZZZZZZYIZ",
+      "coeff": 0.019713492518954923
+    },
+    {
+      "pauli": "IYZZZZZZIYII",
+      "coeff": 0.024178801483908875
+    },
+    {
+      "pauli": "IYZZZZZIZYII",
+      "coeff": 0.024847766410933135
+    },
+    {
+      "pauli": "IYZZZZIZZYII",
+      "coeff": 0.03961000295331472
+    },
+    {
+      "pauli": "IYZZZIZZZYII",
+      "coeff": 0.029882856205071737
+    },
+    {
+      "pauli": "IYZZIYIIIIII",
+      "coeff": 0.0261039142240527
+    },
+    {
+      "pauli": "IYZZIZZZZYII",
+      "coeff": 0.021995973149652952
+    },
+    {
+      "pauli": "IYZIZYIIIIII",
+      "coeff": 0.003303120283018787
+    },
+    {
+      "pauli": "IYZIZZZZZYII",
+      "coeff": 0.02896992627452924
+    },
+    {
+      "pauli": "IYIZZYIIIIII",
+      "coeff": -0.0017202033591708942
+    },
+    {
+      "pauli": "IYIZZZZZZYII",
+      "coeff": 0.018935522958189815
+    },
+    {
+      "pauli": "IZIIIIIIIIII",
+      "coeff": 1.1683218865732872
+    },
+    {
+      "pauli": "IZXZZZZZZZXI",
+      "coeff": 0.03464672327497928
+    },
+    {
+      "pauli": "IZYZZZZZZZYI",
+      "coeff": 0.03464672327497928
+    },
+    {
+      "pauli": "IZZIIIIIIIII",
+      "coeff": 0.16119918539563094
+    },
+    {
+      "pauli": "IZIXZZZZZZZX",
+      "coeff": 0.024520848106466667
+    },
+    {
+      "pauli": "IZIYZZZZZZZY",
+      "coeff": 0.024520848106466667
+    },
+    {
+      "pauli": "IZIZIIIIIIII",
+      "coeff": 0.1251241802975252
+    },
+    {
+      "pauli": "IZIIXZZZXIII",
+      "coeff": 0.023933164852908764
+    },
+    {
+      "pauli": "IZIIYZZZYIII",
+      "coeff": 0.023933164852908764
+    },
+    {
+      "pauli": "IZIIZIIIIIII",
+      "coeff": 0.16889456980815198
+    },
+    {
+      "pauli": "IZIIIXZZZXII",
+      "coeff": 0.01866835535556358
+    },
+    {
+      "pauli": "IZIIIYZZZYII",
+      "coeff": 0.01866835535556358
+    },
+    {
+      "pauli": "IZIIIZIIIIII",
+      "coeff": 0.13785563954062358
+    },
+    {
+      "pauli": "IZIIIIZIIIII",
+      "coeff": 0.18686027798578242
+    },
+    {
+      "pauli": "IZIIIIIZIIII",
+      "coeff": 0.15073073440069965
+    },
+    {
+      "pauli": "IZIIIIIIZIII",
+      "coeff": 0.15347074930812798
+    },
+    {
+      "pauli": "IZIIIIIIIZII",
+      "coeff": 0.12801742948284459
+    },
+    {
+      "pauli": "IZIIIIIIIIZI",
+      "coeff": 0.15601932188791842
+    },
+    {
+      "pauli": "IZIIIIIIIIIZ",
+      "coeff": 0.1405251464246742
+    },
+    {
+      "pauli": "IIXXYYIIIIII",
+      "coeff": -0.011828464775450024
+    },
+    {
+      "pauli": "IIXXYZZZZYII",
+      "coeff": -0.007179102698461163
+    },
+    {
+      "pauli": "IIXXIXZZXIII",
+      "coeff": -0.007179102698461163
+    },
+    {
+      "pauli": "IIXXIIYYIIII",
+      "coeff": -0.007192590964576003
+    },
+    {
+      "pauli": "IIXXIIIIYYII",
+      "coeff": -0.017753298280658733
+    },
+    {
+      "pauli": "IIXXIIIIIIYY",
+      "coeff": -0.03813517819735927
+    },
+    {
+      "pauli": "IIXYYXIIIIII",
+      "coeff": 0.011828464775450024
+    },
+    {
+      "pauli": "IIXYYZZZZXII",
+      "coeff": 0.007179102698461163
+    },
+    {
+      "pauli": "IIXYIYZZXIII",
+      "coeff": -0.007179102698461163
+    },
+    {
+      "pauli": "IIXYIIYXIIII",
+      "coeff": 0.007192590964576003
+    },
+    {
+      "pauli": "IIXYIIIIYXII",
+      "coeff": 0.017753298280658733
+    },
+    {
+      "pauli": "IIXYIIIIIIYX",
+      "coeff": 0.03813517819735927
+    },
+    {
+      "pauli": "IIXZXXZZZZZX",
+      "coeff": -0.0005318983911317524
+    },
+    {
+      "pauli": "IIXZXYZZZZZY",
+      "coeff": -0.0005318983911317524
+    },
+    {
+      "pauli": "IIXZXIIIXZXI",
+      "coeff": -0.007714369805091379
+    },
+    {
+      "pauli": "IIXZXIIIYZYI",
+      "coeff": 0.000813665659966022
+    },
+    {
+      "pauli": "IIXZXIIIIXZX",
+      "coeff": 0.011954999696443569
+    },
+    {
+      "pauli": "IIXZXIIIIYZY",
+      "coeff": 0.011954999696443569
+    },
+    {
+      "pauli": "IIXZYIIIYZXI",
+      "coeff": -0.008528035465057404
+    },
+    {
+      "pauli": "IIXZZXIIYZZY",
+      "coeff": -0.011141334036477546
+    },
+    {
+      "pauli": "IIXZZXIIIXXI",
+      "coeff": -0.019669369501534948
+    },
+    {
+      "pauli": "IIXZZYIIYZZX",
+      "coeff": 0.011141334036477546
+    },
+    {
+      "pauli": "IIXZZYIIIYXI",
+      "coeff": -0.019669369501534948
+    },
+    {
+      "pauli": "IIXZZZXXZZZX",
+      "coeff": -0.005923088234391041
+    },
+    {
+      "pauli": "IIXZZZXYZZZY",
+      "coeff": -0.005923088234391041
+    },
+    {
+      "pauli": "IIXZZZZZXXZX",
+      "coeff": 0.016147312500057943
+    },
+    {
+      "pauli": "IIXZZZZZXYZY",
+      "coeff": 0.016147312500057943
+    },
+    {
+      "pauli": "IIXZZZZZZZXI",
+      "coeff": 0.1917727801204012
+    },
+    {
+      "pauli": "IIXZZZZZZZXZ",
+      "coeff": 0.023322708635566795
+    },
+    {
+      "pauli": "IIXZZZZZZIXI",
+      "coeff": 0.009502014248604862
+    },
+    {
+      "pauli": "IIXZZZZZIZXI",
+      "coeff": 0.025649326748662802
+    },
+    {
+      "pauli": "IIXZZZZIZZXI",
+      "coeff": 0.047490186625794864
+    },
+    {
+      "pauli": "IIXZZZIZZZXI",
+      "coeff": 0.04156709839140383
+    },
+    {
+      "pauli": "IIXZZIZZZZXI",
+      "coeff": 0.03997805075771326
+    },
+    {
+      "pauli": "IIXZIZZZZZXI",
+      "coeff": 0.039446152366581506
+    },
+    {
+      "pauli": "IIXIZZZZZZXI",
+      "coeff": 0.022597568498055533
+    },
+    {
+      "pauli": "IIYXXYIIIIII",
+      "coeff": 0.011828464775450024
+    },
+    {
+      "pauli": "IIYXXZZZZYII",
+      "coeff": 0.007179102698461163
+    },
+    {
+      "pauli": "IIYXIXZZYIII",
+      "coeff": -0.007179102698461163
+    },
+    {
+      "pauli": "IIYXIIXYIIII",
+      "coeff": 0.007192590964576003
+    },
+    {
+      "pauli": "IIYXIIIIXYII",
+      "coeff": 0.017753298280658733
+    },
+    {
+      "pauli": "IIYXIIIIIIXY",
+      "coeff": 0.03813517819735927
+    },
+    {
+      "pauli": "IIYYXXIIIIII",
+      "coeff": -0.011828464775450024
+    },
+    {
+      "pauli": "IIYYXZZZZXII",
+      "coeff": -0.007179102698461163
+    },
+    {
+      "pauli": "IIYYIYZZYIII",
+      "coeff": -0.007179102698461163
+    },
+    {
+      "pauli": "IIYYIIXXIIII",
+      "coeff": -0.007192590964576003
+    },
+    {
+      "pauli": "IIYYIIIIXXII",
+      "coeff": -0.017753298280658733
+    },
+    {
+      "pauli": "IIYYIIIIIIXX",
+      "coeff": -0.03813517819735927
+    },
+    {
+      "pauli": "IIYZXIIIXZYI",
+      "coeff": -0.008528035465057404
+    },
+    {
+      "pauli": "IIYZYXZZZZZX",
+      "coeff": -0.0005318983911317524
+    },
+    {
+      "pauli": "IIYZYYZZZZZY",
+      "coeff": -0.0005318983911317524
+    },
+    {
+      "pauli": "IIYZYIIIXZXI",
+      "coeff": 0.000813665659966022
+    },
+    {
+      "pauli": "IIYZYIIIYZYI",
+      "coeff": -0.007714369805091379
+    },
+    {
+      "pauli": "IIYZYIIIIXZX",
+      "coeff": 0.011954999696443569
+    },
+    {
+      "pauli": "IIYZYIIIIYZY",
+      "coeff": 0.011954999696443569
+    },
+    {
+      "pauli": "IIYZZXIIXZZY",
+      "coeff": 0.011141334036477546
+    },
+    {
+      "pauli": "IIYZZXIIIXYI",
+      "coeff": -0.019669369501534948
+    },
+    {
+      "pauli": "IIYZZYIIXZZX",
+      "coeff": -0.011141334036477546
+    },
+    {
+      "pauli": "IIYZZYIIIYYI",
+      "coeff": -0.019669369501534948
+    },
+    {
+      "pauli": "IIYZZZYXZZZX",
+      "coeff": -0.005923088234391041
+    },
+    {
+      "pauli": "IIYZZZYYZZZY",
+      "coeff": -0.005923088234391041
+    },
+    {
+      "pauli": "IIYZZZZZYXZX",
+      "coeff": 0.016147312500057943
+    },
+    {
+      "pauli": "IIYZZZZZYYZY",
+      "coeff": 0.016147312500057943
+    },
+    {
+      "pauli": "IIYZZZZZZZYI",
+      "coeff": 0.1917727801204012
+    },
+    {
+      "pauli": "IIYZZZZZZZYZ",
+      "coeff": 0.023322708635566795
+    },
+    {
+      "pauli": "IIYZZZZZZIYI",
+      "coeff": 0.009502014248604862
+    },
+    {
+      "pauli": "IIYZZZZZIZYI",
+      "coeff": 0.025649326748662802
+    },
+    {
+      "pauli": "IIYZZZZIZZYI",
+      "coeff": 0.047490186625794864
+    },
+    {
+      "pauli": "IIYZZZIZZZYI",
+      "coeff": 0.04156709839140383
+    },
+    {
+      "pauli": "IIYZZIZZZZYI",
+      "coeff": 0.03997805075771326
+    },
+    {
+      "pauli": "IIYZIZZZZZYI",
+      "coeff": 0.039446152366581506
+    },
+    {
+      "pauli": "IIYIZZZZZZYI",
+      "coeff": 0.022597568498055533
+    },
+    {
+      "pauli": "IIZIIIIIIIII",
+      "coeff": 0.8123173471960149
+    },
+    {
+      "pauli": "IIZXZZZZZZZX",
+      "coeff": 0.022597568498055533
+    },
+    {
+      "pauli": "IIZYZZZZZZZY",
+      "coeff": 0.022597568498055533
+    },
+    {
+      "pauli": "IIZZIIIIIIII",
+      "coeff": 0.15813810761347147
+    },
+    {
+      "pauli": "IIZIXZZZXIII",
+      "coeff": 0.018000397635468807
+    },
+    {
+      "pauli": "IIZIYZZZYIII",
+      "coeff": 0.018000397635468807
+    },
+    {
+      "pauli": "IIZIZIIIIIII",
+      "coeff": 0.13771076060135135
+    },
+    {
+      "pauli": "IIZIIXZZZXII",
+      "coeff": 0.010821294937007644
+    },
+    {
+      "pauli": "IIZIIYZZZYII",
+      "coeff": 0.010821294937007644
+    },
+    {
+      "pauli": "IIZIIZIIIIII",
+      "coeff": 0.14953922537680137
+    },
+    {
+      "pauli": "IIZIIIZIIIII",
+      "coeff": 0.14994985063345784
+    },
+    {
+      "pauli": "IIZIIIIZIIII",
+      "coeff": 0.15714244159803384
+    },
+    {
+      "pauli": "IIZIIIIIZIII",
+      "coeff": 0.1250479297541912
+    },
+    {
+      "pauli": "IIZIIIIIIZII",
+      "coeff": 0.14280122803484996
+    },
+    {
+      "pauli": "IIZIIIIIIIZI",
+      "coeff": 0.11447789320725203
+    },
+    {
+      "pauli": "IIZIIIIIIIIZ",
+      "coeff": 0.15261307140461128
+    },
+    {
+      "pauli": "IIIXXYZZZZYI",
+      "coeff": 0.0005318983911317523
+    },
+    {
+      "pauli": "IIIXXIIIXZZX",
+      "coeff": -0.019669369501534948
+    },
+    {
+      "pauli": "IIIXXIIIIYYI",
+      "coeff": -0.011141334036477546
+    },
+    {
+      "pauli": "IIIXYYZZZZXI",
+      "coeff": -0.0005318983911317523
+    },
+    {
+      "pauli": "IIIXYIIIYZZX",
+      "coeff": -0.019669369501534948
+    },
+    {
+      "pauli": "IIIXYIIIIYXI",
+      "coeff": 0.011141334036477546
+    },
+    {
+      "pauli": "IIIXZXIIXZXI",
+      "coeff": 0.011954999696443569
+    },
+    {
+      "pauli": "IIIXZXIIYZYI",
+      "coeff": 0.011954999696443569
+    },
+    {
+      "pauli": "IIIXZXIIIXZX",
+      "coeff": -0.007714369805091379
+    },
+    {
+      "pauli": "IIIXZXIIIYZY",
+      "coeff": 0.000813665659966022
+    },
+    {
+      "pauli": "IIIXZYIIIYZX",
+      "coeff": -0.008528035465057404
+    },
+    {
+      "pauli": "IIIXZZXYZZYI",
+      "coeff": 0.005923088234391041
+    },
+    {
+      "pauli": "IIIXZZYYZZXI",
+      "coeff": -0.005923088234391041
+    },
+    {
+      "pauli": "IIIXZZZZXYYI",
+      "coeff": -0.016147312500057943
+    },
+    {
+      "pauli": "IIIXZZZZYYXI",
+      "coeff": 0.016147312500057943
+    },
+    {
+      "pauli": "IIIXZZZZZZZX",
+      "coeff": 0.1917727801204012
+    },
+    {
+      "pauli": "IIIXZZZZZZIX",
+      "coeff": 0.023322708635566795
+    },
+    {
+      "pauli": "IIIXZZZZZIZX",
+      "coeff": 0.025649326748662802
+    },
+    {
+      "pauli": "IIIXZZZZIZZX",
+      "coeff": 0.009502014248604862
+    },
+    {
+      "pauli": "IIIXZZZIZZZX",
+      "coeff": 0.04156709839140383
+    },
+    {
+      "pauli": "IIIXZZIZZZZX",
+      "coeff": 0.047490186625794864
+    },
+    {
+      "pauli": "IIIXZIZZZZZX",
+      "coeff": 0.039446152366581506
+    },
+    {
+      "pauli": "IIIXIZZZZZZX",
+      "coeff": 0.03997805075771326
+    },
+    {
+      "pauli": "IIIYXXZZZZYI",
+      "coeff": -0.0005318983911317523
+    },
+    {
+      "pauli": "IIIYXIIIXZZY",
+      "coeff": -0.019669369501534948
+    },
+    {
+      "pauli": "IIIYXIIIIXYI",
+      "coeff": 0.011141334036477546
+    },
+    {
+      "pauli": "IIIYYXZZZZXI",
+      "coeff": 0.0005318983911317523
+    },
+    {
+      "pauli": "IIIYYIIIYZZY",
+      "coeff": -0.019669369501534948
+    },
+    {
+      "pauli": "IIIYYIIIIXXI",
+      "coeff": -0.011141334036477546
+    },
+    {
+      "pauli": "IIIYZXIIIXZY",
+      "coeff": -0.008528035465057404
+    },
+    {
+      "pauli": "IIIYZYIIXZXI",
+      "coeff": 0.011954999696443569
+    },
+    {
+      "pauli": "IIIYZYIIYZYI",
+      "coeff": 0.011954999696443569
+    },
+    {
+      "pauli": "IIIYZYIIIXZX",
+      "coeff": 0.000813665659966022
+    },
+    {
+      "pauli": "IIIYZYIIIYZY",
+      "coeff": -0.007714369805091379
+    },
+    {
+      "pauli": "IIIYZZXXZZYI",
+      "coeff": -0.005923088234391041
+    },
+    {
+      "pauli": "IIIYZZYXZZXI",
+      "coeff": 0.005923088234391041
+    },
+    {
+      "pauli": "IIIYZZZZXXYI",
+      "coeff": 0.016147312500057943
+    },
+    {
+      "pauli": "IIIYZZZZYXXI",
+      "coeff": -0.016147312500057943
+    },
+    {
+      "pauli": "IIIYZZZZZZZY",
+      "coeff": 0.1917727801204012
+    },
+    {
+      "pauli": "IIIYZZZZZZIY",
+      "coeff": 0.023322708635566795
+    },
+    {
+      "pauli": "IIIYZZZZZIZY",
+      "coeff": 0.025649326748662802
+    },
+    {
+      "pauli": "IIIYZZZZIZZY",
+      "coeff": 0.009502014248604862
+    },
+    {
+      "pauli": "IIIYZZZIZZZY",
+      "coeff": 0.04156709839140383
+    },
+    {
+      "pauli": "IIIYZZIZZZZY",
+      "coeff": 0.047490186625794864
+    },
+    {
+      "pauli": "IIIYZIZZZZZY",
+      "coeff": 0.039446152366581506
+    },
+    {
+      "pauli": "IIIYIZZZZZZY",
+      "coeff": 0.03997805075771326
+    },
+    {
+      "pauli": "IIIZIIIIIIII",
+      "coeff": 0.8123173471960151
+    },
+    {
+      "pauli": "IIIZXZZZXIII",
+      "coeff": 0.010821294937007644
+    },
+    {
+      "pauli": "IIIZYZZZYIII",
+      "coeff": 0.010821294937007644
+    },
+    {
+      "pauli": "IIIZZIIIIIII",
+      "coeff": 0.14953922537680137
+    },
+    {
+      "pauli": "IIIZIXZZZXII",
+      "coeff": 0.018000397635468807
+    },
+    {
+      "pauli": "IIIZIYZZZYII",
+      "coeff": 0.018000397635468807
+    },
+    {
+      "pauli": "IIIZIZIIIIII",
+      "coeff": 0.13771076060135135
+    },
+    {
+      "pauli": "IIIZIIZIIIII",
+      "coeff": 0.15714244159803384
+    },
+    {
+      "pauli": "IIIZIIIZIIII",
+      "coeff": 0.14994985063345784
+    },
+    {
+      "pauli": "IIIZIIIIZIII",
+      "coeff": 0.14280122803484996
+    },
+    {
+      "pauli": "IIIZIIIIIZII",
+      "coeff": 0.1250479297541912
+    },
+    {
+      "pauli": "IIIZIIIIIIZI",
+      "coeff": 0.15261307140461128
+    },
+    {
+      "pauli": "IIIZIIIIIIIZ",
+      "coeff": 0.11447789320725203
+    },
+    {
+      "pauli": "IIIIXXYYIIII",
+      "coeff": -0.013959299738502991
+    },
+    {
+      "pauli": "IIIIXXIIYYII",
+      "coeff": -0.017239700110358847
+    },
+    {
+      "pauli": "IIIIXXIIIIYY",
+      "coeff": -0.017243611093818143
+    },
+    {
+      "pauli": "IIIIXYYXIIII",
+      "coeff": 0.013959299738502991
+    },
+    {
+      "pauli": "IIIIXYIIYXII",
+      "coeff": 0.017239700110358847
+    },
+    {
+      "pauli": "IIIIXYIIIIYX",
+      "coeff": 0.017243611093818143
+    },
+    {
+      "pauli": "IIIIXZXXZXII",
+      "coeff": 0.0004177700900747667
+    },
+    {
+      "pauli": "IIIIXZXYZYII",
+      "coeff": 0.0004177700900747667
+    },
+    {
+      "pauli": "IIIIXZZZXIII",
+      "coeff": 0.11404231883564456
+    },
+    {
+      "pauli": "IIIIXZZZXZII",
+      "coeff": 0.011164846120804043
+    },
+    {
+      "pauli": "IIIIXZZZXIZI",
+      "coeff": 0.02489820080997401
+    },
+    {
+      "pauli": "IIIIXZZZXIIZ",
+      "coeff": 0.01041320757785351
+    },
+    {
+      "pauli": "IIIIXZZZZXYY",
+      "coeff": -0.014484993232120501
+    },
+    {
+      "pauli": "IIIIXZZZZYYX",
+      "coeff": 0.014484993232120501
+    },
+    {
+      "pauli": "IIIIXZZIXIII",
+      "coeff": 0.029149512542147808
+    },
+    {
+      "pauli": "IIIIXZIZXIII",
+      "coeff": 0.029567282632222577
+    },
+    {
+      "pauli": "IIIIXIZZXIII",
+      "coeff": 0.030378859871408478
+    },
+    {
+      "pauli": "IIIIYXXYIIII",
+      "coeff": 0.013959299738502991
+    },
+    {
+      "pauli": "IIIIYXIIXYII",
+      "coeff": 0.017239700110358847
+    },
+    {
+      "pauli": "IIIIYXIIIIXY",
+      "coeff": 0.017243611093818143
+    },
+    {
+      "pauli": "IIIIYYXXIIII",
+      "coeff": -0.013959299738502991
+    },
+    {
+      "pauli": "IIIIYYIIXXII",
+      "coeff": -0.017239700110358847
+    },
+    {
+      "pauli": "IIIIYYIIIIXX",
+      "coeff": -0.017243611093818143
+    },
+    {
+      "pauli": "IIIIYZYXZXII",
+      "coeff": 0.0004177700900747667
+    },
+    {
+      "pauli": "IIIIYZYYZYII",
+      "coeff": 0.0004177700900747667
+    },
+    {
+      "pauli": "IIIIYZZZYIII",
+      "coeff": 0.11404231883564456
+    },
+    {
+      "pauli": "IIIIYZZZYZII",
+      "coeff": 0.011164846120804043
+    },
+    {
+      "pauli": "IIIIYZZZYIZI",
+      "coeff": 0.02489820080997401
+    },
+    {
+      "pauli": "IIIIYZZZYIIZ",
+      "coeff": 0.01041320757785351
+    },
+    {
+      "pauli": "IIIIYZZZZXXY",
+      "coeff": 0.014484993232120501
+    },
+    {
+      "pauli": "IIIIYZZZZYXX",
+      "coeff": -0.014484993232120501
+    },
+    {
+      "pauli": "IIIIYZZIYIII",
+      "coeff": 0.029149512542147808
+    },
+    {
+      "pauli": "IIIIYZIZYIII",
+      "coeff": 0.029567282632222577
+    },
+    {
+      "pauli": "IIIIYIZZYIII",
+      "coeff": 0.030378859871408478
+    },
+    {
+      "pauli": "IIIIZIIIIIII",
+      "coeff": 0.8221789680076657
+    },
+    {
+      "pauli": "IIIIZXZZZXII",
+      "coeff": 0.030378859871408474
+    },
+    {
+      "pauli": "IIIIZYZZZYII",
+      "coeff": 0.030378859871408474
+    },
+    {
+      "pauli": "IIIIZZIIIIII",
+      "coeff": 0.195490476305824
+    },
+    {
+      "pauli": "IIIIZIZIIIII",
+      "coeff": 0.16818794485691657
+    },
+    {
+      "pauli": "IIIIZIIZIIII",
+      "coeff": 0.18214724459541953
+    },
+    {
+      "pauli": "IIIIZIIIZIII",
+      "coeff": 0.12000912296625008
+    },
+    {
+      "pauli": "IIIIZIIIIZII",
+      "coeff": 0.1372488230766089
+    },
+    {
+      "pauli": "IIIIZIIIIIZI",
+      "coeff": 0.134751974452019
+    },
+    {
+      "pauli": "IIIIZIIIIIIZ",
+      "coeff": 0.15199558554583714
+    },
+    {
+      "pauli": "IIIIIXXYYIII",
+      "coeff": -0.0004177700900747667
+    },
+    {
+      "pauli": "IIIIIXYYXIII",
+      "coeff": 0.0004177700900747667
+    },
+    {
+      "pauli": "IIIIIXZZXIXX",
+      "coeff": -0.014484993232120501
+    },
+    {
+      "pauli": "IIIIIXZZYIYX",
+      "coeff": -0.014484993232120501
+    },
+    {
+      "pauli": "IIIIIXZZZXII",
+      "coeff": 0.11404231883564452
+    },
+    {
+      "pauli": "IIIIIXZZZXZI",
+      "coeff": 0.01041320757785351
+    },
+    {
+      "pauli": "IIIIIXZZZXIZ",
+      "coeff": 0.02489820080997401
+    },
+    {
+      "pauli": "IIIIIXZZIXII",
+      "coeff": 0.011164846120804043
+    },
+    {
+      "pauli": "IIIIIXZIZXII",
+      "coeff": 0.029567282632222577
+    },
+    {
+      "pauli": "IIIIIXIZZXII",
+      "coeff": 0.029149512542147808
+    },
+    {
+      "pauli": "IIIIIYXXYIII",
+      "coeff": 0.0004177700900747667
+    },
+    {
+      "pauli": "IIIIIYYXXIII",
+      "coeff": -0.0004177700900747667
+    },
+    {
+      "pauli": "IIIIIYZZXIXY",
+      "coeff": -0.014484993232120501
+    },
+    {
+      "pauli": "IIIIIYZZYIYY",
+      "coeff": -0.014484993232120501
+    },
+    {
+      "pauli": "IIIIIYZZZYII",
+      "coeff": 0.11404231883564452
+    },
+    {
+      "pauli": "IIIIIYZZZYZI",
+      "coeff": 0.01041320757785351
+    },
+    {
+      "pauli": "IIIIIYZZZYIZ",
+      "coeff": 0.02489820080997401
+    },
+    {
+      "pauli": "IIIIIYZZIYII",
+      "coeff": 0.011164846120804043
+    },
+    {
+      "pauli": "IIIIIYZIZYII",
+      "coeff": 0.029567282632222577
+    },
+    {
+      "pauli": "IIIIIYIZZYII",
+      "coeff": 0.029149512542147808
+    },
+    {
+      "pauli": "IIIIIZIIIIII",
+      "coeff": 0.8221789680076655
+    },
+    {
+      "pauli": "IIIIIZZIIIII",
+      "coeff": 0.18214724459541953
+    },
+    {
+      "pauli": "IIIIIZIZIIII",
+      "coeff": 0.16818794485691657
+    },
+    {
+      "pauli": "IIIIIZIIZIII",
+      "coeff": 0.1372488230766089
+    },
+    {
+      "pauli": "IIIIIZIIIZII",
+      "coeff": 0.12000912296625008
+    },
+    {
+      "pauli": "IIIIIZIIIIZI",
+      "coeff": 0.15199558554583714
+    },
+    {
+      "pauli": "IIIIIZIIIIIZ",
+      "coeff": 0.134751974452019
+    },
+    {
+      "pauli": "IIIIIIXXYYII",
+      "coeff": -0.00963722901532938
+    },
+    {
+      "pauli": "IIIIIIXXIIYY",
+      "coeff": -0.006091036138452903
+    },
+    {
+      "pauli": "IIIIIIXYYXII",
+      "coeff": 0.00963722901532938
+    },
+    {
+      "pauli": "IIIIIIXYIIYX",
+      "coeff": 0.006091036138452903
+    },
+    {
+      "pauli": "IIIIIIYXXYII",
+      "coeff": 0.00963722901532938
+    },
+    {
+      "pauli": "IIIIIIYXIIXY",
+      "coeff": 0.006091036138452903
+    },
+    {
+      "pauli": "IIIIIIYYXXII",
+      "coeff": -0.00963722901532938
+    },
+    {
+      "pauli": "IIIIIIYYIIXX",
+      "coeff": -0.006091036138452903
+    },
+    {
+      "pauli": "IIIIIIZIIIII",
+      "coeff": 0.8195072621634428
+    },
+    {
+      "pauli": "IIIIIIZZIIII",
+      "coeff": 0.22003977334376135
+    },
+    {
+      "pauli": "IIIIIIZIZIII",
+      "coeff": 0.13755965568425418
+    },
+    {
+      "pauli": "IIIIIIZIIZII",
+      "coeff": 0.14719688469958356
+    },
+    {
+      "pauli": "IIIIIIZIIIZI",
+      "coeff": 0.15012683765012858
+    },
+    {
+      "pauli": "IIIIIIZIIIIZ",
+      "coeff": 0.15621787378858148
+    },
+    {
+      "pauli": "IIIIIIIZIIII",
+      "coeff": 0.8195072621634426
+    },
+    {
+      "pauli": "IIIIIIIZZIII",
+      "coeff": 0.14719688469958356
+    },
+    {
+      "pauli": "IIIIIIIZIZII",
+      "coeff": 0.13755965568425418
+    },
+    {
+      "pauli": "IIIIIIIZIIZI",
+      "coeff": 0.15621787378858148
+    },
+    {
+      "pauli": "IIIIIIIZIIIZ",
+      "coeff": 0.15012683765012858
+    },
+    {
+      "pauli": "IIIIIIIIXXYY",
+      "coeff": -0.028829581829914137
+    },
+    {
+      "pauli": "IIIIIIIIXYYX",
+      "coeff": 0.028829581829914137
+    },
+    {
+      "pauli": "IIIIIIIIYXXY",
+      "coeff": 0.028829581829914137
+    },
+    {
+      "pauli": "IIIIIIIIYYXX",
+      "coeff": -0.028829581829914137
+    },
+    {
+      "pauli": "IIIIIIIIZIII",
+      "coeff": 0.3860432397221874
+    },
+    {
+      "pauli": "IIIIIIIIZZII",
+      "coeff": 0.14923920897353887
+    },
+    {
+      "pauli": "IIIIIIIIZIZI",
+      "coeff": 0.11270425110257434
+    },
+    {
+      "pauli": "IIIIIIIIZIIZ",
+      "coeff": 0.14153383293248847
+    },
+    {
+      "pauli": "IIIIIIIIIZII",
+      "coeff": 0.3860432397221872
+    },
+    {
+      "pauli": "IIIIIIIIIZZI",
+      "coeff": 0.14153383293248847
+    },
+    {
+      "pauli": "IIIIIIIIIZIZ",
+      "coeff": 0.11270425110257434
+    },
+    {
+      "pauli": "IIIIIIIIIIZI",
+      "coeff": 0.3776199391382268
+    },
+    {
+      "pauli": "IIIIIIIIIIZZ",
+      "coeff": 0.15482924021509586
+    },
+    {
+      "pauli": "IIIIIIIIIIIZ",
+      "coeff": 0.377619939138227
+    }
+  ]
+}

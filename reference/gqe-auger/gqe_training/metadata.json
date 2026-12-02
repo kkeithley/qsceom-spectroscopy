@@ -1,0 +1,18 @@
+{
+  "training_job": 59952,
+  "seed": 2749185631,
+  "epochs_completed": 2500,
+  "curve_source": "Per-epoch best energy printed by TrainPipeline.on_train_epoch_end in the Slurm stdout; nine decimal places. W&B epoch-reduced best energy is not used because float32 averaging distorts it.",
+  "reference": {
+    "energy_hartree": -75.01284912853454,
+    "tolerance_hartree": 0.0016
+  },
+  "selected_circuit": {
+    "epoch": 2499,
+    "energy_hartree": -75.0119979944205,
+    "error_mha": 0.8511341140433615
+  },
+  "first_chemical_accuracy_epoch": 397,
+  "source_log": "gqe_training/h2o/training_stdout.txt",
+  "selection_rule": "cumulative minimum from one pre-specified seed/run; no seed selection"
+}

@@ -1,0 +1,164 @@
+schema_version: 1
+associated_preprint: arXiv:2603.12859
+scope:
+  starts_from: selected trained circuits or saved VQE parameters
+  includes:
+  - circuit and Hamiltonian verification
+  - q-sc-EOM and transition-RDM calculations
+  - OCA spectra
+  - sector and CASCI-state diagnostics
+  - circuit-resource analysis
+  excludes:
+  - GQE training
+  - trainer checkpoint replay
+  - regeneration of the archived training history
+h2o:
+  geometry_angstrom:
+  - - O
+    - - 0.0
+      - 0.0
+      - 0.0
+  - - H
+    - - -0.7586
+      - 0.0
+      - 0.587
+  - - H
+    - - 0.7586
+      - 0.0
+      - 0.587
+  basis: sto-3g
+  active_space:
+    electrons: 8
+    spatial_orbitals: 6
+    qubits: 12
+  full_qsceom_space:
+    electrons: 10
+    spatial_orbitals: 7
+    qubits: 14
+  gqe_training:
+    repository: https://github.com/shunsuke-yamamoto-mhrt/gqe-cudaq-auger
+    source_commit: df7227e
+    run_id: pad3e6iv
+    run_name: h2o-paper-seed2749185631-orbital-save-20260929
+    method: GRPO
+    seed: 2749185631
+    selected_checkpoint_epoch: 2499
+    selected_tokens: 60
+    expanded_pauli_rotations: 60
+    operator_pool_size: 224
+    vocabulary_size: 2689
+    epochs_completed: 2500
+    training_job: 59952
+    orbital_transfer: Saved SCF orbitals, canonical exp(+i theta P) gates; no phase
+      search or energy fitting
+    rng_limitation: The upstream trainer seeds after model construction; the seed
+      alone does not fix initial model weights.
+  artifacts:
+    gqe_replay_checkpoint:
+      path: examples/h2o-auger-gqe/input/artifacts/last.ckpt
+      description: Lightweight replay input converted from the archived circuit, orbitals, and Hamiltonian.
+    gqe_circuit:
+      path: reference/gqe-auger/archived_inputs/h2o-auger-gqe/gqe_circuit.json
+      sha256: 603b47db7b59bf518db92d76bb5344294ba4c29d10c01f291d2db2542254dd74
+    gqe_hamiltonian:
+      path: reference/gqe-auger/archived_inputs/h2o-auger-gqe/gqe_hamiltonian.json
+      sha256: 2093172e12c63318941c869049df5a14f48c82d3ef5513ba83ac97e9ab8657af
+    vqe_parameters:
+      path: examples/h2o-auger-vqe/input/artifacts/vqe_parameters.json
+      sha256: 645091d6e7aa337a3a3b4cb0437d01eedd1553d11f976799745427fa0dc70193
+    training_history:
+      path: reference/gqe-auger/training_history.csv
+      sha256: c0554542e67eee64f0e0f10d7a69986eb44935ea4895425e16ed9ebd23de4e54
+    training_scf:
+      path: reference/gqe-auger/archived_inputs/h2o-auger-gqe/training_scf.chk
+      sha256: 9155c6ee25ca56eedadad9cc129e4e0a007d2f246dc62dd02075c465873d4fe2
+    operator_pool:
+      path: reference/gqe-auger/archived_inputs/h2o-auger-gqe/operator_pool.json
+      sha256: 41840c84f15f41b3cdd593484e4511082fe2fff63b7383e65ffc9faa3ff03685
+  verified_results:
+    frozen_core_casci_energy_hartree: -75.01284912853454
+    gqe_energy_hartree: -75.0119979944205
+    gqe_error_millihartree: 0.8511341140433615
+    vqe_energy_hartree: -75.0127476158541
+    vqe_error_millihartree: 0.1015126804
+    auger_peak_ev:
+      gqe: 505.49392369937885
+      vqe: 505.4818838743
+      casci: 505.0885631344
+    transition_count:
+      gqe: 112
+      vqe: 112
+      casci: 165
+    raw_particle_number_8_probability: 0.9999665257378804
+    raw_sz_zero_probability: 0.9999506627715338
+    production_uses_raw_state: true
+    sector_projection_is_diagnostic_only: true
+    final_state_reference: core-filled CASCI(6e,6o)
+    raw_joint_sector_probability: 0.9999424990544379
+lih:
+  geometry_angstrom:
+  - - Li
+    - - 0.0
+      - 0.0
+      - 0.0
+  - - H
+    - - 0.0
+      - 0.0
+      - 1.6
+  basis: sto-3g
+  active_space:
+    electrons: 2
+    spatial_orbitals: 5
+    qubits: 10
+  full_qsceom_space:
+    electrons: 4
+    spatial_orbitals: 6
+    qubits: 12
+  gqe_training:
+    repository: https://github.com/shunsuke-yamamoto-mhrt/gqe-cudaq-auger
+    config: configs/paper_lih.yaml
+    run_name: lih-paper-seed2749185631
+    method: GRPO
+    seed: 2749185631
+    first_chemical_accuracy_epoch: 91
+    selected_first_generated_epoch: 95
+    selected_checkpoint_epoch: 99
+    selected_tokens: 20
+    expanded_pauli_rotations: 20
+    operator_pool_size: 64
+    vocabulary_size: 769
+    epochs_completed: 100
+    training_job: 144051
+    orbital_transfer: Saved SCF orbitals, canonical exp(+i theta P) gates; no phase
+      search or energy fitting
+    rng_limitation: The upstream trainer seeds after model construction; the seed
+      alone does not fix initial model weights.
+  artifacts:
+    gqe_replay_checkpoint:
+      path: examples/lih-xas-gqe/input/artifacts/last.ckpt
+      sha256: fe58ac12da5e67e9604f7d3dbd5e78f776874829ea1e77b32d99b00ab0821c8a
+      description: Lightweight replay checkpoint containing saved training orbitals, Hamiltonian, operator pool, and selected 20-token circuit.
+    training_history:
+      path: reference/gqe-auger/lih_training_history.csv
+      sha256: 00c5b6e6767b5a709ccb1dc9d8acd72c820e6430b7f4b92710e17556939dc429
+  verified_results:
+    frozen_core_casci_energy_hartree: -7.882096599921154
+    gqe_energy_hartree: -7.880970931095393
+    gqe_error_millihartree: 1.1256688257610392
+    xas_peak_ev: 58.010000000000005
+    transition_count: 46
+    raw_particle_number_4_probability: 0.9999148086061785
+    raw_sz_zero_probability: 0.9999357314297606
+    raw_joint_sector_probability: 0.9999148086061785
+    production_uses_raw_state: true
+oca:
+  resource: src/qsceom_spectroscopy/spectroscopy/data/OCA.dat
+  sha256: b63c3ce2fde7c14181d6050c85d01e2fa7449792103e32835f56a7518d991be0
+  license: LGPL-2.1-only
+  source: OpenMolcas OCA table, July 2023 header revision
+  oxygen_table_attribution: Walters and Bhalla
+  interpolation_applied: false
+  gaussian_hwhm_ev: 1.0
+external_comparisons:
+  redistributed: false
+  policy: cite the original publications; intermediate transcriptions are excluded

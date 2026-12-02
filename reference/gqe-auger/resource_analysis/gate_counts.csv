@@ -1,0 +1,9 @@
+method,space,mode,n_qubits,depth_columns,one_qubit,two_qubit,total,cx,h,rx,rz,x
+VQE,active,with_hf,12,,1124,1504,2628,1504,456,456,204,8
+VQE,active,unitary_only,12,,1116,1504,2620,1504,456,456,204,0
+VQE,full,with_hf,14,,1126,1504,2630,1504,456,456,204,10
+VQE,full,unitary_only,14,,1116,1504,2620,1504,456,456,204,0
+GQE,active,with_hf,12,,548,528,1076,528,204,276,60,8
+GQE,active,unitary_only,12,,540,528,1068,528,204,276,60,0
+GQE,full,with_hf,14,,550,528,1078,528,204,276,60,10
+GQE,full,unitary_only,14,,540,528,1068,528,204,276,60,0

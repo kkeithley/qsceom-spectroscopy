@@ -1,0 +1,306 @@
+[
+  {
+    "channel_id": "ch01",
+    "configuration": "3a1^-1 1b1^-1 (T)",
+    "overlap_squared": 0.9756009006607963,
+    "gqe_root": 0,
+    "gqe_dominant_pair": [
+      3,
+      4
+    ],
+    "gqe_target_pair_weight": 0.8531888181146291,
+    "gqe_target_is_dominant": true,
+    "fci_root": 0,
+    "fci_dominant_pair": [
+      3,
+      4
+    ],
+    "fci_target_pair_weight": 0.8192480221589765,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch02",
+    "configuration": "1b1^-2 (S)",
+    "overlap_squared": 0.9613230453412415,
+    "gqe_root": 0,
+    "gqe_dominant_pair": [
+      4,
+      4
+    ],
+    "gqe_target_pair_weight": 0.7710000159256643,
+    "gqe_target_is_dominant": true,
+    "fci_root": 0,
+    "fci_dominant_pair": [
+      4,
+      4
+    ],
+    "fci_target_pair_weight": 0.7512029161261992,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch03",
+    "configuration": "3a1^-1 1b1^-1 (S)",
+    "overlap_squared": 0.975662485742433,
+    "gqe_root": 1,
+    "gqe_dominant_pair": [
+      3,
+      4
+    ],
+    "gqe_target_pair_weight": 0.861309103738525,
+    "gqe_target_is_dominant": true,
+    "fci_root": 1,
+    "fci_dominant_pair": [
+      3,
+      4
+    ],
+    "fci_target_pair_weight": 0.831130758845413,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch04",
+    "configuration": "1b2^-1 1b1^-1 (T)",
+    "overlap_squared": 0.9867092052259443,
+    "gqe_root": 0,
+    "gqe_dominant_pair": [
+      2,
+      4
+    ],
+    "gqe_target_pair_weight": 0.8908389127044967,
+    "gqe_target_is_dominant": true,
+    "fci_root": 1,
+    "fci_dominant_pair": [
+      2,
+      4
+    ],
+    "fci_target_pair_weight": 0.8721235560277271,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch05",
+    "configuration": "3a1^-2 (S)",
+    "overlap_squared": 0.984792170750755,
+    "gqe_root": 1,
+    "gqe_dominant_pair": [
+      3,
+      3
+    ],
+    "gqe_target_pair_weight": 0.7912729338928889,
+    "gqe_target_is_dominant": true,
+    "fci_root": 2,
+    "fci_dominant_pair": [
+      3,
+      3
+    ],
+    "fci_target_pair_weight": 0.8030911764082609,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch06",
+    "configuration": "1b2^-1 1b1^-1 (S)",
+    "overlap_squared": 0.9886188539222379,
+    "gqe_root": 1,
+    "gqe_dominant_pair": [
+      2,
+      4
+    ],
+    "gqe_target_pair_weight": 0.9013607173486692,
+    "gqe_target_is_dominant": true,
+    "fci_root": 3,
+    "fci_dominant_pair": [
+      2,
+      4
+    ],
+    "fci_target_pair_weight": 0.885612191291145,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch07",
+    "configuration": "3a1^-1 1b2^-1 (T)",
+    "overlap_squared": 0.9937646755499988,
+    "gqe_root": 0,
+    "gqe_dominant_pair": [
+      2,
+      3
+    ],
+    "gqe_target_pair_weight": 0.9080126884697822,
+    "gqe_target_is_dominant": true,
+    "fci_root": 2,
+    "fci_dominant_pair": [
+      2,
+      3
+    ],
+    "fci_target_pair_weight": 0.8947192316201056,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch08",
+    "configuration": "3a1^-1 1b2^-1 (S)",
+    "overlap_squared": 0.9911085253895177,
+    "gqe_root": 1,
+    "gqe_dominant_pair": [
+      2,
+      3
+    ],
+    "gqe_target_pair_weight": 0.9148609327550972,
+    "gqe_target_is_dominant": true,
+    "fci_root": 4,
+    "fci_dominant_pair": [
+      2,
+      3
+    ],
+    "fci_target_pair_weight": 0.9035679606264904,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch09",
+    "configuration": "1b2^-2 (S)",
+    "overlap_squared": 0.9953492467310863,
+    "gqe_root": 2,
+    "gqe_dominant_pair": [
+      2,
+      2
+    ],
+    "gqe_target_pair_weight": 0.9175140443967089,
+    "gqe_target_is_dominant": true,
+    "fci_root": 5,
+    "fci_dominant_pair": [
+      2,
+      2
+    ],
+    "fci_target_pair_weight": 0.9088846558870814,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch10",
+    "configuration": "2a1^-1 1b1^-1 (T)",
+    "overlap_squared": 0.9605392524108054,
+    "gqe_root": 2,
+    "gqe_dominant_pair": [
+      1,
+      4
+    ],
+    "gqe_target_pair_weight": 0.8335001968189237,
+    "gqe_target_is_dominant": true,
+    "fci_root": 3,
+    "fci_dominant_pair": [
+      1,
+      4
+    ],
+    "fci_target_pair_weight": 0.7728221811309361,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch11",
+    "configuration": "2a1^-1 3a1^-1 (T)",
+    "overlap_squared": 0.6111225105267916,
+    "gqe_root": 3,
+    "gqe_dominant_pair": [
+      1,
+      3
+    ],
+    "gqe_target_pair_weight": 0.834564721154321,
+    "gqe_target_is_dominant": true,
+    "fci_root": 4,
+    "fci_dominant_pair": [
+      1,
+      3
+    ],
+    "fci_target_pair_weight": 0.4055137286768021,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch12",
+    "configuration": "2a1^-1 1b2^-1 (T)",
+    "overlap_squared": 0.5812897030066576,
+    "gqe_root": 2,
+    "gqe_dominant_pair": [
+      1,
+      2
+    ],
+    "gqe_target_pair_weight": 0.7861834883991506,
+    "gqe_target_is_dominant": true,
+    "fci_root": 16,
+    "fci_dominant_pair": [
+      1,
+      2
+    ],
+    "fci_target_pair_weight": 0.6884056905866588,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch13",
+    "configuration": "2a1^-1 1b1^-1 (S)",
+    "overlap_squared": 0.5836147177606923,
+    "gqe_root": 5,
+    "gqe_dominant_pair": [
+      1,
+      4
+    ],
+    "gqe_target_pair_weight": 0.47507074921243747,
+    "gqe_target_is_dominant": true,
+    "fci_root": 10,
+    "fci_dominant_pair": [
+      1,
+      4
+    ],
+    "fci_target_pair_weight": 0.2615364591125289,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch14",
+    "configuration": "2a1^-1 3a1^-1 (S)",
+    "overlap_squared": 0.7413393223054575,
+    "gqe_root": 5,
+    "gqe_dominant_pair": [
+      1,
+      3
+    ],
+    "gqe_target_pair_weight": 0.7994400605325872,
+    "gqe_target_is_dominant": true,
+    "fci_root": 14,
+    "fci_dominant_pair": [
+      1,
+      3
+    ],
+    "fci_target_pair_weight": 0.7522785276190007,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch15",
+    "configuration": "2a1^-1 1b2^-1 (S)",
+    "overlap_squared": 0.3910045228012107,
+    "gqe_root": 9,
+    "gqe_dominant_pair": [
+      1,
+      2
+    ],
+    "gqe_target_pair_weight": 0.5077595871785341,
+    "gqe_target_is_dominant": true,
+    "fci_root": 22,
+    "fci_dominant_pair": [
+      1,
+      2
+    ],
+    "fci_target_pair_weight": 0.5609658835630604,
+    "fci_target_is_dominant": true
+  },
+  {
+    "channel_id": "ch16",
+    "configuration": "2a1^-2 (S)",
+    "overlap_squared": 0.4683957176167217,
+    "gqe_root": 15,
+    "gqe_dominant_pair": [
+      1,
+      1
+    ],
+    "gqe_target_pair_weight": 0.6278183964442838,
+    "gqe_target_is_dominant": true,
+    "fci_root": 30,
+    "fci_dominant_pair": [
+      1,
+      1
+    ],
+    "fci_target_pair_weight": 0.23653477294733927,
+    "fci_target_is_dominant": true
+  }
+]

@@ -1,0 +1,434 @@
+diff --git a/configs/default.yaml b/configs/default.yaml
+index f47245f..35aeab0 100644
+--- a/configs/default.yaml
++++ b/configs/default.yaml
+@@ -13,11 +13,15 @@ wandb:
+   name: ${exp_tag}
+   dir: ${output}
+ 
++save_training_orbitals: true
++
+ ngates: 60
+ reference_keys: ["hf_energy", "R-CASCI", "R-CCSD"]
+ 
+ energy_estimator:
+   spec: "cudaq"
++  target: nvidia
++  option: fp64
+   mpi: false
+   params: [0.003125, -0.003125, 0.00625, -0.00625, 0.0125, -0.0125, 0.025, -0.025, 0.05, -0.05, 0.1, -0.1]
+ 
+diff --git a/configs/model/smoke.yaml b/configs/model/smoke.yaml
+new file mode 100644
+index 0000000..cb7dc76
+--- /dev/null
++++ b/configs/model/smoke.yaml
+@@ -0,0 +1,7 @@
++_target_: gqe_cudaq.models.gpt2.GPT2Model
++small: true
++repetition_penalty: 1.2
++n_layer: 1
++n_head: 2
++n_embd: 32
++n_positions: 16
+diff --git a/configs/trainer/default.yaml b/configs/trainer/default.yaml
+index 42a732b..a2b3889 100644
+--- a/configs/trainer/default.yaml
++++ b/configs/trainer/default.yaml
+@@ -20,4 +20,6 @@ temperature_scheduler:
+   initial: 0.5
+   delta: 0.02
+   target_var: 1e-5
+-checkpoint_every_n_steps: 1
+\ No newline at end of file
++checkpoint_every_n_steps: 1
++accelerator: auto
++precision: 16-mixed
+diff --git a/gqe_cudaq/energy.py b/gqe_cudaq/energy.py
+index f836171..d07acbd 100644
+--- a/gqe_cudaq/energy.py
++++ b/gqe_cudaq/energy.py
+@@ -16,7 +16,8 @@ class EnergyEstimator(ABC):
+ 
+ class CUDAQXEnergyEstimator(EnergyEstimator):
+     def __init__(self, molecule, params, mpi, numQPUs):
+-        self.hamiltonian = cudaq.SpinOperator(molecule.make_hamiltonian().qubit_operator)
++        self.training_qubit_operator = molecule.make_hamiltonian().qubit_operator
++        self.hamiltonian = cudaq.SpinOperator(self.training_qubit_operator)
+         self.n_qubits = molecule.n_orbitals * 2
+         self.n_electrons = molecule.n_electrons
+         operators = self.build_operator_pool(molecule)
+@@ -41,6 +42,7 @@ class CUDAQXEnergyEstimator(EnergyEstimator):
+                     p_array[k] = v
+                 p_string = "".join(p_array)
+                 p_strings.add(p_string)
++        self.operator_words = sorted(p_strings)
+         paulis = []
+         for p_string in sorted(p_strings):
+             term_op = None
+diff --git a/gqe_cudaq/factory.py b/gqe_cudaq/factory.py
+index 704616d..9db0086 100644
+--- a/gqe_cudaq/factory.py
++++ b/gqe_cudaq/factory.py
+@@ -11,7 +11,17 @@ class Factory:
+     def __init__(self):
+         self.molecule = None
+         self.estimator = None
++        self.training_artifacts = None
+         
++    @staticmethod
++    def configure_target(cfg):
++        target = cfg.energy_estimator.get("target", "nvidia")
++        option = cfg.energy_estimator.get("option", "fp64" if target == "nvidia" else None)
++        if option is None:
++            cudaq.set_target(target)
++        else:
++            cudaq.set_target(target, option=option)
++
+     def create_model(self, cfg):
+         vocab_size = self.create_energy_estimator(cfg).get_vocab_size()
+         print(f"Vocab size: {vocab_size}")
+@@ -30,7 +40,7 @@ class Factory:
+         molecule = instantiate(cfg.molecule)
+ 
+         # get acrive orbital inddices
+-        cudaq.set_target("nvidia", option="fp64")
++        self.configure_target(cfg)
+         full_molecule =  solvers.create_molecule(molecule.geometry, molecule.basis, spin=0, charge=0)
+         ncore = (full_molecule.n_electrons - molecule.nele_cas) // 2
+         active_orbitals = range(ncore, ncore + molecule.norb_cas)
+@@ -46,7 +56,7 @@ class Factory:
+     
+     def get_reference_energy(self, cfg):
+         cfg_molecule = instantiate(cfg.molecule)
+-        cudaq.set_target("nvidia", option="fp64")
++        self.configure_target(cfg)
+         mol = solvers.create_molecule(
+             cfg_molecule.geometry,
+             cfg_molecule.basis,
+@@ -84,9 +94,22 @@ class Factory:
+         if self.estimator is not None:
+             return self.estimator
+         if cfg.energy_estimator.spec == "cudaq":
++            self.configure_target(cfg)
+             cudaqTarget = cudaq.get_target()
+             numQPUs = cudaqTarget.num_qpus()
+             self.estimator = CUDAQXEnergyEstimator(self.create_molecule(cfg), params=cfg.energy_estimator.params, mpi=cfg.energy_estimator.mpi, numQPUs=numQPUs)
++            if cfg.get("save_training_orbitals", True):
++                from gqe_cudaq.orbital_artifacts import save_training_artifacts
++
++                comm = None
++                if cudaq.mpi.is_initialized():
++                    from mpi4py import MPI
++                    comm = MPI.COMM_WORLD
++                self.training_artifacts = save_training_artifacts(
++                    self.molecule, self.estimator.training_qubit_operator,
++                    self.estimator.operator_words, cfg.energy_estimator.params,
++                    output=cfg.output, comm=comm,
++                )
+             return self.estimator
+ 
+         raise ValueError(f"Unknown energy estimator specification: {cfg.energy_estimator.spec}")
+\ No newline at end of file
+diff --git a/gqe_cudaq/models/gpt2.py b/gqe_cudaq/models/gpt2.py
+index 5bba792..8816b50 100644
+--- a/gqe_cudaq/models/gpt2.py
++++ b/gqe_cudaq/models/gpt2.py
+@@ -11,10 +11,13 @@ class SmallConfig(GPT2Config):
+ 
+ 
+ class GPT2Model(GPT2LMHeadModel, Policy):
+-    def __init__(self, small, repetition_penalty, vocab_size):
++    def __init__(self, small, repetition_penalty, vocab_size, n_layer=None, n_head=None, n_embd=None, n_positions=None):
+         gpt2cfg = GPT2Config(vocab_size=vocab_size)
+         if small:
+             gpt2cfg = SmallConfig(vocab_size=vocab_size)
++        for name, value in (("n_layer", n_layer), ("n_head", n_head), ("n_embd", n_embd), ("n_positions", n_positions)):
++            if value is not None:
++                setattr(gpt2cfg, name, int(value))
+         self.repetition_penalty = repetition_penalty
+         super().__init__(gpt2cfg)
+ 
+diff --git a/gqe_cudaq/orbital_artifacts.py b/gqe_cudaq/orbital_artifacts.py
+new file mode 100644
+index 0000000..cf1c44d
+--- /dev/null
++++ b/gqe_cudaq/orbital_artifacts.py
+@@ -0,0 +1,239 @@
++"""Export the exact Tequila training basis without rerunning or modifying SCF."""
++
++import hashlib
++import importlib.metadata
++import json
++import os
++import tempfile
++from pathlib import Path
++
++import numpy as np
++
++
++def _json_bytes(value):
++    return json.dumps(
++        value, sort_keys=True, ensure_ascii=False, allow_nan=False
++    ).encode()
++
++
++def _sha256(path):
++    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
++
++
++def collect_training_basis(molecule, qubit_operator, pauli_words, parameters):
++    """Snapshot Tequila 1.9.9's full AO->MO map and the actual estimator inputs.
++
++    Tequila discards the original RHF object. Recover its diagonal Fock
++    energies and total energy from the retained AO integrals and determinant;
++    do not optimize, diagonalize or change the MO coefficient matrix.
++    """
++    mol = getattr(molecule, "pyscf_molecule", None)
++    if mol is None:
++        raise ValueError("Orbital export requires Tequila's PySCF backend")
++    manager = molecule.integral_manager
++    coeff = np.asarray(manager.orbital_coefficients).copy()
++    overlap = np.asarray(manager.overlap_integrals)
++    hcore = np.asarray(manager.one_body_integrals)
++    tensor = manager.two_body_integrals
++    if not tensor.ordering.is_chem():
++        raise ValueError(
++            "Orbital export requires retained AO integrals in chemists' ordering"
++        )
++    eri = np.asarray(tensor.elems)
++    n = mol.nao_nr()
++    if mol.spin != 0 or mol.nelectron % 2 or coeff.shape != (n, n):
++        raise ValueError(
++            "Orbital export supports full real closed-shell RHF orbitals only"
++        )
++    arrays = (coeff, overlap, hcore, eri)
++    if any(np.iscomplexobj(a) or not np.isfinite(a).all() for a in arrays):
++        raise ValueError(
++            "Orbital export requires real finite orbitals and AO integrals"
++        )
++    if not np.allclose(coeff.T @ overlap @ coeff, np.eye(n), rtol=0, atol=1e-8):
++        raise ValueError("Training MOs are not orthonormal")
++    reference = list(manager.active_space.reference_orbitals)
++    active = list(manager.active_space.active_orbitals)
++    frozen = list(manager.active_space.frozen_reference_orbitals)
++    if reference != list(range(mol.nelectron // 2)):
++        raise ValueError("Export requires doubly occupied RHF orbitals before virtuals")
++    occupation = np.zeros(n)
++    occupation[reference] = 2
++    density = (coeff * occupation) @ coeff.T
++    coulomb = np.einsum("pqrs,rs->pq", eri, density, optimize=True)
++    exchange = np.einsum("prqs,rs->pq", eri, density, optimize=True)
++    fock = hcore + coulomb - 0.5 * exchange
++    fock_mo = coeff.T @ fock @ coeff
++    energies = np.diag(fock_mo).copy()
++    residual = float(np.max(np.abs(fock_mo - np.diag(energies))))
++    if residual > 1e-5:
++        raise ValueError(
++            f"Training orbitals are not canonical RHF (Fock residual {residual})"
++        )
++    energy = float(0.5 * np.einsum("pq,pq->", density, hcore + fock) + mol.energy_nuc())
++    n_qubits = 2 * molecule.n_orbitals
++    terms = []
++    for term, value in sorted(qubit_operator.terms.items()):
++        value = complex(value)
++        if abs(value.imag) > 1e-12:
++            raise ValueError(
++                "Training Hamiltonian contains a complex Pauli coefficient"
++            )
++        word = ["I"] * n_qubits
++        for q, axis in term:
++            word[q] = axis
++        terms.append({"pauli": "".join(word), "coeff": float(value.real)})
++    hamiltonian = {
++        "num_qubits": n_qubits,
++        "num_electrons": molecule.n_electrons,
++        "terms": terms,
++    }
++    words = list(pauli_words)
++    params = [float(p) for p in parameters]
++    if words != sorted(set(words)) or any(
++        len(w) != n_qubits or set(w) - set("IXYZ") for w in words
++    ):
++        raise ValueError("Invalid training Pauli vocabulary")
++    vocabulary = [{"index": 0, "pauli": "I" * n_qubits, "coeff": 1.0}]
++    for word in words:
++        for theta in params:
++            vocabulary.append({"index": len(vocabulary), "pauli": word, "coeff": theta})
++    pool = {
++        "num_qubits": n_qubits,
++        "operator_count": len(words),
++        "pauli_words": words,
++        "parameters": params,
++        "vocabulary": vocabulary,
++        "rotation_convention": "CUDA-Q exp_pauli(theta, word): exp(+i theta P)",
++        "pauli_character_order": "character q acts on qubit q",
++        "spin_orbital_order": "interleaved alpha/beta",
++        "condition_token": 0,
++    }
++    metadata = {
++        "geometry_angstrom": [
++            [mol.atom_symbol(i), mol.atom_coord(i, unit="Angstrom").tolist()]
++            for i in range(mol.natm)
++        ],
++        "basis": molecule.parameters.basis_set,
++        "charge": mol.charge,
++        "spin": mol.spin,
++        "ao_labels": mol.ao_labels(),
++        "point_group": getattr(mol, "groupname", "C1"),
++        "full_spatial_orbitals": n,
++        "full_electrons": mol.nelectron,
++        "active_spatial_orbitals": active,
++        "frozen_occupied_spatial_orbitals": frozen,
++        "reference_occupied_spatial_orbitals": reference,
++        "active_electrons": molecule.n_electrons,
++        "orbital_source": "Tequila integral_manager.orbital_coefficients used by make_hamiltonian",
++        "energy_source": "RHF density and Fock reconstructed from retained AO integrals; no SCF run",
++        "max_offdiagonal_fock_hartree": residual,
++    }
++    digest = hashlib.sha256(
++        _json_bytes(
++            {
++                "metadata": metadata,
++                "hamiltonian": hamiltonian,
++                "pool": pool,
++                "molecule": mol.dumps(),
++            }
++        )
++    )
++    for array in (coeff, occupation, energies, np.asarray([energy])):
++        digest.update(np.asarray(array, dtype="<f8").tobytes())
++    return {
++        "mol": mol,
++        "coeff": coeff,
++        "occupation": occupation,
++        "energies": energies,
++        "energy": energy,
++        "metadata": metadata,
++        "hamiltonian": hamiltonian,
++        "pool": pool,
++        "content_sha256": digest.hexdigest(),
++    }
++
++
++def _write_bundle(snapshot, destination):
++    from pyscf.scf import chkfile
++
++    destination = Path(destination)
++    if destination.exists():
++        manifest = json.loads((destination / "manifest.json").read_text())
++        if manifest["content_sha256"] != snapshot["content_sha256"]:
++            raise ValueError(
++                "Existing training orbital bundle differs; use a new output directory"
++            )
++        for name, expected in manifest["files"].items():
++            if _sha256(destination / name) != expected:
++                raise ValueError(f"Training artifact changed: {name}")
++        return manifest
++    destination.parent.mkdir(parents=True, exist_ok=True)
++    with tempfile.TemporaryDirectory(
++        prefix=".orbitals-", dir=destination.parent
++    ) as temporary:
++        staging = Path(temporary) / "bundle"
++        staging.mkdir()
++        chkfile.dump_scf(
++            snapshot["mol"],
++            str(staging / "training_scf.chk"),
++            snapshot["energy"],
++            snapshot["energies"],
++            snapshot["coeff"],
++            snapshot["occupation"],
++        )
++        for name, key in [
++            ("gqe_hamiltonian.json", "hamiltonian"),
++            ("operator_pool.json", "pool"),
++            ("orbital_metadata.json", "metadata"),
++        ]:
++            (staging / name).write_text(
++                json.dumps(snapshot[key], indent=2, allow_nan=False) + "\n"
++            )
++        versions = {}
++        for package in ("tequila-basic", "pyscf", "numpy", "openfermion"):
++            try:
++                versions[package] = importlib.metadata.version(package)
++            except importlib.metadata.PackageNotFoundError:
++                versions[package] = "unknown"
++        manifest = {
++            "schema_version": 1,
++            "content_sha256": snapshot["content_sha256"],
++            "software": versions,
++            "files": {p.name: _sha256(p) for p in sorted(staging.iterdir())},
++        }
++        (staging / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
++        os.rename(staging, destination)
++    return manifest
++
++
++def save_training_artifacts(
++    molecule, qubit_operator, pauli_words, parameters, output, comm=None
++):
++    """Write once, with rank agreement and one writer when running under MPI."""
++    snapshot = collect_training_basis(molecule, qubit_operator, pauli_words, parameters)
++    if comm is not None:
++        fingerprints = comm.allgather(snapshot["content_sha256"])
++        if len(set(fingerprints)) != 1:
++            raise ValueError(
++                "MPI ranks disagree on training orbitals, Hamiltonian or vocabulary"
++            )
++    relative = "artifacts/training_orbitals"
++    destination = Path(output) / relative
++    if comm is None:
++        manifest = _write_bundle(snapshot, destination)
++    else:
++        outcome = None
++        if comm.Get_rank() == 0:
++            try:
++                outcome = (_write_bundle(snapshot, destination), None)
++            except Exception as exc:  # noqa: BLE001 -- broadcast writer failure; never strand MPI peers
++                outcome = (None, f"{type(exc).__name__}: {exc}")
++        manifest, error = comm.bcast(outcome, root=0)
++        if error is not None:
++            raise ValueError(f"Training orbital export failed on rank 0: {error}")
++    return {
++        "directory": relative,
++        "content_sha256": manifest["content_sha256"],
++        "files": manifest["files"],
++    }
+diff --git a/gqe_cudaq/train_pipeline.py b/gqe_cudaq/train_pipeline.py
+index 6d67856..bc04603 100644
+--- a/gqe_cudaq/train_pipeline.py
++++ b/gqe_cudaq/train_pipeline.py
+@@ -165,11 +165,19 @@ class TrainPipeline(pl.LightningModule):
+             "inverse_temperature": self.scheduler.get_inverse_temperature(),
+             "best_energy": self.best_energy,
+             "best_seq": self.best_seq,
++            "training_artifacts": self.factory.training_artifacts,
+         }
+         self.buffer.save(f"{self.config.output}/replay_buffer.pkl")
+ 
+     def on_load_checkpoint(self, checkpoint):
+         extra_info = checkpoint.get("extra_info", {})
++        saved_artifacts = extra_info.get("training_artifacts")
++        if saved_artifacts is not None:
++            current = self.factory.training_artifacts
++            if current is None or current["content_sha256"] != saved_artifacts["content_sha256"]:
++                raise ValueError("Checkpoint and current training orbital bundle do not match")
++            if current["files"] != saved_artifacts["files"]:
++                raise ValueError("Checkpoint training orbital files have changed")
+         if "inverse_temperature" in extra_info:
+             self.scheduler.current = extra_info["inverse_temperature"]
+         if "best_energy" in extra_info:
+diff --git a/train.py b/train.py
+index 2e17d6a..1bc3d2c 100644
+--- a/train.py
++++ b/train.py
+@@ -77,7 +77,8 @@ def train(cfg):
+         max_epochs=cfg.trainer.epochs,
+         deterministic=True, 
+         reload_dataloaders_every_n_epochs=1,
+-        precision="16-mixed",
++        accelerator=cfg.trainer.get("accelerator", "auto"),
++        precision=cfg.trainer.get("precision", "16-mixed"),
+         devices=1,
+         log_every_n_steps=10
+     )

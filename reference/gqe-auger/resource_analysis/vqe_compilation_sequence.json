@@ -1,0 +1,1032 @@
+{
+  "schema_version": 1,
+  "description": "Ordered operator-level VQE rotations used for the manuscript transpilation table; derived by exact Clifford conjugation of the production CUDA-Q UCCSD Rz decomposition.",
+  "source_parameter_sha256": "645091d6e7aa337a3a3b4cb0437d01eedd1553d11f976799745427fa0dc70193",
+  "cudaq_version": "0.15.0",
+  "num_qubits": 12,
+  "num_electrons": 8,
+  "rotation_convention": "exp(-i time coefficient P)",
+  "pauli_character_order": "character q acts on qubit q",
+  "rotations": [
+    {
+      "pauli": "YZZZZZZZXIII",
+      "coefficient": 1.0,
+      "time": 0.0001233833501130247
+    },
+    {
+      "pauli": "XZZZZZZZYIII",
+      "coefficient": 1.0,
+      "time": -0.0001233833501130247
+    },
+    {
+      "pauli": "IIYZZZZZZZXI",
+      "coefficient": 1.0,
+      "time": -0.001349012074443002
+    },
+    {
+      "pauli": "IIXZZZZZZZYI",
+      "coefficient": 1.0,
+      "time": 0.001349012074443002
+    },
+    {
+      "pauli": "IIIIYZZZXIII",
+      "coefficient": 1.0,
+      "time": -0.0062074348507745155
+    },
+    {
+      "pauli": "IIIIXZZZYIII",
+      "coefficient": 1.0,
+      "time": 0.0062074348507745155
+    },
+    {
+      "pauli": "IYZZZZZZZXII",
+      "coefficient": 1.0,
+      "time": 0.00013326493335816375
+    },
+    {
+      "pauli": "IXZZZZZZZYII",
+      "coefficient": 1.0,
+      "time": -0.00013326493335816375
+    },
+    {
+      "pauli": "IIIYZZZZZZZX",
+      "coefficient": 1.0,
+      "time": -0.001590824072415847
+    },
+    {
+      "pauli": "IIIXZZZZZZZY",
+      "coefficient": 1.0,
+      "time": 0.001590824072415847
+    },
+    {
+      "pauli": "IIIIIYZZZXII",
+      "coefficient": 1.0,
+      "time": -0.006407606731899551
+    },
+    {
+      "pauli": "IIIIIXZZZYII",
+      "coefficient": 1.0,
+      "time": 0.006407606731899551
+    },
+    {
+      "pauli": "XXIIIIIIXYII",
+      "coefficient": 1.0,
+      "time": -0.004043118468344443
+    },
+    {
+      "pauli": "XXIIIIIIYXII",
+      "coefficient": 1.0,
+      "time": -0.004043118468344443
+    },
+    {
+      "pauli": "XYIIIIIIXXII",
+      "coefficient": 1.0,
+      "time": 0.004043118468344443
+    },
+    {
+      "pauli": "XYIIIIIIYYII",
+      "coefficient": 1.0,
+      "time": -0.004043118468344443
+    },
+    {
+      "pauli": "YXIIIIIIYYII",
+      "coefficient": 1.0,
+      "time": -0.004043118468344443
+    },
+    {
+      "pauli": "YXIIIIIIXXII",
+      "coefficient": 1.0,
+      "time": 0.004043118468344443
+    },
+    {
+      "pauli": "YYIIIIIIXYII",
+      "coefficient": 1.0,
+      "time": 0.004043118468344443
+    },
+    {
+      "pauli": "YYIIIIIIYXII",
+      "coefficient": 1.0,
+      "time": 0.004043118468344443
+    },
+    {
+      "pauli": "XXIIIIIIIIXY",
+      "coefficient": 1.0,
+      "time": -0.00206666510151612
+    },
+    {
+      "pauli": "XXIIIIIIIIYX",
+      "coefficient": 1.0,
+      "time": -0.00206666510151612
+    },
+    {
+      "pauli": "XYIIIIIIIIXX",
+      "coefficient": 1.0,
+      "time": 0.00206666510151612
+    },
+    {
+      "pauli": "XYIIIIIIIIYY",
+      "coefficient": 1.0,
+      "time": -0.00206666510151612
+    },
+    {
+      "pauli": "YXIIIIIIIIYY",
+      "coefficient": 1.0,
+      "time": -0.00206666510151612
+    },
+    {
+      "pauli": "YXIIIIIIIIXX",
+      "coefficient": 1.0,
+      "time": 0.00206666510151612
+    },
+    {
+      "pauli": "YYIIIIIIIIXY",
+      "coefficient": 1.0,
+      "time": 0.00206666510151612
+    },
+    {
+      "pauli": "YYIIIIIIIIYX",
+      "coefficient": 1.0,
+      "time": 0.00206666510151612
+    },
+    {
+      "pauli": "XZZXIIIIIXYI",
+      "coefficient": 1.0,
+      "time": 0.0025707069241862556
+    },
+    {
+      "pauli": "XZZXIIIIIYXI",
+      "coefficient": 1.0,
+      "time": 0.0025707069241862556
+    },
+    {
+      "pauli": "XZZYIIIIIXXI",
+      "coefficient": 1.0,
+      "time": -0.0025707069241862556
+    },
+    {
+      "pauli": "XZZYIIIIIYYI",
+      "coefficient": 1.0,
+      "time": 0.0025707069241862556
+    },
+    {
+      "pauli": "YZZXIIIIIYYI",
+      "coefficient": 1.0,
+      "time": 0.0025707069241862556
+    },
+    {
+      "pauli": "YZZXIIIIIXXI",
+      "coefficient": 1.0,
+      "time": -0.0025707069241862556
+    },
+    {
+      "pauli": "YZZYIIIIIXYI",
+      "coefficient": 1.0,
+      "time": -0.0025707069241862556
+    },
+    {
+      "pauli": "YZZYIIIIIYXI",
+      "coefficient": 1.0,
+      "time": -0.0025707069241862556
+    },
+    {
+      "pauli": "XZZXIIIIXZZY",
+      "coefficient": 1.0,
+      "time": -0.0038960006543978585
+    },
+    {
+      "pauli": "XZZXIIIIYZZX",
+      "coefficient": 1.0,
+      "time": -0.0038960006543978585
+    },
+    {
+      "pauli": "XZZYIIIIXZZX",
+      "coefficient": 1.0,
+      "time": 0.0038960006543978585
+    },
+    {
+      "pauli": "XZZYIIIIYZZY",
+      "coefficient": 1.0,
+      "time": -0.0038960006543978585
+    },
+    {
+      "pauli": "YZZXIIIIYZZY",
+      "coefficient": 1.0,
+      "time": -0.0038960006543978585
+    },
+    {
+      "pauli": "YZZXIIIIXZZX",
+      "coefficient": 1.0,
+      "time": 0.0038960006543978585
+    },
+    {
+      "pauli": "YZZYIIIIXZZY",
+      "coefficient": 1.0,
+      "time": 0.0038960006543978585
+    },
+    {
+      "pauli": "YZZYIIIIYZZX",
+      "coefficient": 1.0,
+      "time": 0.0038960006543978585
+    },
+    {
+      "pauli": "XZZZZXIIXYII",
+      "coefficient": 1.0,
+      "time": -0.00412202714937946
+    },
+    {
+      "pauli": "XZZZZXIIYXII",
+      "coefficient": 1.0,
+      "time": -0.00412202714937946
+    },
+    {
+      "pauli": "XZZZZYIIXXII",
+      "coefficient": 1.0,
+      "time": 0.00412202714937946
+    },
+    {
+      "pauli": "XZZZZYIIYYII",
+      "coefficient": 1.0,
+      "time": -0.00412202714937946
+    },
+    {
+      "pauli": "YZZZZXIIYYII",
+      "coefficient": 1.0,
+      "time": -0.00412202714937946
+    },
+    {
+      "pauli": "YZZZZXIIXXII",
+      "coefficient": 1.0,
+      "time": 0.00412202714937946
+    },
+    {
+      "pauli": "YZZZZYIIXYII",
+      "coefficient": 1.0,
+      "time": 0.00412202714937946
+    },
+    {
+      "pauli": "YZZZZYIIYXII",
+      "coefficient": 1.0,
+      "time": 0.00412202714937946
+    },
+    {
+      "pauli": "XZZZZXIIIIXY",
+      "coefficient": 1.0,
+      "time": 0.000440459223975045
+    },
+    {
+      "pauli": "XZZZZXIIIIYX",
+      "coefficient": 1.0,
+      "time": 0.000440459223975045
+    },
+    {
+      "pauli": "XZZZZYIIIIXX",
+      "coefficient": 1.0,
+      "time": -0.000440459223975045
+    },
+    {
+      "pauli": "XZZZZYIIIIYY",
+      "coefficient": 1.0,
+      "time": 0.000440459223975045
+    },
+    {
+      "pauli": "YZZZZXIIIIYY",
+      "coefficient": 1.0,
+      "time": 0.000440459223975045
+    },
+    {
+      "pauli": "YZZZZXIIIIXX",
+      "coefficient": 1.0,
+      "time": -0.000440459223975045
+    },
+    {
+      "pauli": "YZZZZYIIIIXY",
+      "coefficient": 1.0,
+      "time": -0.000440459223975045
+    },
+    {
+      "pauli": "YZZZZYIIIIYX",
+      "coefficient": 1.0,
+      "time": -0.000440459223975045
+    },
+    {
+      "pauli": "IXXIIIIIIXYI",
+      "coefficient": 1.0,
+      "time": -0.0039037080918047392
+    },
+    {
+      "pauli": "IXXIIIIIIYXI",
+      "coefficient": 1.0,
+      "time": -0.0039037080918047392
+    },
+    {
+      "pauli": "IXYIIIIIIXXI",
+      "coefficient": 1.0,
+      "time": 0.0039037080918047392
+    },
+    {
+      "pauli": "IXYIIIIIIYYI",
+      "coefficient": 1.0,
+      "time": -0.0039037080918047392
+    },
+    {
+      "pauli": "IYXIIIIIIYYI",
+      "coefficient": 1.0,
+      "time": -0.0039037080918047392
+    },
+    {
+      "pauli": "IYXIIIIIIXXI",
+      "coefficient": 1.0,
+      "time": 0.0039037080918047392
+    },
+    {
+      "pauli": "IYYIIIIIIXYI",
+      "coefficient": 1.0,
+      "time": 0.0039037080918047392
+    },
+    {
+      "pauli": "IYYIIIIIIYXI",
+      "coefficient": 1.0,
+      "time": 0.0039037080918047392
+    },
+    {
+      "pauli": "IXXIIIIIXZZY",
+      "coefficient": 1.0,
+      "time": 0.002561963914343324
+    },
+    {
+      "pauli": "IXXIIIIIYZZX",
+      "coefficient": 1.0,
+      "time": 0.002561963914343324
+    },
+    {
+      "pauli": "IXYIIIIIXZZX",
+      "coefficient": 1.0,
+      "time": -0.002561963914343324
+    },
+    {
+      "pauli": "IXYIIIIIYZZY",
+      "coefficient": 1.0,
+      "time": 0.002561963914343324
+    },
+    {
+      "pauli": "IYXIIIIIYZZY",
+      "coefficient": 1.0,
+      "time": 0.002561963914343324
+    },
+    {
+      "pauli": "IYXIIIIIXZZX",
+      "coefficient": 1.0,
+      "time": -0.002561963914343324
+    },
+    {
+      "pauli": "IYYIIIIIXZZY",
+      "coefficient": 1.0,
+      "time": -0.002561963914343324
+    },
+    {
+      "pauli": "IYYIIIIIYZZX",
+      "coefficient": 1.0,
+      "time": -0.002561963914343324
+    },
+    {
+      "pauli": "IIXXIIIIXYII",
+      "coefficient": 1.0,
+      "time": -0.00545835690102315
+    },
+    {
+      "pauli": "IIXXIIIIYXII",
+      "coefficient": 1.0,
+      "time": -0.00545835690102315
+    },
+    {
+      "pauli": "IIXYIIIIXXII",
+      "coefficient": 1.0,
+      "time": 0.00545835690102315
+    },
+    {
+      "pauli": "IIXYIIIIYYII",
+      "coefficient": 1.0,
+      "time": -0.00545835690102315
+    },
+    {
+      "pauli": "IIYXIIIIYYII",
+      "coefficient": 1.0,
+      "time": -0.00545835690102315
+    },
+    {
+      "pauli": "IIYXIIIIXXII",
+      "coefficient": 1.0,
+      "time": 0.00545835690102315
+    },
+    {
+      "pauli": "IIYYIIIIXYII",
+      "coefficient": 1.0,
+      "time": 0.00545835690102315
+    },
+    {
+      "pauli": "IIYYIIIIYXII",
+      "coefficient": 1.0,
+      "time": 0.00545835690102315
+    },
+    {
+      "pauli": "IIXXIIIIIIXY",
+      "coefficient": 1.0,
+      "time": -0.009755323618852807
+    },
+    {
+      "pauli": "IIXXIIIIIIYX",
+      "coefficient": 1.0,
+      "time": -0.009755323618852807
+    },
+    {
+      "pauli": "IIXYIIIIIIXX",
+      "coefficient": 1.0,
+      "time": 0.009755323618852807
+    },
+    {
+      "pauli": "IIXYIIIIIIYY",
+      "coefficient": 1.0,
+      "time": -0.009755323618852807
+    },
+    {
+      "pauli": "IIYXIIIIIIYY",
+      "coefficient": 1.0,
+      "time": -0.009755323618852807
+    },
+    {
+      "pauli": "IIYXIIIIIIXX",
+      "coefficient": 1.0,
+      "time": 0.009755323618852807
+    },
+    {
+      "pauli": "IIYYIIIIIIXY",
+      "coefficient": 1.0,
+      "time": 0.009755323618852807
+    },
+    {
+      "pauli": "IIYYIIIIIIYX",
+      "coefficient": 1.0,
+      "time": 0.009755323618852807
+    },
+    {
+      "pauli": "IIXZZXIIIXYI",
+      "coefficient": 1.0,
+      "time": 0.005895775315451866
+    },
+    {
+      "pauli": "IIXZZXIIIYXI",
+      "coefficient": 1.0,
+      "time": 0.005895775315451866
+    },
+    {
+      "pauli": "IIXZZYIIIXXI",
+      "coefficient": 1.0,
+      "time": -0.005895775315451866
+    },
+    {
+      "pauli": "IIXZZYIIIYYI",
+      "coefficient": 1.0,
+      "time": 0.005895775315451866
+    },
+    {
+      "pauli": "IIYZZXIIIYYI",
+      "coefficient": 1.0,
+      "time": 0.005895775315451866
+    },
+    {
+      "pauli": "IIYZZXIIIXXI",
+      "coefficient": 1.0,
+      "time": -0.005895775315451866
+    },
+    {
+      "pauli": "IIYZZYIIIXYI",
+      "coefficient": 1.0,
+      "time": -0.005895775315451866
+    },
+    {
+      "pauli": "IIYZZYIIIYXI",
+      "coefficient": 1.0,
+      "time": -0.005895775315451866
+    },
+    {
+      "pauli": "IIXZZXIIXZZY",
+      "coefficient": 1.0,
+      "time": -0.004353167274962007
+    },
+    {
+      "pauli": "IIXZZXIIYZZX",
+      "coefficient": 1.0,
+      "time": -0.004353167274962007
+    },
+    {
+      "pauli": "IIXZZYIIXZZX",
+      "coefficient": 1.0,
+      "time": 0.004353167274962007
+    },
+    {
+      "pauli": "IIXZZYIIYZZY",
+      "coefficient": 1.0,
+      "time": -0.004353167274962007
+    },
+    {
+      "pauli": "IIYZZXIIYZZY",
+      "coefficient": 1.0,
+      "time": -0.004353167274962007
+    },
+    {
+      "pauli": "IIYZZXIIXZZX",
+      "coefficient": 1.0,
+      "time": 0.004353167274962007
+    },
+    {
+      "pauli": "IIYZZYIIXZZY",
+      "coefficient": 1.0,
+      "time": 0.004353167274962007
+    },
+    {
+      "pauli": "IIYZZYIIYZZX",
+      "coefficient": 1.0,
+      "time": 0.004353167274962007
+    },
+    {
+      "pauli": "IXZZXIIIXYII",
+      "coefficient": 1.0,
+      "time": 0.004148797377372019
+    },
+    {
+      "pauli": "IXZZXIIIYXII",
+      "coefficient": 1.0,
+      "time": 0.004148797377372019
+    },
+    {
+      "pauli": "IXZZYIIIXXII",
+      "coefficient": 1.0,
+      "time": -0.004148797377372019
+    },
+    {
+      "pauli": "IXZZYIIIYYII",
+      "coefficient": 1.0,
+      "time": 0.004148797377372019
+    },
+    {
+      "pauli": "IYZZXIIIYYII",
+      "coefficient": 1.0,
+      "time": 0.004148797377372019
+    },
+    {
+      "pauli": "IYZZXIIIXXII",
+      "coefficient": 1.0,
+      "time": -0.004148797377372019
+    },
+    {
+      "pauli": "IYZZYIIIXYII",
+      "coefficient": 1.0,
+      "time": -0.004148797377372019
+    },
+    {
+      "pauli": "IYZZYIIIYXII",
+      "coefficient": 1.0,
+      "time": -0.004148797377372019
+    },
+    {
+      "pauli": "IXZZXIIIIIXY",
+      "coefficient": 1.0,
+      "time": -0.0004628467827507879
+    },
+    {
+      "pauli": "IXZZXIIIIIYX",
+      "coefficient": 1.0,
+      "time": -0.0004628467827507879
+    },
+    {
+      "pauli": "IXZZYIIIIIXX",
+      "coefficient": 1.0,
+      "time": 0.0004628467827507879
+    },
+    {
+      "pauli": "IXZZYIIIIIYY",
+      "coefficient": 1.0,
+      "time": -0.0004628467827507879
+    },
+    {
+      "pauli": "IYZZXIIIIIYY",
+      "coefficient": 1.0,
+      "time": -0.0004628467827507879
+    },
+    {
+      "pauli": "IYZZXIIIIIXX",
+      "coefficient": 1.0,
+      "time": 0.0004628467827507879
+    },
+    {
+      "pauli": "IYZZYIIIIIXY",
+      "coefficient": 1.0,
+      "time": 0.0004628467827507879
+    },
+    {
+      "pauli": "IYZZYIIIIIYX",
+      "coefficient": 1.0,
+      "time": 0.0004628467827507879
+    },
+    {
+      "pauli": "IIIXXIIIIXYI",
+      "coefficient": 1.0,
+      "time": -0.00434636828693357
+    },
+    {
+      "pauli": "IIIXXIIIIYXI",
+      "coefficient": 1.0,
+      "time": -0.00434636828693357
+    },
+    {
+      "pauli": "IIIXYIIIIXXI",
+      "coefficient": 1.0,
+      "time": 0.00434636828693357
+    },
+    {
+      "pauli": "IIIXYIIIIYYI",
+      "coefficient": 1.0,
+      "time": -0.00434636828693357
+    },
+    {
+      "pauli": "IIIYXIIIIYYI",
+      "coefficient": 1.0,
+      "time": -0.00434636828693357
+    },
+    {
+      "pauli": "IIIYXIIIIXXI",
+      "coefficient": 1.0,
+      "time": 0.00434636828693357
+    },
+    {
+      "pauli": "IIIYYIIIIXYI",
+      "coefficient": 1.0,
+      "time": 0.00434636828693357
+    },
+    {
+      "pauli": "IIIYYIIIIYXI",
+      "coefficient": 1.0,
+      "time": 0.00434636828693357
+    },
+    {
+      "pauli": "IIIXXIIIXZZY",
+      "coefficient": 1.0,
+      "time": 0.005911610865814672
+    },
+    {
+      "pauli": "IIIXXIIIYZZX",
+      "coefficient": 1.0,
+      "time": 0.005911610865814672
+    },
+    {
+      "pauli": "IIIXYIIIXZZX",
+      "coefficient": 1.0,
+      "time": -0.005911610865814672
+    },
+    {
+      "pauli": "IIIXYIIIYZZY",
+      "coefficient": 1.0,
+      "time": 0.005911610865814672
+    },
+    {
+      "pauli": "IIIYXIIIYZZY",
+      "coefficient": 1.0,
+      "time": 0.005911610865814672
+    },
+    {
+      "pauli": "IIIYXIIIXZZX",
+      "coefficient": 1.0,
+      "time": -0.005911610865814672
+    },
+    {
+      "pauli": "IIIYYIIIXZZY",
+      "coefficient": 1.0,
+      "time": -0.005911610865814672
+    },
+    {
+      "pauli": "IIIYYIIIYZZX",
+      "coefficient": 1.0,
+      "time": -0.005911610865814672
+    },
+    {
+      "pauli": "IIIIXXIIXYII",
+      "coefficient": 1.0,
+      "time": -0.005846006438853864
+    },
+    {
+      "pauli": "IIIIXXIIYXII",
+      "coefficient": 1.0,
+      "time": -0.005846006438853864
+    },
+    {
+      "pauli": "IIIIXYIIXXII",
+      "coefficient": 1.0,
+      "time": 0.005846006438853864
+    },
+    {
+      "pauli": "IIIIXYIIYYII",
+      "coefficient": 1.0,
+      "time": -0.005846006438853864
+    },
+    {
+      "pauli": "IIIIYXIIYYII",
+      "coefficient": 1.0,
+      "time": -0.005846006438853864
+    },
+    {
+      "pauli": "IIIIYXIIXXII",
+      "coefficient": 1.0,
+      "time": 0.005846006438853864
+    },
+    {
+      "pauli": "IIIIYYIIXYII",
+      "coefficient": 1.0,
+      "time": 0.005846006438853864
+    },
+    {
+      "pauli": "IIIIYYIIYXII",
+      "coefficient": 1.0,
+      "time": 0.005846006438853864
+    },
+    {
+      "pauli": "IIIIXXIIIIXY",
+      "coefficient": 1.0,
+      "time": -0.00526443756852324
+    },
+    {
+      "pauli": "IIIIXXIIIIYX",
+      "coefficient": 1.0,
+      "time": -0.00526443756852324
+    },
+    {
+      "pauli": "IIIIXYIIIIXX",
+      "coefficient": 1.0,
+      "time": 0.00526443756852324
+    },
+    {
+      "pauli": "IIIIXYIIIIYY",
+      "coefficient": 1.0,
+      "time": -0.00526443756852324
+    },
+    {
+      "pauli": "IIIIYXIIIIYY",
+      "coefficient": 1.0,
+      "time": -0.00526443756852324
+    },
+    {
+      "pauli": "IIIIYXIIIIXX",
+      "coefficient": 1.0,
+      "time": 0.00526443756852324
+    },
+    {
+      "pauli": "IIIIYYIIIIXY",
+      "coefficient": 1.0,
+      "time": 0.00526443756852324
+    },
+    {
+      "pauli": "IIIIYYIIIIYX",
+      "coefficient": 1.0,
+      "time": 0.00526443756852324
+    },
+    {
+      "pauli": "IIIIIIXXXYII",
+      "coefficient": 1.0,
+      "time": -0.003271618027064929
+    },
+    {
+      "pauli": "IIIIIIXXYXII",
+      "coefficient": 1.0,
+      "time": -0.003271618027064929
+    },
+    {
+      "pauli": "IIIIIIXYXXII",
+      "coefficient": 1.0,
+      "time": 0.003271618027064929
+    },
+    {
+      "pauli": "IIIIIIXYYYII",
+      "coefficient": 1.0,
+      "time": -0.003271618027064929
+    },
+    {
+      "pauli": "IIIIIIYXYYII",
+      "coefficient": 1.0,
+      "time": -0.003271618027064929
+    },
+    {
+      "pauli": "IIIIIIYXXXII",
+      "coefficient": 1.0,
+      "time": 0.003271618027064929
+    },
+    {
+      "pauli": "IIIIIIYYXYII",
+      "coefficient": 1.0,
+      "time": 0.003271618027064929
+    },
+    {
+      "pauli": "IIIIIIYYYXII",
+      "coefficient": 1.0,
+      "time": 0.003271618027064929
+    },
+    {
+      "pauli": "IIIIIIXXIIXY",
+      "coefficient": 1.0,
+      "time": -0.0013227177355845403
+    },
+    {
+      "pauli": "IIIIIIXXIIYX",
+      "coefficient": 1.0,
+      "time": -0.0013227177355845403
+    },
+    {
+      "pauli": "IIIIIIXYIIXX",
+      "coefficient": 1.0,
+      "time": 0.0013227177355845403
+    },
+    {
+      "pauli": "IIIIIIXYIIYY",
+      "coefficient": 1.0,
+      "time": -0.0013227177355845403
+    },
+    {
+      "pauli": "IIIIIIYXIIYY",
+      "coefficient": 1.0,
+      "time": -0.0013227177355845403
+    },
+    {
+      "pauli": "IIIIIIYXIIXX",
+      "coefficient": 1.0,
+      "time": 0.0013227177355845403
+    },
+    {
+      "pauli": "IIIIIIYYIIXY",
+      "coefficient": 1.0,
+      "time": 0.0013227177355845403
+    },
+    {
+      "pauli": "IIIIIIYYIIYX",
+      "coefficient": 1.0,
+      "time": 0.0013227177355845403
+    },
+    {
+      "pauli": "XZXIIIIIXZYI",
+      "coefficient": 1.0,
+      "time": -0.0013762700014933813
+    },
+    {
+      "pauli": "XZXIIIIIYZXI",
+      "coefficient": 1.0,
+      "time": -0.0013762700014933813
+    },
+    {
+      "pauli": "XZYIIIIIXZXI",
+      "coefficient": 1.0,
+      "time": 0.0013762700014933813
+    },
+    {
+      "pauli": "XZYIIIIIYZYI",
+      "coefficient": 1.0,
+      "time": -0.0013762700014933813
+    },
+    {
+      "pauli": "YZXIIIIIYZYI",
+      "coefficient": 1.0,
+      "time": -0.0013762700014933813
+    },
+    {
+      "pauli": "YZXIIIIIXZXI",
+      "coefficient": 1.0,
+      "time": 0.0013762700014933813
+    },
+    {
+      "pauli": "YZYIIIIIXZYI",
+      "coefficient": 1.0,
+      "time": 0.0013762700014933813
+    },
+    {
+      "pauli": "YZYIIIIIYZXI",
+      "coefficient": 1.0,
+      "time": 0.0013762700014933813
+    },
+    {
+      "pauli": "IIXZXIIIXZYI",
+      "coefficient": 1.0,
+      "time": 0.0015794232430314224
+    },
+    {
+      "pauli": "IIXZXIIIYZXI",
+      "coefficient": 1.0,
+      "time": 0.0015794232430314224
+    },
+    {
+      "pauli": "IIXZYIIIXZXI",
+      "coefficient": 1.0,
+      "time": -0.0015794232430314224
+    },
+    {
+      "pauli": "IIXZYIIIYZYI",
+      "coefficient": 1.0,
+      "time": 0.0015794232430314224
+    },
+    {
+      "pauli": "IIYZXIIIYZYI",
+      "coefficient": 1.0,
+      "time": 0.0015794232430314224
+    },
+    {
+      "pauli": "IIYZXIIIXZXI",
+      "coefficient": 1.0,
+      "time": -0.0015794232430314224
+    },
+    {
+      "pauli": "IIYZYIIIXZYI",
+      "coefficient": 1.0,
+      "time": -0.0015794232430314224
+    },
+    {
+      "pauli": "IIYZYIIIYZXI",
+      "coefficient": 1.0,
+      "time": -0.0015794232430314224
+    },
+    {
+      "pauli": "IXZXIIIIIXZY",
+      "coefficient": 1.0,
+      "time": -0.0013630117278823663
+    },
+    {
+      "pauli": "IXZXIIIIIYZX",
+      "coefficient": 1.0,
+      "time": -0.0013630117278823663
+    },
+    {
+      "pauli": "IXZYIIIIIXZX",
+      "coefficient": 1.0,
+      "time": 0.0013630117278823663
+    },
+    {
+      "pauli": "IXZYIIIIIYZY",
+      "coefficient": 1.0,
+      "time": -0.0013630117278823663
+    },
+    {
+      "pauli": "IYZXIIIIIYZY",
+      "coefficient": 1.0,
+      "time": -0.0013630117278823663
+    },
+    {
+      "pauli": "IYZXIIIIIXZX",
+      "coefficient": 1.0,
+      "time": 0.0013630117278823663
+    },
+    {
+      "pauli": "IYZYIIIIIXZY",
+      "coefficient": 1.0,
+      "time": 0.0013630117278823663
+    },
+    {
+      "pauli": "IYZYIIIIIYZX",
+      "coefficient": 1.0,
+      "time": 0.0013630117278823663
+    },
+    {
+      "pauli": "IIIXZXIIIXZY",
+      "coefficient": 1.0,
+      "time": 0.001593041775915085
+    },
+    {
+      "pauli": "IIIXZXIIIYZX",
+      "coefficient": 1.0,
+      "time": 0.001593041775915085
+    },
+    {
+      "pauli": "IIIXZYIIIXZX",
+      "coefficient": 1.0,
+      "time": -0.001593041775915085
+    },
+    {
+      "pauli": "IIIXZYIIIYZY",
+      "coefficient": 1.0,
+      "time": 0.001593041775915085
+    },
+    {
+      "pauli": "IIIYZXIIIYZY",
+      "coefficient": 1.0,
+      "time": 0.001593041775915085
+    },
+    {
+      "pauli": "IIIYZXIIIXZX",
+      "coefficient": 1.0,
+      "time": -0.001593041775915085
+    },
+    {
+      "pauli": "IIIYZYIIIXZY",
+      "coefficient": 1.0,
+      "time": -0.001593041775915085
+    },
+    {
+      "pauli": "IIIYZYIIIYZX",
+      "coefficient": 1.0,
+      "time": -0.001593041775915085
+    }
+  ]
+}

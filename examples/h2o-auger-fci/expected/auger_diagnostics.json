@@ -1,0 +1,68 @@
+{
+  "dip_spin_contamination": {},
+  "final_states": {
+    "active_electron_counts": [
+      3,
+      3
+    ],
+    "active_spatial_orbitals": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "inactive_doubly_occupied_spatial_orbitals": [
+      0
+    ],
+    "method": "core-filled CASCI(6e,6o)",
+    "post_diagonalization_projection": false,
+    "accepted_record": "core_filled_casci"
+  },
+  "reference": {
+    "active_electron_counts": [
+      5,
+      5
+    ],
+    "active_electronic_energy_hartree": -84.18879243956856,
+    "active_spatial_orbital_count": 7,
+    "active_spatial_orbitals": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "emitter_core_frozen_comparison": {
+      "active_electron_counts": [
+        4,
+        4
+      ],
+      "active_electronic_energy_hartree": -23.531268356305926,
+      "active_spatial_orbital_count": 6,
+      "active_spatial_orbitals": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "energy_offset_hartree": -51.48158077222862,
+      "frozen_core_spatial_orbitals": [
+        0
+      ],
+      "total_energy_hartree": -75.01284912853454
+    },
+    "energy_convention": "total_energy_hartree = active_electronic_energy_hartree + energy_offset_hartree",
+    "energy_offset_hartree": 9.175865396009137,
+    "frozen_core_spatial_orbitals": [],
+    "nuclear_repulsion_energy_hartree": 9.175865396009137,
+    "solver": "fci",
+    "total_energy_hartree": -75.01292704355942
+  },
+  "timings_seconds": {}
+}

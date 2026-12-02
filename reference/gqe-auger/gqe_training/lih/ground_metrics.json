@@ -1,0 +1,10 @@
+{
+  "hf_energy_hartree": -7.861864769808654,
+  "casci_energy_hartree": -7.882096599921154,
+  "gqe_energy_hartree": -7.880970931095393,
+  "gqe_error_mha": 1.1256688257610392,
+  "hf_error_mha": 20.231830112500404,
+  "N4_probability": 0.9999148086061785,
+  "Ms0_probability": 0.9999357314297606,
+  "joint_probability": 0.9999148086061785
+}

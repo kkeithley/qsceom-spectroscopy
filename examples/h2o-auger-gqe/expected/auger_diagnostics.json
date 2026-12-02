@@ -1,0 +1,141 @@
+{
+  "reference": {
+    "matrix_backend": "statevector",
+    "orbital_checkpoint": {
+      "path": "examples/h2o-auger-gqe/input/artifacts/training_scf.chk",
+      "sha256": "9155c6ee25ca56eedadad9cc129e4e0a007d2f246dc62dd02075c465873d4fe2"
+    },
+    "circuit_path": "gqe_circuit.json",
+    "rotation_count": 60,
+    "training_energy_hartree": -75.0119979944205,
+    "computed_energy_hartree": -75.01199799441981,
+    "energy_difference_hartree": 6.821210263296962e-13,
+    "hamiltonian_verification": {
+      "path": "gqe_hamiltonian.json",
+      "term_count": 550,
+      "max_coefficient_error": 8.881784197001252e-16,
+      "constant_error": 0.0,
+      "reference_has_identity": true,
+      "passed": true
+    }
+  },
+  "timings_seconds": {
+    "core_ip": 22.58992432896048,
+    "valence_dip": 92.77442805841565,
+    "sector_diagnostics": 1.1256332965567708,
+    "auger_gamma": 1.2283908976241946
+  },
+  "dip_spin_contamination": {
+    "A1": {
+      "mean_abs_error": 0.014607817877019025,
+      "max_abs_error": 0.03065358622471734,
+      "count_gt_0p1": 0.0
+    },
+    "A2": {
+      "mean_abs_error": 0.01968313578042993,
+      "max_abs_error": 0.04123540640456227,
+      "count_gt_0p1": 0.0
+    },
+    "B1": {
+      "mean_abs_error": 0.019011570618873954,
+      "max_abs_error": 0.04445989573983352,
+      "count_gt_0p1": 0.0
+    },
+    "B2": {
+      "mean_abs_error": 0.01408127173085494,
+      "max_abs_error": 0.03468551830954135,
+      "count_gt_0p1": 0.0
+    }
+  },
+  "sector_weights": {
+    "diagnostic_only": true,
+    "projection_applied": false,
+    "register_space": "full_interleaved_spin_orbital",
+    "blocks": [
+      {
+        "channel": "reference",
+        "irrep": "A1",
+        "target_particle_number": 10,
+        "target_two_ms": 0,
+        "target_ms": 0.0,
+        "state_count": 1,
+        "joint_probability": {
+          "minimum": 0.9999424990544359,
+          "mean": 0.9999424990544359,
+          "maximum": 0.9999424990544359
+        },
+        "maximum_joint_leakage": 5.7500945564115113e-05
+      },
+      {
+        "channel": "core_ionized",
+        "irrep": "A1",
+        "target_particle_number": 9,
+        "target_two_ms": 1,
+        "target_ms": 0.5,
+        "state_count": 10,
+        "joint_probability": {
+          "minimum": 0.9875850627144512,
+          "mean": 0.9913397374739116,
+          "maximum": 0.9989894465311634
+        },
+        "maximum_joint_leakage": 0.012414937285548766
+      },
+      {
+        "channel": "double_ionized",
+        "irrep": "A1",
+        "target_particle_number": 8,
+        "target_two_ms": 0,
+        "target_ms": 0.0,
+        "state_count": 30,
+        "joint_probability": {
+          "minimum": 0.9796746670238576,
+          "mean": 0.9879557888336382,
+          "maximum": 0.9967198410271675
+        },
+        "maximum_joint_leakage": 0.020325332976142363
+      },
+      {
+        "channel": "double_ionized",
+        "irrep": "A2",
+        "target_particle_number": 8,
+        "target_two_ms": 0,
+        "target_ms": 0.0,
+        "state_count": 26,
+        "joint_probability": {
+          "minimum": 0.9828796665169068,
+          "mean": 0.988393533527324,
+          "maximum": 0.9926324463917836
+        },
+        "maximum_joint_leakage": 0.017120333483093164
+      },
+      {
+        "channel": "double_ionized",
+        "irrep": "B1",
+        "target_particle_number": 8,
+        "target_two_ms": 0,
+        "target_ms": 0.0,
+        "state_count": 28,
+        "joint_probability": {
+          "minimum": 0.9747365880338066,
+          "mean": 0.9888432208514429,
+          "maximum": 0.9948385798509678
+        },
+        "maximum_joint_leakage": 0.025263411966193416
+      },
+      {
+        "channel": "double_ionized",
+        "irrep": "B2",
+        "target_particle_number": 8,
+        "target_two_ms": 0,
+        "target_ms": 0.0,
+        "state_count": 28,
+        "joint_probability": {
+          "minimum": 0.9828398543794963,
+          "mean": 0.9881394397310332,
+          "maximum": 0.9925212246650154
+        },
+        "maximum_joint_leakage": 0.01716014562050372
+      }
+    ]
+  }
+}

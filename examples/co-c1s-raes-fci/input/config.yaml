@@ -1,0 +1,40 @@
+workflow: raes
+solver: fci
+
+molecule:
+  geometry:
+    - [C, [0.000000, 0.000000, -0.564103]]
+    - [O, [0.000000, 0.000000, 0.564103]]
+  basis: sto-3g
+  charge: 0
+  multiplicity: 1
+
+orbital_space:
+  core_element: C
+  core_atom_index: 0
+  core_hole_spatial_orbital: 1
+  # Match the OpenMolcas two-inactive/eight-active CIOnly partition.
+  frozen_core_spatial_orbitals: [0, 2]
+  restore_frozen_core_for_eom: false
+  use_symmetry: true
+  point_group: C2v
+
+task:
+  eom:
+    core_excited_state_count: 30
+    # 52 candidate IP roots retain 32 doublets after the S^2 filter.
+    valence_ionized_state_count: 52
+    selected_core_excited_irrep: B2
+    # Root indices are relative to the spin- and symmetry-filtered B2 singlets.
+    selected_core_excited_root: 0
+    include_2h1p: true
+    include_2h2p: true
+
+  spectrum:
+    gaussian_hwhm_ev: 0.1
+    binding_energy_axis: false
+
+export:
+  output_directory: ../output
+  plot: true
+  plot_window_ev: [250.0, 280.0]

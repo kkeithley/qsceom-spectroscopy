@@ -1,0 +1,13 @@
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+runs/
+slurm_logs/*

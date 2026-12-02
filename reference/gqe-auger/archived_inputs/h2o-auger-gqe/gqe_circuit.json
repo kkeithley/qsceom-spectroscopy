@@ -1,0 +1,313 @@
+{
+  "schema_version": 5,
+  "rotation_convention": "exp(+i theta P)",
+  "num_qubits": 12,
+  "num_electrons": 8,
+  "best_energy": -75.0119979944205,
+  "checkpoint_best_energy_fp32_hartree": -75.01200103759766,
+  "gates": [
+    {
+      "pauli": "IYZYIIIIIYZX",
+      "theta": 0.003125
+    },
+    {
+      "pauli": "IIXXIIIIIIXY",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "IIYXIIIIIIXX",
+      "theta": -0.025
+    },
+    {
+      "pauli": "IIXYIIIIIIYY",
+      "theta": 0.05
+    },
+    {
+      "pauli": "IIYZXIIIXZXI",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "XZZYIIIIIYYI",
+      "theta": -0.025
+    },
+    {
+      "pauli": "XZXIIIIIYZXI",
+      "theta": 0.025
+    },
+    {
+      "pauli": "YZYIIIIIYZXI",
+      "theta": 0.00625
+    },
+    {
+      "pauli": "YZYIIIIIYZXI",
+      "theta": 0.00625
+    },
+    {
+      "pauli": "IIIXYIIIIYYI",
+      "theta": 0.025
+    },
+    {
+      "pauli": "XXIIIIIIXYII",
+      "theta": 0.025
+    },
+    {
+      "pauli": "IIIIIIYXXXII",
+      "theta": -0.025
+    },
+    {
+      "pauli": "IIXYIIIIIIYY",
+      "theta": 0.0125
+    },
+    {
+      "pauli": "XXIIIIIIXYII",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "IXZYIIIIIXZX",
+      "theta": -0.025
+    },
+    {
+      "pauli": "YZZYIIIIIXYI",
+      "theta": -0.00625
+    },
+    {
+      "pauli": "IIXZZXIIXZZY",
+      "theta": 0.025
+    },
+    {
+      "pauli": "IXZZXIIIXYII",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "IIYZXIIIXZXI",
+      "theta": 0.025
+    },
+    {
+      "pauli": "IXZYIIIIIXZX",
+      "theta": -0.00625
+    },
+    {
+      "pauli": "IYYIIIIIXZZY",
+      "theta": 0.00625
+    },
+    {
+      "pauli": "IIIIYYIIIIXY",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "IIIXYIIIYZZY",
+      "theta": 0.003125
+    },
+    {
+      "pauli": "YZZXIIIIYZZY",
+      "theta": 0.00625
+    },
+    {
+      "pauli": "IIIIIIXYIIYY",
+      "theta": 0.0125
+    },
+    {
+      "pauli": "YYIIIIIIIIXY",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "YZZZZYIIYXII",
+      "theta": -0.00625
+    },
+    {
+      "pauli": "IIYYIIIIXYII",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "IXZZXIIIYXII",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "XZZZZYIIIIYY",
+      "theta": -0.003125
+    },
+    {
+      "pauli": "YZZYIIIIXZZY",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "IIXZZYIIIYYI",
+      "theta": -0.003125
+    },
+    {
+      "pauli": "IIXZZYIIIYYI",
+      "theta": -0.003125
+    },
+    {
+      "pauli": "IIXXIIIIIIXY",
+      "theta": 0.00625
+    },
+    {
+      "pauli": "IYZZYIIIXYII",
+      "theta": 0.0125
+    },
+    {
+      "pauli": "IIXZZYIIIYYI",
+      "theta": 0.003125
+    },
+    {
+      "pauli": "IYZZYIIIYXII",
+      "theta": 0.00625
+    },
+    {
+      "pauli": "IYYIIIIIXZZY",
+      "theta": 0.0125
+    },
+    {
+      "pauli": "IIIIXXIIIIXY",
+      "theta": 0.025
+    },
+    {
+      "pauli": "IYYIIIIIIXYI",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "IYZYIIIIIYZX",
+      "theta": 0.0125
+    },
+    {
+      "pauli": "IIIXXIIIIYXI",
+      "theta": 0.0125
+    },
+    {
+      "pauli": "IIYYIIIIXYII",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "IYYIIIIIIYXI",
+      "theta": -0.003125
+    },
+    {
+      "pauli": "IYZYIIIIIYZX",
+      "theta": 0.003125
+    },
+    {
+      "pauli": "IIYYIIIIXYII",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "IYYIIIIIIYXI",
+      "theta": -0.003125
+    },
+    {
+      "pauli": "XZZZZXIIYXII",
+      "theta": 0.025
+    },
+    {
+      "pauli": "YZZYIIIIXZZY",
+      "theta": -0.0125
+    },
+    {
+      "pauli": "YYIIIIIIXYII",
+      "theta": 0.00625
+    },
+    {
+      "pauli": "IIYZZXIIIYYI",
+      "theta": 0.00625
+    },
+    {
+      "pauli": "IXZZXIIIYXII",
+      "theta": 0.003125
+    },
+    {
+      "pauli": "IXZZYIIIYYII",
+      "theta": -0.00625
+    },
+    {
+      "pauli": "IIXZZXIIIXYI",
+      "theta": -0.05
+    },
+    {
+      "pauli": "IIIXXIIIXZZY",
+      "theta": -0.05
+    },
+    {
+      "pauli": "IXXIIIIIIYXI",
+      "theta": 0.0125
+    },
+    {
+      "pauli": "YYIIIIIIXYII",
+      "theta": -0.025
+    },
+    {
+      "pauli": "IXZZYIIIYYII",
+      "theta": 0.0125
+    },
+    {
+      "pauli": "YXIIIIIIIIYY",
+      "theta": 0.00625
+    },
+    {
+      "pauli": "IIIIYYIIYXII",
+      "theta": -0.05
+    }
+  ],
+  "sequence_indices": [
+    1837,
+    918,
+    1184,
+    981,
+    1278,
+    2180,
+    2083,
+    2463,
+    2463,
+    643,
+    1999,
+    200,
+    977,
+    1998,
+    1568,
+    2524,
+    1087,
+    1614,
+    1279,
+    1564,
+    1779,
+    510,
+    661,
+    2511,
+    113,
+    2382,
+    2656,
+    1254,
+    1626,
+    2270,
+    2550,
+    1118,
+    1118,
+    915,
+    1925,
+    1117,
+    1935,
+    1781,
+    343,
+    1758,
+    1841,
+    593,
+    1254,
+    1766,
+    1837,
+    1254,
+    1766,
+    2251,
+    2550,
+    2403,
+    1335,
+    1621,
+    1672,
+    1066,
+    610,
+    1457,
+    2408,
+    1673,
+    2343,
+    550
+  ],
+  "training_artifact_content_sha256": "d493df12059525789f8a4c4eec56d5faea95c9b655f30313931ff6dd59d4ee96"
+}

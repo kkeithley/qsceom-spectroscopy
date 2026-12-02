@@ -1,0 +1,20 @@
+{
+  "training_job": 144051,
+  "spectroscopy_job": 144054,
+  "seed": 2749185631,
+  "epochs_completed": 100,
+  "curve_source": "Per-epoch best energy printed by TrainPipeline.on_train_epoch_end in the Slurm stdout; nine decimal places.",
+  "reference": {
+    "energy_hartree": -7.882096599921154,
+    "tolerance_hartree": 0.0016
+  },
+  "selected_circuit": {
+    "first_generated_epoch": 95,
+    "checkpoint_epoch": 99,
+    "energy_hartree": -7.880970931095393,
+    "error_mha": 1.1256688257610392
+  },
+  "first_chemical_accuracy_epoch": 91,
+  "source_log": "gqe_training/lih/training_stdout.txt",
+  "selection_rule": "cumulative minimum from one pre-specified seed/run; no seed selection"
+}

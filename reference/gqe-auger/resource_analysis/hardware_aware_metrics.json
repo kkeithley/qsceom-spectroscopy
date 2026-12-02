@@ -1,0 +1,281 @@
+{
+  "input_sha256": {
+    "examples/h2o-auger-gqe/input/artifacts/last.ckpt": "297de6037ca94b06c5ddfa471b82411ce7a6415bf5c79c8762c2ad475003c85c",
+    "examples/h2o-auger-vqe/input/artifacts/vqe_parameters.json": "645091d6e7aa337a3a3b4cb0437d01eedd1553d11f976799745427fa0dc70193",
+    "examples/h2o-auger-vqe/input/config.yaml": "bbe898bfac6e9251bf4728cc1f19794727f0b559bafd018214b2ac41ca87b0eb",
+    "reference/gqe-auger/resource_analysis/vqe_compilation_sequence.json": "117ea5ae7551a58490a8a7ae69feb341bee54275070c1b8edc22682b941e3d16"
+  },
+  "measurement_grouping": {
+    "analysis_mode": "offline_classical_resource_analysis",
+    "auger_components_by_irrep": {
+      "A1": 14,
+      "A2": 4,
+      "B1": 6,
+      "B2": 12
+    },
+    "auger_qwc_groups_by_irrep": {
+      "A1": 80,
+      "A2": 24,
+      "B1": 48,
+      "B2": 72
+    },
+    "auger_unique_pauli_strings_by_irrep": {
+      "A1": 144,
+      "A2": 48,
+      "B1": 72,
+      "B2": 144
+    },
+    "detail": [
+      {
+        "irrep": "all",
+        "pauli_string_state_pairs": 3519740,
+        "prepared_state_instances": 3244,
+        "qwc_groups": 322,
+        "qwc_measurement_settings": 1044568,
+        "stage": "ip_dip_hamiltonian",
+        "unique_nonidentity_pauli_strings": 1085
+      },
+      {
+        "irrep": "all",
+        "pauli_string_state_pairs": 4080,
+        "prepared_state_instances": 10,
+        "qwc_groups": 216,
+        "qwc_measurement_settings": 2160,
+        "stage": "transition_rdm_ip_diagonals",
+        "unique_nonidentity_pauli_strings": 408
+      },
+      {
+        "irrep": "A1",
+        "pauli_string_state_pairs": 90720,
+        "prepared_state_instances": 630,
+        "qwc_groups": 80,
+        "qwc_measurement_settings": 50400,
+        "stage": "transition_rdm_dip_and_cross",
+        "unique_nonidentity_pauli_strings": 144
+      },
+      {
+        "irrep": "A2",
+        "pauli_string_state_pairs": 26208,
+        "prepared_state_instances": 546,
+        "qwc_groups": 24,
+        "qwc_measurement_settings": 13104,
+        "stage": "transition_rdm_dip_and_cross",
+        "unique_nonidentity_pauli_strings": 48
+      },
+      {
+        "irrep": "B1",
+        "pauli_string_state_pairs": 42336,
+        "prepared_state_instances": 588,
+        "qwc_groups": 48,
+        "qwc_measurement_settings": 28224,
+        "stage": "transition_rdm_dip_and_cross",
+        "unique_nonidentity_pauli_strings": 72
+      },
+      {
+        "irrep": "B2",
+        "pauli_string_state_pairs": 84672,
+        "prepared_state_instances": 588,
+        "qwc_groups": 72,
+        "qwc_measurement_settings": 42336,
+        "stage": "transition_rdm_dip_and_cross",
+        "unique_nonidentity_pauli_strings": 144
+      }
+    ],
+    "excluded": [
+      "shot allocation and target statistical uncertainty",
+      "observable variances and covariances",
+      "measurement-basis gate counts",
+      "q-sc-EOM excitation and superposition state-preparation overhead",
+      "S^2 and orbital-number diagnostic matrices"
+    ],
+    "grouping": "Qiskit SparsePauliOp.group_commuting(qubit_wise=True)",
+    "hamiltonian_nonidentity_pauli_strings": 1085,
+    "hamiltonian_qwc_groups": 322,
+    "identity_terms_measured": false,
+    "mapping": "Jordan-Wigner",
+    "merge_policy": "identical Pauli strings are consolidated across all observables evaluated on the same prepared state before QWC grouping",
+    "minimum_group_count_guaranteed": false,
+    "reported_spectrum_expectation_mode": "noiseless_statevector",
+    "summary": [
+      {
+        "ip_dip_hamiltonian": 3244,
+        "metric": "operator_level_expectations",
+        "total": 47140,
+        "transition_rdm": 43896
+      },
+      {
+        "ip_dip_hamiltonian": 3519740,
+        "metric": "nonidentity_pauli_string_state_pairs",
+        "total": 3767756,
+        "transition_rdm": 248016
+      },
+      {
+        "ip_dip_hamiltonian": 1044568,
+        "metric": "qwc_measurement_settings",
+        "total": 1180792,
+        "transition_rdm": 136224
+      }
+    ],
+    "used_for_reported_spectra": false
+  },
+  "openfermion_version": "1.8.1",
+  "pyscf_version": "2.12.1",
+  "qiskit_version": "2.2.3",
+  "rustworkx_version": "0.18.1",
+  "schema_version": 4,
+  "source_circuit_validation": {
+    "authority": "production CUDA-Q reference kernels",
+    "qiskit_construction": "operator-level PauliEvolutionGate",
+    "reference_statevectors_match": true,
+    "statevector_max_abs_tolerance": 1e-10,
+    "transpiled_statevectors_match": true,
+    "vqe_energy": {
+      "cudaq_energy_hartree": -75.0127476159,
+      "energies_agree": true,
+      "qiskit_energy_hartree": -75.0127476159,
+      "qiskit_pauli_term_count": 551,
+      "saved_energy_hartree": -75.0127476159,
+      "stored_decimal_places": 10,
+      "tolerance_hartree": 1e-08
+    },
+    "vqe_pauli_order": "archived exact Clifford-frame expansion used for the manuscript"
+  },
+  "transpilation": {
+    "basis_gates": [
+      "rz",
+      "sx",
+      "x",
+      "cx"
+    ],
+    "calibration_data_assigned": false,
+    "error_rates_assigned": false,
+    "gate_durations_assigned": false,
+    "layout_method": "sabre",
+    "logical_circuits": {
+      "gqe": {
+        "cx": 528,
+        "depth": 622,
+        "h": 204,
+        "one_qubit": 548,
+        "rx": 276,
+        "rz": 60,
+        "sx": 0,
+        "total": 1076,
+        "two_qubit": 528,
+        "x": 8
+      },
+      "vqe": {
+        "cx": 1504,
+        "depth": 1976,
+        "h": 456,
+        "one_qubit": 1124,
+        "rx": 456,
+        "rz": 204,
+        "sx": 0,
+        "total": 2628,
+        "two_qubit": 1504,
+        "x": 8
+      }
+    },
+    "metric_weighting": "unweighted unit count per basis operation",
+    "optimization_level": 3,
+    "routing_method": "sabre",
+    "routing_sensitivity": {
+      "gqe": {
+        "linear_minus_all_to_all_cx": 783,
+        "linear_minus_all_to_all_depth": 598,
+        "linear_minus_all_to_all_one_qubit": 164,
+        "linear_minus_all_to_all_total": 947,
+        "linear_minus_all_to_all_two_qubit": 783,
+        "linear_overhead_relative_to_all_to_all_cx_percent": 162.7858627858628,
+        "linear_overhead_relative_to_all_to_all_depth_percent": 92.71317829457364,
+        "linear_overhead_relative_to_all_to_all_one_qubit_percent": 24.296296296296305,
+        "linear_overhead_relative_to_all_to_all_total_percent": 81.92041522491348,
+        "linear_overhead_relative_to_all_to_all_two_qubit_percent": 162.7858627858628
+      },
+      "vqe": {
+        "linear_minus_all_to_all_cx": 518,
+        "linear_minus_all_to_all_depth": 353,
+        "linear_minus_all_to_all_one_qubit": 226,
+        "linear_minus_all_to_all_total": 744,
+        "linear_minus_all_to_all_two_qubit": 518,
+        "linear_overhead_relative_to_all_to_all_cx_percent": 30.79667063020215,
+        "linear_overhead_relative_to_all_to_all_depth_percent": 14.013497419610953,
+        "linear_overhead_relative_to_all_to_all_one_qubit_percent": 9.89059080962802,
+        "linear_overhead_relative_to_all_to_all_total_percent": 18.754726493571972,
+        "linear_overhead_relative_to_all_to_all_two_qubit_percent": 30.79667063020215
+      }
+    },
+    "rz_counted_as_gate": true,
+    "seed_optimization_performed": false,
+    "seed_transpiler": 2749185631,
+    "targets": {
+      "all_to_all_12": {
+        "circuits": {
+          "gqe": {
+            "cx": 481,
+            "depth": 645,
+            "h": 0,
+            "one_qubit": 675,
+            "rx": 0,
+            "rz": 411,
+            "sx": 256,
+            "total": 1156,
+            "two_qubit": 481,
+            "x": 8
+          },
+          "vqe": {
+            "cx": 1682,
+            "depth": 2519,
+            "h": 0,
+            "one_qubit": 2285,
+            "rx": 0,
+            "rz": 1395,
+            "sx": 830,
+            "total": 3967,
+            "two_qubit": 1682,
+            "x": 60
+          }
+        },
+        "description": "synthetic fully connected 12-qubit coupling map",
+        "gqe_cx_reduction_percent": 71.40309155766944,
+        "gqe_depth_reduction_percent": 74.39460103215562,
+        "gqe_total_gate_reduction_percent": 70.85959163095539,
+        "target_type": "synthetic_reference"
+      },
+      "bidirectional_linear_12": {
+        "circuits": {
+          "gqe": {
+            "cx": 1264,
+            "depth": 1243,
+            "h": 0,
+            "one_qubit": 839,
+            "rx": 0,
+            "rz": 501,
+            "sx": 319,
+            "total": 2103,
+            "two_qubit": 1264,
+            "x": 19
+          },
+          "vqe": {
+            "cx": 2200,
+            "depth": 2872,
+            "h": 0,
+            "one_qubit": 2511,
+            "rx": 0,
+            "rz": 1502,
+            "sx": 930,
+            "total": 4711,
+            "two_qubit": 2200,
+            "x": 79
+          }
+        },
+        "description": "synthetic bidirectional 12-qubit linear nearest-neighbour coupling map",
+        "gqe_cx_reduction_percent": 42.54545454545454,
+        "gqe_depth_reduction_percent": 56.720055710306404,
+        "gqe_total_gate_reduction_percent": 55.359796221609,
+        "target_type": "synthetic_reference"
+      }
+    }
+  }
+}

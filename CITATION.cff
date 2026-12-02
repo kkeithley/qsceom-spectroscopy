@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software or its published-result examples, please cite this release and the associated paper."
+title: "qsceom-spectroscopy"
+type: software
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/shunsuke-yamamoto-mhrt/qsceom-spectroscopy"
+url: "https://github.com/shunsuke-yamamoto-mhrt/qsceom-spectroscopy"
+authors:
+  - family-names: Keithley
+    given-names: Kimberlee
+  - family-names: Yamamoto
+    given-names: Shunsuke
+  - family-names: Kemmoku
+    given-names: Ryota
+  - family-names: Hamamura
+    given-names: Ikko
+  - family-names: Nakaji
+    given-names: Kouhei
+  - family-names: Kanno
+    given-names: Shu
+  - family-names: Kobayashi
+    given-names: Takao
+  - family-names: Gao
+    given-names: Qi
+  - family-names: Uno
+    given-names: Shumpei
+  - family-names: Oshio
+    given-names: Kohei
+  - family-names: Watanabe
+    given-names: Naoki
+  - family-names: Sato
+    given-names: Takeshi
+  - family-names: Yamamoto
+    given-names: Naoki
+  - family-names: Minami
+    given-names: Shunya
+  - family-names: Suzuki
+    given-names: Yohichi
+  - family-names: Nakamura
+    given-names: Yuma
+  - family-names: Campos-Gonzalez-Angulo
+    given-names: Jorge A.
+  - family-names: Ghazi Vakili
+    given-names: Mohammad
+  - family-names: Aspuru-Guzik
+    given-names: Alán

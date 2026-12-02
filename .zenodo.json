@@ -1,0 +1,43 @@
+{
+  "title": "qsceom-spectroscopy",
+  "upload_type": "software",
+  "description": "A q-sc-EOM spectroscopy library with Auger, XAS, XPS, and RAES workflows and the downstream reproduction data for the associated GQE Auger study. The original project code is Apache-2.0 and redistributed OpenMolcas data are LGPL-2.1-only. Intermediate transcriptions of external comparison data are excluded and the manuscript cites the authoritative publications directly. GQE training is maintained in the separate gqe_cudaq repository.",
+  "license": "other-open",
+  "creators": [
+    {"name": "Keithley, Kimberlee"},
+    {"name": "Yamamoto, Shunsuke"},
+    {"name": "Kemmoku, Ryota"},
+    {"name": "Hamamura, Ikko"},
+    {"name": "Nakaji, Kouhei"},
+    {"name": "Kanno, Shu"},
+    {"name": "Kobayashi, Takao"},
+    {"name": "Gao, Qi"},
+    {"name": "Uno, Shumpei"},
+    {"name": "Oshio, Kohei"},
+    {"name": "Watanabe, Naoki"},
+    {"name": "Sato, Takeshi"},
+    {"name": "Yamamoto, Naoki"},
+    {"name": "Minami, Shunya"},
+    {"name": "Suzuki, Yohichi"},
+    {"name": "Nakamura, Yuma"},
+    {"name": "Campos-Gonzalez-Angulo, Jorge A."},
+    {"name": "Ghazi Vakili, Mohammad"},
+    {"name": "Aspuru-Guzik, Alán"}
+  ],
+  "keywords": [
+    "Auger spectroscopy",
+    "X-ray spectroscopy",
+    "generative quantum eigensolver",
+    "q-sc-EOM",
+    "quantum chemistry"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "scheme": "doi",
+      "identifier": "10.48550/arXiv.2603.12859",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
